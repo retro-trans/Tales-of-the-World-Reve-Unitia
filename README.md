@@ -10,13 +10,25 @@ For a text or layout problem, include the build number, route, stage, screenshot
 
 ## Play it
 
-**No patch has been published.** Version 0.2.6 is a local test build. This repository contains translation sources and tools. The game, test ZIPs, movies and saves are excluded.
+[English v0.8.0](https://github.com/retro-trans/Tales-of-the-World-Reve-Unitia/releases/tag/v0.8.0) is the first release. It covers both stories, UI graphics, tutorials and captioned movies for the Japanese 3DS cartridge. The game and test builds are excluded.
 
 ### Apply
 
-| Supported input | Identification | Download |
-| --- | --- | --- |
-| Japanese 3DS cartridge dump, 1 GiB, `.3ds` | CTR-P-ATUJ · title ID `000400000012F500` | None yet |
+In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), refresh the catalog, choose **Automatic**, select your clean decrypted `.3ds` dump, select **Latest** and save the output as a new `.zip`.
+
+| Platform | Edition or DLC | Required input | Patch |
+| --- | --- | --- | --- |
+| Nintendo 3DS | Japan · CTR-P-ATUJ · 000400000012F500 | Original decrypted 1 GiB .3ds | [Reve-Unitia-English-v0.8.0.xdelta](https://github.com/retro-trans/Tales-of-the-World-Reve-Unitia/releases/download/v0.8.0/Reve-Unitia-English-v0.8.0.xdelta) |
+
+For manual patching, run xdelta3 in the directory containing the dump and the downloaded patch.
+
+```powershell
+xdelta3 -d -s "Tales of the World - Reve Unitia (Japan).3ds" Reve-Unitia-English-v0.8.0.xdelta Reve-Unitia-EN-0.8.0.zip
+```
+
+[Build manifest](https://github.com/retro-trans/Tales-of-the-World-Reve-Unitia/releases/download/v0.8.0/BUILD-MANIFEST.json) · [Release checksums](https://github.com/retro-trans/Tales-of-the-World-Reve-Unitia/releases/download/v0.8.0/SHA256SUMS.txt)
+
+Expected ZIP SHA-256 (68,843,821 bytes) `49c662c4542a26efeb4c52585044102f9cc7b9446a262eedb8a19dba87b39007`
 
 Verified base SHA-256
 
@@ -24,7 +36,7 @@ Verified base SHA-256
 0BFA7DF944038A8B360D72C8E0078F5DA79732365032B1335EA95E00D17C86EB
 ```
 
-If you build locally, back up your saves and close the game first. Use the matching `romfs` and `code.ips` together. A mismatched executable patch can truncate Battle Book entries.
+Back up your saves, close the game and extract the ZIP. Use the matching `romfs` and `code.ips` together. A mismatched executable patch can truncate Battle Book entries.
 
 - **Azahar** — Open the game's mods directory. Copy the contents of `luma/titles/000400000012F500/` from your build into it. Check that `romfs/`, `code.ips` and `exefs/icon.bin` are directly inside the mods directory. Start Tern's story and check that the first battle objectives appear in English.
 - **Luma3DS** — With game patching enabled, place `romfs/` and `code.ips` in `luma/titles/000400000012F500/` on the SD card. The icon override is for Azahar. Physical hardware remains untested.
@@ -81,7 +93,7 @@ Supply your own copy of the game. Noncommercial forks and further translations a
 
 ## Status
 
-Build 0.2.6 passed archive readback for **15,839 translated fields**, including **12,536 dialogue fields across 190 tables**. The project also includes 100 modified JTEX textures, one BCTEX texture and five captioned or relabeled movies. Static checks cannot establish that every screen renders correctly.
+Build 0.8.0 matches the 0.2.6 test overlay and passed archive readback for **15,839 translated fields**, including **12,536 dialogue fields across 190 tables**. The project also includes 100 modified JTEX textures, one BCTEX texture and five captioned or relabeled movies. Static checks cannot establish that every screen renders correctly.
 
 Earlier Azahar tests cleared three Tern stages, using reduced enemy HP on stages two and three. All 30 Battle Book pages were checked on 0.2.5. Version 0.2.6 corrected Natalia's nameplate and passed a replay of the Rufres Town item sequence.
 

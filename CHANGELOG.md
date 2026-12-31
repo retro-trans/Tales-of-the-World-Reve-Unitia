@@ -1,5 +1,11 @@
 # Change log
 
+## 0.8.0 — First public English release
+
+- Packaged a full xdelta for the original Japanese CTR-P-ATUJ cartridge dump. It reconstructs the tested 0.2.6 overlay ZIP without changing the game image.
+- Added the Nintendo 3DS title ID to the Retro Trans game library. The release includes a build manifest, SHA-256 checksums and a round-trip report.
+- No previous public edition, upgrade route or DLC package applies. Hardware testing and full playthroughs remain open.
+
 ## 0.2.6 — Natalia’s status name
 
 - Moved the lettering into the original 156 × 11 area so both capital Ls in Natalia L.K. Lanvaldear retain their bottom strokes. Only Name_015natalia.jtex changed in the ZIP.

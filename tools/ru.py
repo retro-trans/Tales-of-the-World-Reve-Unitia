@@ -2,7 +2,7 @@ from pathlib import Path
 import struct, hashlib, json, sys
 from pyctr.type.romfs import RomFSReader
 from pyctr.fileio import SubsectionIO
-VERSION='0.2.6'
+VERSION='0.8.0'
 ARCHIVE=Path(f'work/output/Reve-Unitia-EN-{VERSION}.zip')
 rom, = Path('.').glob('*.3ds')
 f=rom.open('rb')
