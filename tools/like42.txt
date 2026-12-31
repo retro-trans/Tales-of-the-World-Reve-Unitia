@@ -1,0 +1,38 @@
+0/2 @Leon@, I'm glad we're fighting together. @Your blade's so fast, I learn a lot just watching.
+0/3 ...What's that hand for?
+0/4 @Huh? I thought we'd shake hands...
+0/5 Don't get the wrong idea. I've no intention of getting friendly with you.
+0/6 Why not?
+0/7 I can't stand people like you. Carefree, shameless and far too familiar.
+0/8 @Huh? Am I really that bad? I see... Um, I'm sorry...
+0/9 No need to apologize. You just... remind me of someone I knew.
+0/10 @Um, so that person was carefree, shameless and too familiar, and that's why you hate me, too?
+0/11 @...No! Just leave me alone!@
+0/12 ...@Leon@ sure is hard to get along with...
+1/2 @Leon@! Look out behind you!
+1/5 @...Ugh!
+1/6 @What?! You...!
+1/7 Good, looks like I made it in time. @@Leon@, are you hurt?
+1/8 Nobody asked you to help... I could've easily dodged that! Don't underestimate me!
+1/9 Haha... Right, sorry. You're much stronger than I am, @Leon@.
+1/10 ...Enough of your chatter. Hurry up and get yourself healed!
+1/11 @Yeah, I'll do that. Sorry.
+1/13 @I told you to stop apologizing for everything!
+2/2 ...Hey, you.
+2/3 @Oh, @Leon@! What's up?
+2/4 ...Your quick draw leaves you open right after you draw your sword. You should work on dodging.
+2/5 Was that... advice you just gave me?
+2/6 @N-No! That's not it. I meant you're an amateur and need more practice.
+2/7 @I see. Thanks. I'll keep that in mind.
+2/8 Hmph... And one more thing--
+2/9 @...?@
+2/10 Well... You helped me out the other day.
+2/11 Huh?
+2/12 I thought I'd rather not associate with the likes of you... But I suppose you deserve a little credit.
+2/13 @Leon@...
+2/14 ...I'm counting on you to watch my back.
+2/15 @Yeah! You can relax. It makes me happy to hear you say that, @Leon@.
+2/16 Hmph. Don't let it go to your head.
+2/17 Haha, right. All right, @Leon@. Shall we get going?
+2/18 ...I'm sure you know this, but don't slow me down.
+2/19 @Yeah, I know!

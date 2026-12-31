@@ -1,0 +1,147 @@
+0/3 @Whoa, what the hell?! The ground's split wide open! We can't get across!
+0/4 @You're right. What a chasm... I can't even see the bottom.
+0/9 @It stretches as far as the eye can see... And there's no bridge in sight. Whatever shall we do?
+0/10 I wonder if this is @Nacht@'s doing, too.
+0/14 @......@
+0/19 Are those the three realms we heard about, across the chasm@...?@
+0/20 @Looks like it. Even from here, I can tell the @Vules@ have a stronger hold there than anywhere we've been.
+0/25 ...Is this a dead end?
+0/26 I don't know. After we came all this way@...@
+0/30 @......@
+0/31 Um, e-excuse me, everyone!
+0/32 I-I've had so much fun traveling with you all. But all I've done is let you protect me. I can't do anything.
+0/35 @Wh-Where's all this coming from?
+0/38 We Rufres dragged you into this, put you in terrible danger... and all I could do was watch.
+0/39 S-So...
+0/43 ...@@Tern@.
+0/46 If it really would save @Revalia@, if it would get you all home, th-then I'll b-be the sacri--
+0/49 @@Tern@!
+0/53 Huh@?! ...@
+0/57 Don't say another word. We've never once thought of you as a burden, @Tern@.
+0/66 @Yeah! Don't even think about it, dummy. We're friends, remember?!
+0/67 @We couldn't even have made it this far without you, @Tern@.
+0/68 @And if @Vules@ come from the darkness in people's hearts, how can making us sad help beat them?
+0/69 @Don't say things that make us feel so lonely!
+0/71 That's right! We're a team, aren't we? @We won't let you do that!
+0/77 ...But... But@...!@
+0/83 @Do you remember when we first met, @Tern@?
+0/84 @The other Rufres were too frightened to leave town, yet you came looking for us all alone.
+0/85 @Yes. That took courage. @You have a strong will, @Tern@.
+0/86 If you hadn't saved me, @Tern@... I might have been trapped in that nightmare until I died@...@
+0/100 Same goes for us, right, @@Guy-Guy@? @Soph@?
+0/101 @Yes. @Tern@ saved us.
+0/102 @He sure did. We owe him our lives. I think he's earned a little looking after.
+0/104 If it weren't for you...
+0/105 Hm? @@Leon@, did you say something?
+0/106 If it weren't for you... I'd still be in that hole. And you kept the @Vules@ from deceiving me.
+0/107 @Ha ha ha! That's right! @Tern@, you're the reason @Leon@'s safe and sound.
+0/116 @Argh, what a pain! If it bugs you that much, just tell yourself we're doing it 'cause we want to!
+0/117 @Well! That's surprisingly sweet.
+0/118 We've come this far together. @I want @Tern@ with us to the very end.
+0/124 Everyone... *sniff*... *sob*... @Waaaaaaaaah!!
+0/125 Waaaaaaaaaaaah!
+0/127 @There, there. No more tears.
+0/128 @I-I'm sorry... *hic*@...@
+0/136 @Hey, I just thought of something. @Ternie@, even old @Nacho@ thinks you're pretty hot stuff, right?
+0/137 @Nacho@...? @You mean @Nacht@?
+0/138 @Bingo! @Nacho@ could make thoughts take shape from the start, right? @Maybe @Ternie@ can, too!
+0/139 @Yeah! You're a Rufres with a strong will. @I bet you could do it, @Tern@!
+0/143 You may sound timid and act the part. But I believe you have great strength of will.
+0/144 M-@Milla@...
+0/145 Have faith in the power of your own will, @Tern@.
+0/149 @Exactly! Hey, @Ternie@, why don't you concentrate real hard and... boom! Make us a bridge!
+0/150 @M-Me?! Like @Nacht@?! B-But@...@
+0/151 @Come on! Have a little faith in yourself! We all believe in you.
+0/152 @@Rubia@... Everyone@...@
+0/153 @O-Okay. I'll try! @......@
+0/154 @............?@
+1/7 Huh...?
+1/8 Wha...
+1/9 ...
+1/12 @Tern@... Is that you?
+1/13 Huh? What's wrong, everybody... Wait.
+1/14 Whaaat?! M-My body's longer?! My arms and legs are all long, too! Huuuh?! What's happening to me?!
+1/17 Don't you mean you've gotten bigger?
+1/20 Yeah, just like @Nacht@ did. @Tern@, what did you do?
+1/21 I-I don't know. All I did was feel some kind of power inside me, and then...
+1/22 But now I feel power welling up inside me like never before...!
+1/25 Hey, could this be that Dream Weaver thing you told us about?
+1/26 A Dream Weaver...? This is...? I am...? But...
+1/29 For now, why don't we deal with the problem right in front of us?
+1/32 Yeah, good point! Okay, @Ternie@, now that you're on a roll, how about that bridge?
+1/33 Y-Yes! I feel like I can do it now! .........
+1/34 ......
+1/35 ...Ngh!
+1/47 ...A bridge. A bridge really did appear! @Amazing! You did it, @Tern@!
+1/48 @*huff*... *puff*... I... I did? Did I really do it?
+1/50 @Imagine creating matter out of thin air! @Now I want to study you even more!
+1/59 @...How impressive.@@
+1/62 @@Presea@!
+1/65 This is just what @Nacht@ feared.
+1/66 So... @I've come to stop you.
+2/2 @The bridge! It's gone! What the hell are those crystal things?!
+2/3 @Ugh... M-My head@...!@
+2/7 These crystals disturb the minds of the Rufres. ...You can no longer make bridges.
+2/10 @@Presea@... Why? Why go this far to stop us?!
+2/13 @......@
+2/17 @Damn it! Everyone, let's smash those crystals! @Tern@, hang in there a little longer!
+2/18 W-Wait, please. ...I... I want to fight with you, too!
+2/19 @Tern@?!
+2/20 Now... Now that I'm in this form, I think I can do it.
+2/21 @Tern@, but...
+2/22 Please! I don't want you to have to protect me all the time. I want to fight by your side...!
+2/23 ...All right. But don't push yourself! If you sense danger, pull back right away!
+3/2 @It broke! Regular attacks work on the crystals!
+3/3 ...@@Tern@, could you make a bridge just across this stretch?
+3/4 M-Maybe if I concentrate up close... I'll try!
+4/1 @I did it!
+4/2 Great! @All right, we'll smash the crystals. @@Tern@, you build the bridges!
+5/0 @Ugh@...@
+5/6 I wouldn't mind going another round... @What about you?
+5/7 @@Presea@, give up. You know it's over, right?
+5/8 @There's a cliff behind you. Where are you gonna run?
+5/13 ...I still have options.
+5/16 Tch. What a sore loser. Just admit it already.
+5/20 ...What a racket.
+5/24 @Nacht@!! You bastard!
+5/28 @Presea@, it seems you've failed.
+5/29 ...I'm sorry.
+5/34 @Nacht@!
+5/38 ...That form! A Dream Weaver before you even became a Dream Keeper. Impressive, @Tern@.
+5/39 Do you think that makes us equals?
+5/42 N-No, I...
+5/45 You think you're powerful now, but you're walking a very fine line. Don't let it go to your head.
+5/48 Quit talking in circles! What the hell does that mean?!
+5/53 I look forward to seeing how this plays out, @Tern@. Shall we go, @Presea@?
+5/54 ...Yes.
+5/58 @Nacht@! Wait, @Nacht@!
+6/1 No way! They flew off?! Aww, they're getting smaller and smaller... There they go.
+6/4 @Damn@...@
+6/7 @Blast... I forgot @Nacht@ had that trick up his sleeve.
+6/10 How embarrassing. I forgot, too.
+6/13 @Nacht@...
+7/6 Let it go for now. @More importantly, @Tern@, could you make one last bridge?
+7/7 @Yes@! ......@Hng!
+8/9 ...The last bridge is ready!
+8/10 @@@Wow. It's so much bigger than the others!
+8/11 @Looks like we don't need to worry about your confidence anymore.
+8/12 @R-Right. I think I'm getting the hang of it now.
+8/13 ...Oh.
+8/20 What happened?! You're back to normal!
+8/21 I-I relaxed for a second and changed back. I guess staying in that form really wears me out...
+8/22 But I'm okay. I think I can change again after a little rest.
+8/25 Really, I'm astonished. Changing form, conjuring bridges... You can do so many things!
+8/26 ...I'm surprised, too. I-I never knew I could do all that!
+8/29 @Yeah. I knew you had it in you, @Tern@.
+8/33 Yeah, @Tern@, you're amazing! I'm sure you always were, but I think... you've really changed.
+8/35 ...It felt so strange. I-It felt like you were all right there with me, @lending me your strength.
+8/36 Like you were all inside me, @like we were all one@...@
+8/39 @We're friends! Of course we're always together!
+8/51 So what did @Nacht@ mean by all that, anyway?
+8/52 He made it sound as though just being a Dream Weaver was dangerous.
+8/53 Could it have something to do with why it's harder than becoming a Dream Keeper?
+8/54 I couldn't say. If that's true, though, then @Nacht@'s in the same boat...
+8/55 As usual, nothing but questions...
+8/60 We can puzzle it out later. Come on, let's go! It's finally time to take on the forbidden realms!
+9/2 ...I-I did it! O-Once the nearby crystals are gone, @I can make bridges again!
+9/3 @Great! All right, we'll smash the crystals. @Tern@, you build the bridges!

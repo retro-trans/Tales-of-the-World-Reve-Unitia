@@ -1,0 +1,178 @@
+0/7 Wow, what a beautiful spot! A swim over there would feel so good!
+0/8 The trees are so full of life.
+0/18 @Revalia@'s got a nice sky too. Not that I remember mine. Yaaawn... Wonder where I could nap.
+0/19 Thought we'd feel the @Vules@ everywhere. Guess some places really are as nice as they look.
+0/20 Yes, it's pure here. That's unusual in @Revalia@ these days. ...It's because the Rufres town is near.
+0/25 Right. Even with all those Dream Keepers, the @Melancholium@ still houses the boss of all @Vules@.
+0/29 Hey, if we're that close, can't we stop by for a bit?
+0/30 Good grief, @Luke@. You still haven't given up?
+0/31 I-it's not that! ...With @Nacht@ and the rest gone, only those little ones are left in town, right?
+0/34 Worried about the town?
+0/35 N-no! I just...!
+0/36 Still, leaving only children there must weigh on you. Are you sure we shouldn't stop by, @Nacht@?
+0/37 Thank you, but no. ...We're facing a trial unlike any we've known.
+0/38 Even our combined strength as Dream Keepers falls short. The little ones must learn to stand alone soon.
+0/39 That's why... I don't want to show up now and lull them into a sense of security.
+0/43 You want them to think for themselves... Hang on.
+0/44 Those little ones summoned us, right? Doesn't that mean they did think for themselves?
+0/45 Perhaps. Though it did end up dragging you all into this.
+0/51 ...@Nacht@.
+0/52 The Rufres town must be that way. When @Nacht@ looked over there, he seemed to be in pain.
+0/54 Someone dear to him must be there. Perhaps he's trying to keep them out of danger.
+0/56 ...
+0/65 ...
+0/66 Hm? What's wrong, @Nacht@?
+0/67 Oh, uh, sorry. I still haven't shaken off the fatigue. My senses aren't working properly.
+0/68 I can't tell how things are at the @Melancholium@. I'm sure it'll pass, but it worries me.
+0/69 Worried about Dream Keepers inside @Melancholium@, huh?
+0/70 We did all end up coming. Maybe some of us should've stayed behind.
+0/75 With so few of us, wouldn't splitting up leave both groups short on muscle?
+0/76 Then we'd better wrap this up and get back fast.
+0/77 Yes... Thank you, everyone.
+0/82 By the way, how'd you become a Dream Weaver, @Nacht@? Rufres can't fight, right?
+0/83 By chance. While seeking a way to defeat @Rahu@, I found mention of one in an old legend.
+0/84 Once, a single Rufres gained power beyond any other Dream Keeper and actually fought the @Vules@.
+0/85 From that clue, I projected an image of strength and power onto myself. That form was born.
+0/86 Didn't the other Rufres try to do the same?
+0/87 ...Fear of fighting held them back. Then the barrier took all their attention, as it still does.
+0/90 I see... But doing something nobody else can do... You're really something.
+0/91 Thank you. If I can pass this world on to those who come after me, it's well worth the effort.
+0/92 Come after you? Got an apprentice or something? Close to your age? A girl? Is she cute?
+0/93 Not quite an apprentice, but something like that. We call them successors.
+0/94 A grown Rufres becomes a @caretaker@ and picks a little one to raise as a successor.
+0/99 We have to find a way to beat @Rahu@ for that little one's sake too.
+0/103 A moment, @Nacht@. In becoming a Dream Weaver, is it possible you've...
+0/111 @Vules@! Watch out, they're close!
+1/3 ...Among the @Vules@, I can sense an Awakened Dreamer.
+1/4 Still in their right mind? Or have they been taken over like we were?
+1/5 My senses are... I'm sorry, I can't tell. But they're close.
+1/6 Understood. Let's deal with the enemy in front of us first.
+2/5 Okay, straight through and-- Gah! What the... My strength...
+2/8 ...Stay away.
+2/9 So that was you. What the hell did you do to me...?!
+2/11 @...@
+2/12 Crap... There's another one...
+2/14 @Power Kraft!@
+2/15 Awaken...
+2/16 Wild spirit within me!
+2/17 @Raaaaagh!
+2/23 @Gaaaah!
+3/4 Now, in one fell swoop-- Ngh! Oh dear... This is...!
+3/7 ...Stay away.
+3/8 My, how careless of me.
+3/10 @...@
+3/11 Another one, to boot?
+3/13 @Power Kraft!@
+4/4 Okay, straight through and-- Gah! What...? My strength...
+4/7 ...Stay away.
+4/9 @...@
+4/10 Another one? Guess I screwed up...
+4/12 @Power Kraft!@
+5/4 Everybody, hurry hurry! ...?! Strange feeling... Strength all gone...
+5/7 ...Stay away.
+5/8 This... that girl's spell?
+5/10 @...@
+5/11 Baiba! Here comes another!
+5/13 @Power Kraft!@
+6/4 Where's the enemy...?! What is this...? My strength...
+6/7 ...Stay away.
+6/8 Was it... you?
+6/10 @...@
+6/12 @Power Kraft!@
+7/4 Well, well, who's next-- Gah! Hey, what the... My strength...
+7/7 ...Stay away.
+7/8 Now that's what I call coming on strong...
+7/10 @...@
+7/11 Aw, there's a guy too...?
+7/13 @Power Kraft!@
+8/4 All right, straight through and-- Gah! What the hell...? My strength...
+8/7 ...Stay away.
+8/8 You're the one who cast that weird spell on me...!
+8/10 @...@
+8/11 There's another one?!
+8/13 @Power Kraft!@
+9/4 Come on, let's keep going-- Eek! What is this...? My strength...
+9/7 ...Stay away.
+9/8 What the... Did you do this...?
+9/10 @...@
+9/11 No way! Another one?!
+9/13 @Power Kraft!@
+10/4 So far, so good, but-- Gah! What's this...? My strength...?
+10/7 ...Stay away.
+10/8 Her doing, is it? Ngh, I let my guard down...
+10/10 @...@
+10/11 There's another one!
+10/13 @Power Kraft!@
+11/4 An Awakened Dreamer nearby... Aah! Oh no... My strength...
+11/7 ...Stay away.
+11/9 @...@
+11/10 There were two of them... My senses really have dulled...
+11/12 @Power Kraft!@
+12/4 Damn it, what the hell was that attack?! This is nuts!
+12/5 Baiba! He changed shape! @Nacht@, is he @Vule@?
+12/6 ...No. He's under the @Vules@' control, but he's definitely an Awakened Dreamer.
+12/11 One raises and lowers others' abilities. The other transforms and hits hard. A nasty combination.
+12/12 They'll be just as handy on our side. Let's get 'em before they do that again!
+13/4 @Uh... Mmm...
+13/5 @Ow, ow, ow...
+13/6 Awake! You both okay? Feel sick?
+13/7 Y-yes...?
+13/8 Yeah. Where are we...?
+13/11 I'm sure you're confused, but can you remember your names?
+13/12 I'm @Annie@. @Annie Barrs@.
+13/13 I'm @Caius Qualls@... Hey, where are we?
+13/15 Huh? Y-you're... N-nooo!
+14/4 @N-no! What is this...?!
+14/7 Trouble. More @Vules@. Now that she's in her right mind, they'll attack her too, won't they?
+14/8 Yes. The @Vules@ show no mercy there. We must help her quickly!
+14/9 Stay calm! We're on your side!
+14/10 @Ah! B-but I...?
+14/11 I know you're confused, but it's dangerous on your own! Please stop running!
+14/12 @O-okay!
+14/19 I...
+14/20 I know you don't have a clue what's going on, but could you give us a hand saving her?
+14/21 Y-yeah... Sure.
+15/2 Was it me...? Am I why she ran away?
+16/3 Why? I can't remember anything...
+16/4 You may not remember it, but you used magic earlier. I'm sure you can do it again!
+16/5 Magic...? Me...?
+16/6 Use it to hold on until we reach you!
+16/7 ...All right. I'll try!
+17/4 Um, I'm sorry for all the trouble I've caused.
+17/5 Hey, now, @Annie@, was it? I'm just glad you're safe, sweetheart.
+17/6 Glad you're safe and all, but what made you run off like that?
+17/7 W-well...
+17/11 ...It was me, wasn't it?
+17/13 @...!
+17/14 I get it. You're scared of me, right? Only I can turn into... a beastman, I guess.
+17/15 I-I'm sorry. I don't know why, but... I just...
+17/17 Hmm... Oh! Maybe you're from the same world and something happened between you?
+17/20 If just getting close makes her run away, there must be a reason.
+17/21 I don't know. What... am I?
+17/24 Little point in dwelling on it. With none of us able to remember, who's to say @Caius@ is the unusual one?
+17/27 Well, that sure was some power.
+17/30 I think it's amazing...
+17/31 ...
+17/32 Um... I'm really sorry...
+17/39 @Oh, come on! You both just got your minds back. No long faces!
+17/40 @Right! Different words, different powers. Everybody different, but that's okay!
+17/41 Can't decide if that's convincing or not...
+17/50 ...Thanks, everyone.
+17/51 You were summoned from different worlds. Of course you're different. Yet you can still fight side by side.
+17/52 Perhaps that's exactly why you were chosen as Awakened Dreamers.
+17/53 Just when I thought we might be safe, the @Vules@ show up anyway. Everything about this world sucks.
+17/54 That's how much stronger @Rahu@ and the other @Vules@ have grown.
+17/61 Thanks to that battle, this area should be safe for a while.
+17/65 But the ruins are still a ways off, right? Farther from town, too. So we'll see more and more @Vules@.
+17/67 ...
+17/68 @Nacht@?
+17/69 Hm? Oh, sorry.
+17/71 Ordinary @Vules@ are no match for us. ...Let's go.
+17/79 ...Hmm.
+17/80 @Jade@?
+17/81 Oh, it's nothing. Let's go before we're left behind.
+18/4 Hey, what's gotten into you all of a sudden?!
+18/5 Oh no! I can still sense @Vules@ nearby!
+18/7 @Wh-why...?
+18/13 She seemed to bolt the moment @Caius@ got close, even though they'd been together until just now.
+18/14 This is no time to be analyzing it! We have to go after her!

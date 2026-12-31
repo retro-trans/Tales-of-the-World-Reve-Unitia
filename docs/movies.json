@@ -1,0 +1,58 @@
+{
+ "Opening.moflex": {
+  "bytes": 20816107,
+  "source": "fbdaedc16f740716706de133cbf37d8749e312161d004fddcb18ed4e827a6487",
+  "retention": "opening sequence, no dialogue cues installed"
+ },
+ "TOTW_RU_1.moflex": {
+  "bytes": 14551040,
+  "source": "b97e27cdd24ce5da4c944802adab3688c9ba82415a8bc6946240c35c60e3bf33",
+  "frames": 1894,
+  "audio": "SHA256=99111a36717f84b06e30a1dab21cb0a83a7499605894f1f22ad06e2c781c78ad",
+  "output": "bb3ca0a61929241387a8bd64ab3308f15bd79d02c43a75cfa99033303b5f78b6",
+  "patchedBytes": 9638619,
+  "cues": "c2c5a1989b598b02cb272ff6c643108dc2ba86229b7272afd407a9724bc1e806",
+  "dialogueCues": 3
+ },
+ "TOTW_RU_2.moflex": {
+  "bytes": 16832512,
+  "source": "acc8e9d40296dfd2794e67f519763808196f9b77e997ab5318a4fc10f904731a",
+  "frames": 1881,
+  "audio": "SHA256=db2ed5f1a523717491dc91dda9d0466616b3b941fe44cb8d26080c77d09e0efd",
+  "output": "58472e3db95974e2d33e3a962aa81492d08d63876697294a6ac9e9b199d98e47",
+  "patchedBytes": 14429693,
+  "cues": "05e6077853c1602bb4bbfbc543d0f72900fb5238297703c655272844a189c25f",
+  "dialogueCues": 5
+ },
+ "TOTW_RU_3.moflex": {
+  "bytes": 10199040,
+  "source": "11f527fc16f9676f321f6c1f7f2a44554f39d665bbe57f216f0bb21baaf6b3b5",
+  "frames": 1099,
+  "audio": "SHA256=96187562e30c9801de950c41d0c080ecdcabecbb17e6eefaf5a81e24e1c26f54",
+  "output": "a31a28b6796c039b42344f6a1af3aabd48177f7e7d55595ad062009c13eaff4f",
+  "patchedBytes": 11444600,
+  "cues": "98f1db94aeabad5eb7af9486d086d1a35a30082e89e5701ba0b92166cd81835f",
+  "dialogueCues": 6
+ },
+ "TOTW_RU_4.moflex": {
+  "bytes": 9050112,
+  "source": "e56751fb5acdec5d68afaf5a97660b9cac4b80e18c3b0a08b94a86287cb7af12",
+  "frames": 1110,
+  "audio": "SHA256=7a8380fa05b61976dbc331fdfdaac50d369373834971b0fe9102583601c8c96b",
+  "output": "3775bfa51112d2387ccdbca626fcfa5bc0587fe5297d1baee90dc1c68c207625",
+  "patchedBytes": 6890880,
+  "cues": "620d1c3f8beff72cf65011ab1c23ebe2fa84b8d08d75f6aa70c47f6f92fef13a",
+  "dialogueCues": 5
+ },
+ "TOTW_RU_OP.moflex": {
+  "bytes": 23820288,
+  "source": "ebba139973be7ec2529bceb8e9497af20f7335dbc7ab8b43dcbbb56b52837642",
+  "frames": 2661,
+  "audio": "SHA256=b94aaf6caf44a91ac867ae1c01ebfb5600d73cc7245a7d0242888e20bc35863c",
+  "output": "89e4e3e1deebede330bf5b851427aeb537be51a1a77824900a9058ccaa08be4e",
+  "patchedBytes": 20194293,
+  "cues": "099259f103d62e7872959453e4f2c8eefda674e2dd33f579736a34461dcd465d",
+  "dialogueCues": 0,
+  "titleCards": 1
+ }
+}

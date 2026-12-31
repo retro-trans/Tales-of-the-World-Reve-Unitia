@@ -1,0 +1,41 @@
+0/1 @@...
+0/2 @Oh, whoa!@
+0/3 Hey...?! @Ow! Watch where you're going!
+0/4 I-I'm sorry... I trip a lot...
+0/5 Don't trip on perfectly flat ground... Just @get off me.
+0/6 O-Okay@...@ @Huh? @Hey, you dropped something.
+0/7 @Ah...! That note...!
+0/8 @Wow! There's a little bear on it! How cute! @Did you draw it, @Rita@?
+0/9 @It's a cat, not a bear! @And I didn't draw it!
+0/10 Huh? But it fell out of your notebook, didn't it, @Rita@?
+0/11 @@Nngh!@ Sh-Shut up! @Just give it back!
+0/12 @Aww, but it was so cute! Hey, let me see it again sometime!
+0/13 N-@No! Absolutely not! @I said NO!!
+1/2 Y-@You... Forget what you saw the other day, okay?
+1/3 @Uh-huh! The little bear, right? Don't worry. @I won't forget!
+1/4 @I said it's a CAT! @Oh, for... I told you @to FORGET it! @D-Don't you dare tell anyone, either!
+1/5 Aww, but it was so cute... Oh, bears are cute and all, but doggies are cute, too!
+1/6 Dogs? There's nothing cute about dogs!
+1/7 They're huge, they bark all the time, they carry pipes in their mouths... @And sing victory songs!
+1/8 @Wow! @Rita@, you've seen a doggy that carries a pipe AND sings? @That's amazing!
+1/9 Huh...? Did I say that?
+1/10 Huh? ...Um, that's what I heard. Maybe I imagined it.
+1/11 Hmph, whatever... Looks like you and I will have to settle this one day.
+1/12 Settle this? @Okay, anytime!
+1/13 @(Wh-What's with this girl...? She really throws me off...)@
+2/1 Okay, today's the day we settle this! Listen, @Colette@. Cats are better than dogs! @Admit it!
+2/2 Oh, really? Hmm, doggies are cute, too. They've got fluffy tails...
+2/3 @C-@Cats have fluffy tails, too!
+2/4 Oh, and doggies go woof woof! Like this! @Woof @woof!
+2/5 Hmph... That's just noisy!
+2/6 @I know! @Rita@, why don't you try making kitty noises?
+2/7 @Wh-What?! That makes no sense! @Where did that come from?!
+2/8 I'll be the doggy, okay? @Woof @woof!
+2/9 Ugh@...@ @M-Meow@......@
+2/10 Wow, @Rita@! @You're really good!
+2/11 @Hey, this isn't about me! Anyway, @what's with you?! You've been way too familiar with me lately!
+2/12 Hmm, you think so...? @Oh!
+2/13 Then to make friends with you, @Rita@, I'll call doggies kitties from now on. Okay?
+2/14 @Wh-What?! That doesn't solve...
+2/15 Kitties are so cute, aren't they? They wag their tails when they're happy!
+2/16 @(D-Did I... lose...?)@

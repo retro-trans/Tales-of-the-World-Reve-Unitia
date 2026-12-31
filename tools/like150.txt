@@ -1,0 +1,43 @@
+0/3 @Hup! There's one down!
+0/4 You're so strong, @Loni@. You've got that... "big brother you can count on" thing going.
+0/5 @Oh, young man! You've got a keen eye!
+0/6 @...Though you do say some weird things sometimes.
+0/7 @Hey, what happened to the compliment?!
+0/8 But seriously, I wish I had a big brother like you, @Loni@. You're fun to talk to, cheerful and strong.
+0/9 Big brother, huh... Yeah, yeah! I like the sound of that!
+0/10 @Okay, @Caius@. Think of me as your big bro! Count on me for anything!
+0/11 @C-count on you? Uh...
+0/12 Fair point. Okay, your big bro'll set a good example! Follow me, @Caius@!
+0/13 @O-okay!
+1/3 @...@Loni@. I know I said I'd follow you, but...
+1/4 What's wrong, little bro? Got a problem? You can tell your big bro @Loni@ anything!
+1/5 @Ugh... Um, @Loni@, aren't you a little... overprotective?
+1/6 Me? Nah, you're imagining things.
+1/7 I don't know if I've got siblings either, but piggyback rides between brothers our size?!
+1/8 Of course I'd carry my hurt little brother! And I couldn't even do it. You ran off at full tilt!
+1/9 @Of course I ran! If you carried me for every little scrape, I'd spend my life on your back!
+1/10 And quit yelling "Are you okay, my sweet little @Caius@?!" in the middle of battle!
+1/11 You startled everyone!
+1/12 @Ha ha ha! Going through your rebellious phase, @Caius@? What am I gonna do with you?
+1/13 @Th-that's enough! @Loni@, you can quit treating me like your little brother!
+1/15 @...I see. ...Sorry.
+1/17 @Oh...
+2/3 @Yah! Hyaaaah!
+2/6 ...Guh!@
+2/8 @@Caius@! You okay?!
+2/9 I-I'm fine, @Loni@! Whoa, no piggyback rides or carrying me in your arms, seriously--
+2/10 @Eat this! Double Strike!
+2/13 @W-wow...
+2/14 On your feet, @Caius@! You try to fight alone and charge too far ahead.
+2/15 The guys behind you can cast spells. Some can shield you. Count on me and the others sometimes, okay?
+2/16 I dunno... I feel like I knew someone who was always pulling reckless stunts like you...
+2/17 I can't just leave you alone. Even if I'm not really your big brother.
+2/18 ...
+2/19 @...Sorry. You really are a good big brother, @Loni@.
+2/20 @Oh, reinstated as big bro! Let's have a look, my sweet little @Caius@. Where's the wound--
+2/21 Aaah! Absolutely NO piggyback rides!
+2/22 Kidding. I'm not stupid enough to force something on someone who hates it.
+2/23 Besides, even if I'm not your big bro, we've been pals for ages, right?
+2/24 You can trust the great @Loni@ to watch your back.
+2/25 @Ha ha, yeah. ...Okay, I'm going for that @Vule@ next. I'm counting on you, @Loni@!
+2/26 @Yeah, I'll cover you or whatever you need, @Caius@!

@@ -1,0 +1,51 @@
+0/1 Hehehe!
+0/2 Hey, someone's in a good mood, @Norma@.
+0/3 @Oh, @Lukey@! Look, look! Treasure from that @Vule@ I just beat!
+0/4 I've never seen anything so sparkly. @It's gotta be worth a fortune! Jealous?
+0/5 @You think that's something special@...?@
+0/6 @We've got way better stuff at my house@...@
+0/8 @(...Huh? What's at my house again...?)@
+0/9 @Huh? Wait, what?! @Lukey@, is your place, like, packed with treasure?! @Any ancient treasure maps?!
+0/10 @What?! Uh, no@...@
+0/11 ...@Ooh, now that's good to know!
+0/12 Maybe I'll pop over for a look sometime! @Hehehe!
+0/13 @(Damn it, I can't remember...! What about my house...?!)@
+1/2 Hey, hey, @Lukey@!
+1/3 @Wh-What?
+1/4 @@Lukey@, what's your house like?
+1/5 @Wh-What do you mean, what's it like?
+1/6 @Is it like a king's castle? Made of solid gold and shining all over?
+1/7 @Who'd live in a castle like that?!
+1/8 @Hmm, not quite that fancy? Still, I sure would love to visit your place just once, @@Lukey@. Just saying!
+1/9 Bet there's a whole pile of jewels at the bottom of the tub, @free for the taking!
+1/10 @Like hell there is! ...Well, I don't remember, so who knows.
+1/11 @Oh, hey, hey! @Lukey@, the treasure at your place is even better than this, right?
+1/12 @Y-Yeah... Probably.
+1/13 @So what's it like? All shiny and sparkly?
+1/14 @Do you care about anything besides shiny stuff?!
+1/15 @Don't worry! I won't tell anyone! Just let me sneak a peek! Heck, fork it over--!!@
+1/16 @Pretty please? Looking won't cost you anything.
+1/17 @...That look on your face is bad news.
+2/2 Hey, hey, @Lukey@! @Lukey@!!
+2/3 @Gah! Y-You again?!
+2/4 It's about my house again, right? ...@Look, the thing is, I don't think I remember anything to begin with.
+2/5 @Whaaaat?! I mean, I've got amnesia too, but that's seriously bad!
+2/6 @You don't even remember where you live? That's awful! That's just heartbreaking!
+2/7 It is...? But @you don't remember much about yourself either, right?
+2/8 @Forget about me! Let's find your house together, @Lukey@! @Everyone's gotta be worried sick!
+2/9 You think so? @I wouldn't know. Can't remember@...@
+2/10 Wait a sec. @You're actually worried about me, huh?
+2/11 @Duh! We're friends, right?
+2/12 Friends, huh... @Hmph. That's kinda nice.
+2/13 Right? Right? Friends are great! @Okay, here.
+2/14 <MTP>[8,5]...@What's that hand for?
+2/16 Give your good friend @Norma@ here @some treasure!
+2/17 ...Huh?
+2/18 @I said, @Lukey@, be a pal and share some of that treasure back home with @Norma@, @pretty please!
+2/19 @What?!
+2/20 @Let's find that treasure... I mean, your house, @Lukey@! @Yeah!
+2/21 @Hey, what's with the one-woman pep rally?
+2/22 @Jeez, so you're just after the treasure after all@...@
+2/23 @What's wrong with that? @Lukey@ gets to go home, I get treasure... @Two birds with one stone!
+2/24 Hehe! I do a good deed AND get treasure. @I'm on fire!
+2/26 Well... Even if she acts like that, she does worry about me a little. @Probably@...@

@@ -1,0 +1,37 @@
+0/1 @This'll finish you! Fireball!
+0/3 ...@Well, that's what you get for taking me on.
+0/5 Your magic always amazes me, @Rita@! @Especially that Fireball just now. So powerful! That was so cool!
+0/6 Oh, really? Well, thanks.
+0/7 @Magic's great. I wish I could use it. Hey, @Rita@, could you teach me magic?
+0/8 @What?! Why should I go to all that trouble...?
+0/9 @Please. I want to try casting a spell, too!
+0/10 @You must be joking. Forget it. In the first place, magic is--
+0/11 @Oh, sorry! I've got to go. @I'm counting on you, then!@
+0/12 @Hey, wait! @Let me finish talking!!
+1/1 Instructor, @I look forward to your guidance!
+1/2 I-Instructor? Oh, you...
+1/3 @W-Well, fine. Since you insist, I'll make an exception and teach you.
+1/4 @Yes, ma'am! Thank you!
+1/5 First, to use magic, you need to understand the formula for the spell you want to cast.
+1/6 You take the formula apart in your head, reconstruct it and refine it into a spell. Then it manifests.
+1/7 U-Um...?
+1/8 @Put simply, to cast Fireball, just picture the formula for fire in your head while you chant.
+1/9 @There. Got it? Now focus!
+1/10 @What?! That's it?! Oh, I mean... @Yes, Instructor! Um, picture the formula for fire...
+1/11 @Flickering flames, give chase! Fireball!
+1/12 @...@@No good. You've got no talent for it. Give up.
+1/13 @E-Even if you put it that bluntly, I'm not going to cry...!
+2/2 @Ugh. ...Are you seriously still sulking? @So annoying.
+2/3 @Instructor @Rita@...!! Is it really hopeless if I have no talent...?! @Do I have to give up...?!
+2/4 Obviously. ...Ugh. How stupid.
+2/5 Ngh...! @That's so harsh!
+2/6 You can't help having no talent for magic. Besides, you've got a gift for the sword. Isn't that enough?
+2/7 ...Are you trying to cheer me up?
+2/8 @N-No! Of course not! But it's a fact that you've got a talent I don't.
+2/9 @...I understand. I swear I'll protect you with this sword, @Rita@!
+2/10 So since I can't cast spells, keep showing me all the magic you can!
+2/11 @Ugh, why are you so fired up?! It's annoying!
+2/12 ...Well, if you want to see it that badly, I'll stand behind you and blast @Vules@ with spell after spell.
+2/13 @So stay in front of me and keep the @Vules@ from interrupting my casting.
+2/14 @You'd better be grateful!
+2/15 @Yeah, I'm counting on you, @Rita@!

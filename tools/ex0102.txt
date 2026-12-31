@@ -1,0 +1,282 @@
+0/3 @Looks like there aren't any @Vules@ around here.
+0/4 @Yeah. Thank goodness the @Vules@ haven't taken over everywhere.
+0/10 @Yeah, here is pretty place. @Tern@, you safe now!
+0/11 @Yes!
+0/16 @...Whoa!
+0/19 What was that?!
+0/22 ...@@Lloyd@'s gone!
+0/23 @Whaaaat?! W-where'd he go?! @We have to find him!
+0/32 Everyone, @there's a hole in the ground here!
+0/35 @Whoa, you're right. That's dangerous... @Did @Lloyd@ fall in?
+0/43 ...Yes. He fell in.
+0/44 @Wait, @Sophie@, you saw him fall?!
+0/45 Yeah...
+0/46 @Uh, um, I'm not blaming you or anything...
+0/52 @Lloyd@! You okay?!
+0/62 Yeah... @Wait, @whoa!
+0/65 @Hey! What's with you?!
+0/67 Aaaah!@
+0/68 @Get back here!@
+0/73 @Th-there's s-someone else down there...!
+0/74 We can't just leave @Lloyd@ down there! @Let's go, everyone!
+0/82 @@Lloyd@! Are you hurt?!
+0/83 @N-no. I'm okay, somehow. ...What the heck is her deal?! @Watch out, guys!
+0/84 ...Guh heh heh...!
+0/86 @Who are you?!
+0/95 @Hmm? Me? I'm @Harold@. @Harold Berselius@. @And this is... Who were you again?
+0/96 @Leon@! @You made us introduce ourselves five minutes ago and you've already forgotten?!
+0/97 @Oh, right, right. You won't let me study you, so I'm not interested.
+0/98 @And this one is... @What's your name again?
+0/99 ...E-@@Emil@...
+0/100 There you have it. @Pleased to meet you!
+0/107 @Huh? ...@Oh, right. You too...
+0/108 She really throws me off...
+0/114 @Hey, isn't this hole fascinating?! It keeps raining people and monster things!
+0/115 @Well, I fell down here too.
+0/116 @Honestly, I was getting bored. Can't get out, and I've finished studying this monster.
+0/117 These two came along later, but they put up a fight when I tried studying them.
+0/118 @Of course we put up a fight!
+0/119 @What? I just asked if I could take a little look at you.
+0/120 We fought back because the way you wanted to look at us was terrifying...!
+0/127 ...Study you...? What did she try to do?
+0/142 @...Hey, @Tern@, are these people Awakened Dreamers too?
+0/143 @U-um... I think so. But the @Vules@ don't seem to have them under their spell...
+0/146 @Hey, done talking? ...Great! @Time for me to study you!
+0/147 ...Study us? What exactly does that entail?
+0/148 @Oh, all sorts of things. Don't worry! @I'll cut you open nice and neat and sew you back up.
+0/149 @Cut us open?! @You mean s-surgery?! @No way!
+0/150 @Here I go! @Now, you two, fight hard and catch these people for me, okay?
+0/151 @Or I'll use you two instead.
+0/157 N-@no...! W-@we've gotta do something, @Leon@!
+0/158 @If we don't do what she says, she'll start chasing us again...!
+0/164 @...Hey, @Harold@. Are you sure the @Vules@ haven't affected you?
+0/165 @Vules@? @Oh, these monsters are @Vules@? They have some effect? Huh. I feel fine so far.
+0/168 You're remarkably calm.
+0/169 @Sure! I just got here. A @Vule@ fell in a bit ago, so I took it down and studied it.
+0/173 @Y-you WHAT?!
+0/174 @It was fascinating! @So let me study you too!
+0/177 @Absolutely NOT!
+0/178 ...Hmm? @Oh, looks like we've got more samples!
+0/181 Again...?
+0/184 @Huh? What's a sample?
+0/187 W-w-whoa! @Vules@!
+0/191 You again? @Oh, please. I'm through with you guys.
+0/195 @W-what do we do...?!
+0/196 @Isn't it obvious? This!
+0/197 ...A rock?
+0/199 @Yep. And I throw it from here.
+0/202 @Whoa! @What the hell are you doing behind me?!
+0/203 @There we go! @Yoo-hoo, @Vules@! The one who threw the rock was @this guy!
+0/204 @What?! Hey!
+0/211 @Eek! The @Vules@ are coming this way!
+0/218 ...So the @Vules@ are all @y-@o-@u-@rs!
+0/219 @Now, @Leon@, @Emil@! If you want to keep your bodies intact, fight hard and beat them!@
+0/222 @You monster!
+0/223 @Ugh, I don't want to fight, but I can't lose...! I'm sorry...!
+0/230 @Oh, for crying out loud! What's WRONG with these people?!
+0/232 ...Here they come!
+1/4 Would you put your weapons down? We have no reason to fight!
+1/5 No reason to fight?! Of course we have one!
+1/6 @Damn right! If we don't beat you, that woman's gonna cut us up! Just like that @Vule@!
+1/7 ...Huh?
+1/10 What is the meaning of this vulgar language?!
+1/13 That's hardly the point.
+1/16 ...He's like a whole different person.
+1/17 @...Shut up! Just go down already!
+2/4 Guh heh heh! Hurt? Hold still for a bit, that's all. @Even better if you never move again.
+2/5 @Sh-she's dangerous...! Are you really, REALLY sure the @Vules@ haven't affected you?
+2/6 @Who knows?
+2/7 ...If we don't fight in earnest, she may well kill us...!
+2/10 @Yeah, you're right. ...Everyone! She seems to use powerful dark attack spells! Watch out!
+3/4 ...Hmph. You lot just won't give up.
+3/5 @Hey, why don't you join us and stop that @Harold@ woman? If we work together, we can...!
+3/6 @Don't be ridiculous!
+3/7 @...?!
+3/8 Easy for you to say! You weren't dumped in a strange place with that woman hot on your heels!
+3/11 @...Th-that does sound scary...
+3/12 Listen. I'll defeat you, capture that flying creature and get out of this absurd place, whatever it takes!
+3/13 @...So stay out of my way!
+3/14 He won't listen. But we can't let him take @Tern@ either. ...Do we have to fight?
+4/4 Go down already, @you weaklings!
+4/5 @...You seem awfully different from before. You ARE the same person... right?
+4/6 How the hell should I know?! Just go down already!
+4/7 I do think we ought to correct that language of yours.
+4/10 @Yeah! The girl you like's gonna hate you if you talk like that!
+4/11 @...@
+4/12 @H-huh? Did I hurt your feelings?
+4/13 @Perhaps that struck a chord in his memory?
+4/14 ...? My memories...? @Tch! What the hell's that got to do with it?! @Just go down already!
+5/5 @...W-we won...!
+5/11 Hah, hah... @Ngh...!
+5/12 @Oww... That hurts...
+5/13 @Oops, I lost. And I thought I'd finally get to study people from another world.
+5/17 Another world...? @Do you have your memories?
+5/18 @Memories? ...Oh, now that you mention it, I don't.
+5/21 Um, um, these people are definitely Awakened Dreamers who were summoned here too!
+5/22 They probably haven't been here long. I think that's why the @Vules@ didn't get to them.
+5/23 @Ooh, what's this? Tell me more! And can I study you while we're at it? I'll sew you up nice and neat!
+5/24 @A-aaaaaaaaah!
+6/5 ...@Revalia@, the world of dreams?
+6/6 We're asleep in the real world, and when we come here, we lose our memories of home...
+6/7 And there are beings called @Vules@ in this world. If they affect us, we lose our minds...
+6/8 We just happened to escape that fate, then.
+6/9 @Yeah, that's right.
+6/13 @Hmm. So that's why I can't remember. I'm asleep in the real world right now? Something's off.
+6/14 @I-is something wrong?
+6/15 I feel like I saw a light, or... @something going KABOOM!
+6/24 @Kaboom?
+6/25 An explosion?
+6/26 @Yep. I can't remember, but I'm pretty sure I was doing something. An experiment of some sort.
+6/27 Is that specific or vague...? I can't tell.
+6/32 @Then maybe @Harold@ isn't asleep back home. Maybe some kind of explosion knocked her out...
+6/33 @K-knocked out...? Well, I guess she's asleep either way.
+6/38 @That sounds painful...
+6/39 Imagine waking up back home to find you're injured...
+6/52 ...Then what about us?
+6/53 I-I think you were all summoned at almost the same time. You just happened to fall in the same hole...
+6/54 What?! Why, you...
+6/55 @...You little bastard!
+6/56 None of this makes any damn sense! You drag us here without asking @and dump us down a hole?!
+6/57 @Couldn't you have picked a better spot?!
+6/58 @...@
+6/61 @...He rather stole your thunder, didn't he?
+6/62 ...Shut up.
+6/68 ...@Leon@, @Emil@... @Don't fight.
+6/82 @Let's get out of here. I have a feeling we shouldn't stay here too long.
+6/83 @But we fell down a hole, remember? How do we get back up?
+6/84 @How about tying a rock to a rope and throwing it up there? It might catch on a tree!
+6/87 @Rejected. Utterly unrealistic. For one thing, I doubt any of us has a rope.
+6/88 @Oh, yeah?! Well, have YOU got a better idea?!
+6/89 Let's see... What if we all tore a few strips off our clothes? We could use those as a rope.
+6/92 @Why, @Flynn@! Are you asking us to cut up our clothes?!
+6/93 @Y-you creep! Absolutely NOT!
+6/99 @Let's see. If you all volunteer as raw materials, I might be able to make something.
+6/100 H-@Harold@, I think you just said something pretty awful like it was nothing...
+6/109 @...Um...
+6/110 @...Ugh. The very thought of traveling with you people makes me sick.
+6/111 @Then want to stay here by yourself?
+6/112 @No.
+6/113 @Um, excuse me...
+6/125 What a pickle...
+6/126 @Hey, are we gonna spend the rest of our lives down here?!
+6/127 There must be another solution.
+6/130 @Right. We can't give up. There must be some way...
+6/146 @EXCUSE ME!
+6/147 @I think... I've got a rope...!
+6/149 @...@
+6/151 @...Next time, speak up a little sooner...
+6/161 Well, now that we've found a happy solution, shall we get back to the surface?
+6/162 ...You really are something else...
+6/177 @...Hey, @Leon@, I'm glad we made it out okay...
+6/178 ...Yes. Any longer with that @Harold@ woman and I'd have gone mad even without the @Vules@...
+6/179 @...Oh, you did say that woman, @Harold@, chased you around. ...My deepest sympathies.
+6/182 @A-anyway, more @Vules@ could show up. Let's hurry back to the Rufres town.
+6/193 Hey.
+6/194 Hm? Oh, @Leon@. What is it?
+6/195 ...I'm going with you. I won't hear any objections.
+6/196 @My! What brought this on?
+6/197 I don't trust you to manage on your own.
+6/200 @What's that supposed to mean?! You think we're too weak?!
+6/201 ...I spoke to the people here. I... must return to my world. They said I could go right now.
+6/202 However...
+6/203 The world you live in might be destroyed.
+6/204 Exactly. I'm hardly going to leave things to you and let my world perish.
+6/207 @Hee hee! Why don't you just come out and say you'd like to join us?
+6/208 @Sh-shut up!
+6/209 @Welcome, @Leon@. I'll feel a lot better with you along.
+6/210 @...Sh-shut...!
+6/213 @Aha! You're blushing, @Leon@! @Don't tell me all that attitude is just an act!
+6/214 @Shut up!
+6/215 Come on, you two. Don't tease him. Let's go, @Leon@. From now on, we're comrades in arms.
+6/216 Comrades...
+6/217 Hey, what's wrong? You look a little pale.
+6/218 ...Nothing.
+6/219 Did that bother you?
+6/220 @No! ...I can't deal with people as earnest as you. You almost... remind me of someone.
+6/221 Maybe there was someone like me in your world.
+6/224 @Perhaps it was you, @Flynn@. You never know.
+6/225 @Oh dear. I'd hate for you to dislike me.
+6/226 ...I never said I disliked you!
+6/229 @You sure can't be honest, can you?
+6/230 You too! Loud women like you get on my nerves!
+6/231 @W-whaaat?! Me too?!
+6/234 Hee hee. @Welcome, @Leon@. Memories or no, we're comrades and friends.
+6/235 Y-yes...
+6/240 When I hear words like "comrades" and "friends"... it hurts a little...
+6/241 Is it because I have no memories?
+6/242 But perhaps... it's not so bad.
+6/243 @Leon@! What are you doing? We're leaving you behind!
+6/244 @...Shut up! Don't tell me what to do!
+6/253 @Oh, there you are! I've been waiting!
+6/254 @Harold@. What's up?
+6/255 Thought I might come with you guys.
+6/256 That's sudden. What brought that on?
+6/257 @Not a single one of those Rufres will let me study them. Now they fly off the moment they see me!
+6/261 @...Well, of course they do. With your methods...
+6/262 And I'd sew them up so neatly they wouldn't even have scars.
+6/263 @...Hey. If we don't do something here, our world goes bye-bye, right?
+6/264 @Yeah, that's right.
+6/265 Guh heh heh! The world's on the brink of destruction, all because of a dream. @Fascinating!
+6/269 @Fascinating...? This isn't a game!
+6/270 I know that.
+6/271 @Well, as long as you know.
+6/272 @Then it's settled! My spells should come in handy, so leave it to me! ...Shall we?
+6/274 @...Hey, @Asbel@, I was thinking.
+6/275 Hm?
+6/276 You think @Harold@ would be any different if the @Vules@ got to her?
+6/277 @...Good point.
+6/278 @Vules@ or no Vules, she'd still go, @"Let me study you!"
+6/282 @Ha ha ha! Maybe. ...But I wonder.
+6/283 Huh?
+6/284 Sometimes the cheeriest people carry the heaviest burdens and hurt the most inside.
+6/285 ...You can't judge a book by its cover, huh?
+6/286 Yeah. ...@Oops. If @Harold@ hears this, I'll be @Harold@'s next test subject. Let's go.
+6/288 Thinking back, it scares me to imagine what would've happened if the @Vules@ had gotten to her then.
+6/289 @...Same here. Same words, maybe, but very different attacks. She's dependable... on our side.
+6/290 @Ha ha ha! That's for sure.
+6/299 @Um, everyone!
+6/300 Oh, @Emil@. @What's up?
+6/301 @I... I'd like to go with you too... please.
+6/302 @H-hey, your legs are shaking! You don't have to force yourself, you know.
+6/303 @P-please hear me out! Since I got here, I've been thinking... Maybe there's something I can do.
+6/304 And I... I have to get stronger. Back home, there's someone whose respect I want to earn...
+6/305 You remember...?
+6/306 ...No, I don't. I just feel like... there was someone like that. But even if there wasn't, it's okay.
+6/307 @I want to do what I can. Then I want to go home. I think that'd... give me some confidence.
+6/308 You sure don't look very confident. You were like a different person in battle, though.
+6/309 Do I... scare you when I fight?
+6/310 Not at all. We can count on you.
+6/311 @Yeah. @Emil@'s still @Emil@, right?
+6/312 @...Thank you! Um, so...
+6/313 Of course! Come with us, @Emil@.
+6/314 I'm glad to have another ally.
+6/315 What a relief...! @I'll do my best!
+6/316 @Hey, how about you drop the formalities for a start? We're friends, right?
+6/317 Friends...?
+6/318 @Huh? Aren't we? We're traveling together, so we're all teammates and friends, right?
+6/319 @Yeah...!
+6/321 @H-hey, wait! Why do you look like you're gonna cry?!
+6/322 No, sorry. I'm just... so happy.
+6/323 Maybe it's to do with your memories too. Must've taken courage just to come talk to us.
+6/324 Courage...
+6/325 You're gonna make a lot of friends, @Emil@.
+6/326 ...@Yeah. Thank you...!
+6/331 Courage...? Courage is... what turns dreams into... Huh? How did it go?
+6/332 I have a feeling those words were important... I can't remember, though...
+6/333 Heeey! What's up?
+6/334 Oh, nothing. ...I'll do my best!
+7/1 @Good, that's it! Keep it up, everyone!
+7/2 @Yeah! ...Wait, @hey, @Asbel@! Look up!
+7/3 @Wha...!
+8/3 @Eek! @Vules@! Why are they falling in here again?! @And so many of them!
+8/4 Reinforcements or coincidence? Either way, we don't need any more enemies...
+8/5 @U-um, we're in trouble! The @Vules@' presence is getting stronger! @Those people are in danger!
+8/6 Is it stronger because there are more @Vules@, or did it draw more @Vules@ here...?
+8/7 Either way, there's more of a chance those three will fall under their sway.
+8/8 @Y-yes!
+8/11 This is bad... Everyone! Let's finish this before something happens!
+8/12 @Right!
+9/0 Your name's @Leon@, huh? Good to meet a fellow Awakened Dreamer!
+9/3 ...I just said I'm going to defeat you! How can you be so carefree?!
+10/0 Nothing personal, but you're gonna die!
+10/3 No way! I'm not letting you beat me! ...Besides, you're kinda cute.

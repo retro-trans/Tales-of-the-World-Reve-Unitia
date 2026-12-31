@@ -1,0 +1,45 @@
+0/0 ...Okay, that should do it. @There we go, all done.
+0/2 Y-@Yuri@? What are you doing?
+0/3 @Hm? What's it look like? Cooking.
+0/4 @Yeah, I can see that... But why cook here, of all places, and now?
+0/5 @An army marches on its stomach, right? Well, time to dig in!
+0/6 @Huh? Wait, you're really going to eat here?
+0/7 ...When else am I gonna eat? Want some curry?
+0/8 Huh? No, I@...@
+0/10 ...Oh.
+0/11 @That was one heck of a growl from your stomach.
+0/12 @Ugh, th-that's...!
+0/13 @No point being stubborn about it. ...Here, have some.
+0/14 @...Are you sure?
+0/15 @Yeah. There's enough for you too, so don't worry about it.
+0/16 @Thanks! All right, here goes!
+1/0 @There, one curry coming up. Turned out pretty well again. Okay, @time to dig--
+1/1 @@...@@@......@
+1/2 @Why don't you quit skulking around over there and come on out?
+1/4 @Hahaha... You noticed?
+1/6 @Oh, it's you again.
+1/8 @Sorry. The thing is, @Yuri@... I think curry's my favorite food. Hard to tell without my memories@...@
+1/10 Huh. Well, whatever. Here, you want some too, right?
+1/13 @Oh! Thanks! I'll dig right in!
+1/15 @You had a spoon on you the whole time?! ...You came here ready to eat!
+1/17 @Mmm, this curry's amazing!
+1/19 @Jeez, what am I gonna do with you?
+2/0 @All right, that oughta be plenty.
+2/1 @Um, excuse me@...@
+2/2 ...Knew it. Figured you'd show up. @Got your curry all ready for you.
+2/3 @Thanks, @Yuri@! I feel bad about you always feeding me, so I brought this today!
+2/4 ...@What's this? Honey?
+2/5 @Yeah! You pour plenty of honey over the curry like this...
+2/6 @Hey, what are you doing?! That's way too much!
+2/7 @Nothing goes better with curry than honey! ...Mmm, just as good as I thought!
+2/8 @Seriously...?
+2/9 @@Yuri@, try it and you'll see.
+2/10 @...Hey, you're right. Surprisingly good. Still way too much honey, though.
+2/11 @See? They're a perfect match!
+2/12 @......
+2/13 @......@
+2/14 @Ahh, that was delicious! Thanks for the meal!
+2/15 @Sure thing. Glad you liked it.
+2/16 @@Yuri@, you're a really good cook. Mind making this again sometime?
+2/17 @Yeah, yeah. Go easy on the honey next time.
+2/18 @Right, I'll be careful!

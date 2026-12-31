@@ -1,0 +1,38 @@
+0/3 Staaare...
+0/4 What's up, @Sophie@? You've been staring at me for a while.
+0/5 @Oh, sorry.
+0/6 No need to apologize! What is it? Something catch your eye?
+0/7 @Marta@, um...
+0/8 @Go on, tell me anything!
+0/9 What's in that pouch on your hip, @Marta@?
+0/10 Oh, this? Um, first there's my weapon, and then...
+0/11 And then?
+0/12 @Hee hee! It's packed with a girl's secrets!
+0/13 A girl's secrets...
+1/3 @Marta@, I want to ask you something.
+1/4 @Of course! Ask me anything!
+1/5 Those girls' secrets you mentioned the other day. I want to know more about them.
+1/6 @Right, right! You're a girl too, @Sophie@. Of course you're curious. Um, for instance...
+1/7 For instance?
+1/8 Look, @Sophie@. You've been fighting so hard you've got dirt on your cheek!
+1/9 Oh, a handkerchief...
+1/10 Just wipe gently like this... There, all clean!
+1/11 Thank you.
+1/12 @That's girl secret number one! Always look your best!
+1/13 @Always look your best. Okay, I understand.
+1/14 Here, you can keep that handkerchief.
+1/15 Really?
+1/16 @Of course!
+2/3 @Marta@, got a minute?
+2/4 @@Sophie@! You're always using that handkerchief I gave you. I'm glad you like it!
+2/5 That's what I wanted to talk about.
+2/6 Sure, what's up?
+2/7 This... It's for you, @Marta@.
+2/8 Oh, the handkerchief. You came all this way to return it? You didn't have to... Wait, huh?
+2/9 I looked for one like it. Will you take it?
+2/10 @Wow! Does that mean we've got a matching pair?!
+2/11 A matching pair...! Do we match now, @Marta@?
+2/12 @Perfectly, @Sophie@! I'm so happy! Our matching pair can be our little secret!
+2/13 Our little secret. Is that a girl secret too?
+2/14 @You bet it is! Thanks, @Sophie@! I'll treasure it!
+2/15 @Yeah!

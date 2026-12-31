@@ -1,0 +1,58 @@
+0/2 @Hey, hey, @Tear@, sweetheart. What do ya think of me?
+0/3 @What?! Wh-What do I think...? I don't feel anything for you!
+0/4 @Wow, right to the point!
+0/5 @Ah, sorry. Didn't mean it like that. How do I put it? Just wondered if you'd heard anything about me.
+0/6 @I-I'm sorry...! You mean your reputation.
+0/7 @Right, right! So, how's it lookin'?
+0/8 Um, "shallow"?
+0/9 @Ouch!
+0/10 ..."Never takes anything seriously"?
+0/11 @Ouch, ouch!
+0/12 ...And "puts on an act"?
+0/13 @...@
+0/14 @Oh! I-I didn't say that! It's just what I heard. Don't take it the wrong way.
+0/15 @I see... So that's how they see this old man... Well, figures.
+0/16 ...Say, @Raven@, why did you ask me about your reputation?
+0/17 Ah... That's this old man's little @se@cre@t!
+0/18 @But if you just HAVE to know, @Tear@, sweetheart, I might be persuaded to tell ya!
+0/19 N-No, thank you.
+0/20 @Aw, shucks. This old man's crushed...
+0/21 @Well, that helps, @Tear@! See ya!
+0/23 @......@
+1/2 ...Say, @Raven@. I've been thinking about our conversation.
+1/3 @Oh! Don't tell me you're askin' me on a date!
+1/4 A young thing like you comin' up to me, @Tear@! @You've made this old man so hap--
+1/5 That's what I mean, @Raven@.
+1/6 @Huh?
+1/7 The way you act and the things you say... Well, sometimes they seem unnatural to me.
+1/8 As though... you're plotting something, for instance.
+1/9 @...@
+1/10 Tell me. What's on your mind, @Raven@?
+1/11 @...@
+1/12 @Uh-oh. Is this old man under suspicion?
+1/13 Maybe I am "putting on an act" like you said, @Tear@... Can't blame ya for bein' suspicious, I guess.
+1/14 @But the thing is, I don't really know myself, either. See, we've all lost our memories, right?
+1/15 @...@
+1/16 Hard to believe, but like you all, @Tear@, I'm from another world and I've lost my memories.
+1/17 I wanna remember who I am, so if I can, I'd like to work with everyone to get back home.
+1/18 ...Will that do for an answer?
+1/19 ...Of course. I shouldn't have said those things to you. ...I'm sorry.
+1/20 @Well, @Tear@, aren't you a good, honest girl?
+1/21 N-No, I'm not. I'm really sorry! ...W-Well, I'll be going now.
+1/23 Heh... Someone actually took an interest in me. Makes this old man kinda happy, I tell ya.
+2/2 @Hey, @Tear@! Thanks for chattin' with this old man the other day!
+2/3 Y-You don't have to thank me... I said some awful things to you.
+2/4 @Nah, not at all, @Tear@, sweetheart.
+2/5 @How do I put it? Talkin' to you took a load off my mind, @Tear@.
+2/6 I see... I'm glad, then. I'm truly sorry I doubted you.
+2/7 I told ya, don't worry about it.
+2/8 Say, you said you don't understand yourself, right?
+2/9 Yeah, that's right.
+2/10 I've decided to think of it this way. "You are you."
+2/11 @...?@
+2/12 Even if everything you say and do seems a little forced, I'll accept that as part of who you are.
+2/13 I see... "You are you," huh...
+2/14 D-Did I say something out of line again?
+2/15 ...@Nah! I knew it, @Tear@... You're the best!!
+2/16 @Wh-Wh-What... What's that supposed to mean?!
+2/17 Just that, @Tear@, @you're a real sweetheart! Thanks a million!

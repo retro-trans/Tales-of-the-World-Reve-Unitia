@@ -1,0 +1,42 @@
+0/0 @Hmm. This is quite...
+0/2 @Milla@? What are you doing?
+0/3 Ah, @Natalia@. I was a little hungry, so I'm having a bite to eat.
+0/4 My... You're eating in a place like this?
+0/5 @Yes. As they say, you can't fight on an empty stomach.
+0/6 Hehe. Quite true.
+0/7 @Natalia@, eating truly is a wonderful thing!
+0/8 You sound as though you'd never eaten a meal until quite recently.
+0/9 I wonder. I don't remember much...
+0/10 But I agree with you about the joys of dining.
+0/11 I know! @Won't you let me cook for you next time? @I'll put all my skill into it!
+0/12 @Oh, an excellent idea! @I'll leave it to you.
+0/13 @Yes, you have a treat in store!
+1/2 @Milla@, your meal is ready! Today's dish is my finest work.
+1/3 @Ah, it's finally ready. I was just beginning to feel hungry.
+1/4 @Please, don't be shy. Eat your fill!
+1/5 @Very well. I'll dig right in--
+1/6 @@!!
+1/7 @M-@Milla@?! What's the matter?!
+1/8 @Urgh! Th-This... I've never tasted anything like it...!
+1/9 @Mysterious spongy lumps in a gooey liquid of a most inedible hue. The taste defies description--
+1/10 ...In short, you're saying you don't like it...
+1/11 @No, this must be your signature flavor, @Natalia@. I'll savor every bite of your original creation.
+1/12 @@Milla@...! @To think you'd eat my cooking with such delight...!
+1/13 Hm? No, I suspect "delight" is a little different from what I feel.
+1/14 I'll cook for you again next time!
+1/15 Yes, I look forward to it. Your meals are an expression of who you are.
+2/2 @Milla@, I've cooked another meal for you! Please, try it right away.
+2/3 @Y-Yes. Thank you. I'm delighted.
+2/4 @Milla@? You look pale. Is something the matter?
+2/5 @No. I don't know why, but when I see your cooking, my stomach...
+2/6 That must be hunger! Come, eat it while it's hot!
+2/7 @Y-Yes. Very well. I'll eat.
+2/8 @...@
+2/9 Oh, what's the matter? You seem to be eating more slowly than usual...
+2/10 Hmm. I don't seem to be very hungry today. I know, @Natalia@. Why don't you join me?
+2/11 Oh, may I?
+2/12 @Yes. I doubt I can finish it alone. I can't let your cooking go to waste.
+2/13 @Very well. Dining is more pleasant with company, after all. I'll just have a bite--
+2/14 @@!!
+2/15 @It's gooey... and spongy...
+2/17 @H-Hey, @Natalia@?! Answer me, @Natalia@!

@@ -1,0 +1,79 @@
+0/2 Excuse me, @Rita@!
+0/3 What?
+0/4 Are you hurt?
+0/5 No.
+0/6 I see. I'm glad! Please be careful not to get hurt in the future, too!
+0/7 ...What's with you? Mind your own business. Leave me alone.
+0/8 ...Oh! A @Vule@! Be careful!
+0/9 I know! @Don't you ever listen to people?
+0/10 @Rita@! @Look! I've found a beautiful flower!
+0/11 Hey, listen when I'm talking to you! @You just said there was a @Vule@ yourself! @We're in battle!
+0/12 Oh...
+0/13 You're @Estellise@, right?
+0/14 Oh, yes. But everyone calls me @Estelle@...
+0/15 You've been babbling nonstop. Could you quit getting in my way?
+0/16 I-I'm sorry...
+1/2 @Rita@, what's wrong? You seem a bit down...
+1/3 @...@
+1/4 @Oh, I know! You're hungry, aren't you?
+1/5 @Huh?
+1/6 But we're in battle now, so please bear with it...
+1/7 @Argh! You're such a pest!! @Take this!
+1/8 @What...?!
+1/9 Flickering flames, @pursue my foe!
+1/10 @@...!!@
+1/11 @Blast... off...?
+1/12 @...?@
+1/13 ...@Hmph.
+1/14 ...@Rita@?
+1/15 @...@
+1/16 @(...Why? Why did I stop? I could blow her away without even trying.)@
+1/17 @(Anyone who gets in my way...)@
+1/18 @(I've always blasted them. Every last one. I know I have... So why?)@
+1/19 ...You gave me quite a fright.
+1/20 That was a practical joke, wasn't it!
+1/21 @Huh?
+1/22 @I think I read about them in a book! Some practical jokes are only acceptable between close friends...!
+1/23 @How wonderful! @Rita@, we're friends! @I'm so happy!
+1/24 @What?! @Where'd you get that idea?! Don't just decide we're friends! I don't need any!
+1/25 ...But... That's not true. I want to be your friend, @Rita@...
+1/26 ...Oh.
+1/27 @What else do you want?
+1/28 @Your hair's a little out of place.
+1/29 @I can fix it myself!
+1/30 Hey, @wait, @hold on...!!
+1/31 ...@There! @All fixed!
+1/32 @...@
+1/33 @(...She's so nice it's creepy.)@
+1/34 @(She's got to be up to something. I just know it. She's got to be...)@
+2/1 @@Rita@! @Rita@!
+2/2 @Grrrr!!@
+2/3 Look, over there...
+2/4 @I told you to shut up!! @Enough already! @You're a real pain in the ass!
+2/5 @...!@
+2/6 ...@D-Don't give me that look...
+2/7 @Rita@! Look out!!
+2/8 Huh?
+2/12 @Aah!
+2/14 A @Vule@ attacked...!
+2/15 Ow...
+2/16 ...Are you all right, @Rita@?!
+2/17 You took that hit for me...!
+2/18 Are you hurt?!
+2/19 @You're the one who's hurt!
+2/20 ...Oh, a little. But I'm all right. An injury like this...
+2/21 I can heal it myself.
+2/22 @That doesn't mean...
+2/23 ...You really are @an idiot!
+2/24 @Worry about yourself first!
+2/25 @Thank you.
+2/26 @Huh?! Why are you thanking ME?! @I-It should be... the other way around.
+2/27 Really? But you were worried about me, weren't you, @Rita@?
+2/28 @...!@
+2/29 ...Honestly, I give up.
+2/30 You're just too nice for your own good.
+2/31 ...Thanks. @Estellise@... No... @Estelle@.
+2/32 @@...!!@
+2/33 @Rita@...! @You're welcome!
+2/34 ...@A-Anyway, time to pay that @Vule@ back! @Give me a hand, @Estelle@!
+2/35 @Yes!!

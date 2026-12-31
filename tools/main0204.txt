@@ -1,0 +1,125 @@
+0/2 @@What the...? @That island's floating in midair!
+0/3 I'm rather more surprised that the ground ends right here@...@
+0/6 Is this the edge of the world, @Tern@?
+0/7 N-no. All the land in @Revalia@ floats in the air just like that island.
+0/8 @What?! You mean we're floating too?
+0/11 He's right... The cliff goes way down, then it's just clouds and sky... What if we fall?
+0/12 I-I don't know... I never thought about it@...@
+0/26 Endless skies and floating islands. You can tell we're in a dream.
+0/28 @Even so, that's ridiculous! Even dreams ought to have rules!
+0/29 Just because it bothers you, don't go starting a research project here, okay?
+0/30 @I wasn't going to!
+0/34 @Anyway, did those Dream Keepers everyone's talking about cross over to that island?
+0/35 Looks like there's a temple or something over there.
+0/38 There's nothing beyond it, so I think so@...@
+0/39 @We've come this far. We might as well go see.
+0/40 @I wonder if we'll find any treasure!
+0/43 @This isn't a picnic. ...We can cross that bridge. Hm? @What is it, @Sophie@?
+0/48 @...@There, on the bridge. @Vules@.
+0/65 A pack of @Vules@ is attacking a woman... Hey, there's a guy on the @Vules@' side too!
+0/66 Are two Dreamers fighting each other under the Vules' influence?
+0/70 Oh no! The people who came to save @Revalia@ are fighting each other...!
+0/72 @We have to stop them before it's too late!
+0/80 ...Who are you? Stay... @Stay out of my way!!
+1/0 Raaaaagh!
+1/3 @Whoa, he's coming this way! ...Huh?
+2/1 The woman pulled back. Why?
+2/4 Isn't it obvious? She ran away. Coward.
+2/5 @Oh, I get it! Hehe. We scared her off, huh?
+2/8 @Works out better for us. Now we only have to fight one at a time.
+2/13 Um, excuse me, that woman@...@
+2/18 Later, later! @Here he comes!
+3/1 @That's the guy down. The bridge took a real beating, though. Think it'll hold?
+3/2 We can only hope. ...@Where'd the other one go?
+3/6 ...@You're not getting through.
+4/0 @Whoa! She's back, and she brought @Vules@ with her?!
+4/5 Hah!
+4/10 @Ugh!
+4/14 @Are you okay, @Flynn@?! I don't think we can talk our way out of this.
+4/16 Um, that woman@...@
+4/17 @Eek!
+4/20 Look out, @Tern@! Get back!
+5/0 @Hah... hah... Is it over?
+6/0 ...I won't let you pass@...@
+6/3 @You still want to fight?
+6/6 @...@
+6/11 Um, listen! The @Vules@ haven't taken her over!
+6/12 @Now you tell us!
+6/13 @Really? But without a Rufres here, how@...?@
+6/18 @...@@Who are you@...?@
+6/19 @Wait, @Judith@. They're not enemies.
+6/22 Huh?! That voice@...@
+6/26 @Wh-what?!
+6/27 @Oh no! The bridge is collapsing!
+7/2 Ah...!@
+7/4 @Huh? What?! Hey, wait! She just fell off!
+7/6 @Damn! We're going down with it! Run!
+7/11 @Grab that guy on the way, too!
+7/14 Ugh@...@
+8/1 @Damn it! More @Vules@?!
+8/2 @...@
+9/0 It's collapsing from the far end! Watch out! Don't let it take you with it!
+10/2 @@@Whew! That was a close one!
+10/3 @The bridge is completely gone. We can't get across now.
+10/4 And we couldn't save that poor woman@...@
+10/5 @...@
+10/12 I wonder what that temple was, after all.
+10/13 @No way to find out now. I just hope the Dream Keepers aren't there@...@
+10/15 Um... I'm done purifying him@...@
+10/20 @Ugh... Where am I? Who are you@...?@
+10/28 ...@I see. I'm @Veigue@. I'm sorry for what I did to you. And to the woman who fell@...@
+10/29 @Don't blame yourself. The @Vules@ had taken you over. It wasn't your fault.
+10/30 ...Even so, I... @I never wanted to hurt anyone@...@
+10/31 @There's no need to worry.
+10/38 Huh? Who's there?!
+10/39 I knew it. That voice@...@
+10/44 @You did well to get this far, @Tern@.
+10/45 Is that a Rufres...? The woman who fell is floating beside him@...@
+10/46 @@Nacht@!
+10/47 @Nacht@?!
+10/48 @Yes, I'm @Nacht@. @And this is @Judith@.
+10/49 @Hello.
+10/50 Sorry about earlier. I was sure the @Vules@ had taken you over.
+10/51 That's our line@...@
+10/53 @Hey, it's understandable. Perfectly understandable. @Yep.
+10/54 ...@Ravey@, you're only saying that 'cause she's gorgeous.
+10/55 @Wh-what are you talking about? It's nothing like that! @Seriously!
+10/57 Welcome to @Revalia@, Awakened Dreamers.
+10/67 ...@So you're the one who raised @Tern@. His @caretaker@, was it?
+10/68 @That's right. Thank you for protecting my successor.
+10/71 @Successor?
+10/72 That's what a @caretaker@ calls a young one. @That's me! We follow in our @caretaker@'s footsteps.
+10/76 @Hey, you're a Rufres, right? So why was your friend @Judith@ running around with @Vules@?
+10/77 @I made those imitations to help @Judith@ guard the bridge. They only looked like @Vules@.
+10/80 @Imitations?! Those things?!
+10/83 @Making people float, creating fake @Vules@... @Tern@ was right. You really are powerful, @Nacht@.
+10/84 ...@@Tern@, it's bad manners to boast about your family.
+10/85 @I-I'm sorry@...@
+10/86 @I'm sorry I didn't realize sooner that you were in your right minds. I put you to needless trouble.
+10/87 I'll fix the bridge right away. Then you can meet your friends. I'm sure they'll be delighted.
+10/91 @There are other Dreamers here?!
+10/92 @Yes. They're in the @Melancholium@, that building on the island.
+10/95 That temple thing? Are the other Rufres Dream Keepers there too?
+10/96 @We're all there. Even from there, we could tell the little ones in town had summoned you.
+10/105 @@Nacht@ came looking for me too. He was just taking me across to the island.
+10/106 That's when I showed up. @I'm sorry@...@
+10/107 @I told you, that was the @Vules@' doing.
+10/115 Even with your help, I never dreamed my successor or any of the young ones could get this far.
+10/116 @As I said, you've done very well, @Tern@.
+10/117 @Wow... He praised me@...@
+10/119 @@Nacht@, why are all the Dream Keepers at the @Melancholium@...?
+10/121 What?! What's this?
+10/122 @...Oh no!@@@
+10/124 Huh? What?! @Nacht@?!
+10/127 Wow, he took off like a shot.
+10/131 Did something happen at the @Melancholium@?!
+10/135 Wait, more importantly, what's this@...?@
+10/136 The V-@Vules@! The @Vules@' presence is getting much stronger! All over the area!
+10/141 @Oh no! Everyone, gather around @Tern@!
+10/142 I-I can't... It's getting stronger and stronger... At this rate@...@
+10/145 @Let's get out of here before @Tern@ reaches his limit!
+10/148 @Yeah. We can't follow @Nacht@ with the bridge down anyway.
+10/149 If only I... If only I could carry everyone like @Nacht@ can@...@
+10/152 @Now's no time to get down on yourself!
+10/153 @...@
+

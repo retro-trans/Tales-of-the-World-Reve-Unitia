@@ -1,0 +1,81 @@
+0/4 @@@I can really feel the @Vules@ here, too. The way into those three realms is just ahead, huh?
+0/5 @We could use a few more clues before we start looking.
+0/6 Could you tell us a little more about Hatred, Despair and Grief, @@Tern@?
+0/7 @......@
+0/8 @@Tern@?
+0/12 Oh! Yes. Um, this is just what @Nacht@ told me once@...@
+0/13 The Desert of Hatred, the Wastes of Despair, the Frozen Gorge of Grief...
+0/14 @They say all three became @Vule@ territory because of something the Rufres did long ago.
+0/15 I never heard what. ...@Come to think of it, @Nacht@ and the other Dream Keepers didn't like to talk about it.
+0/16 The Rufres are meant to purify @Vules@, yet they created @Vule@ territory? ...That's odd.
+0/19 If what's on the tablet is a means of defeating @Rahu@, @it did quite the opposite.
+0/20 @Maybe that's what happened when they failed. Even so, why would they leave things that way?
+0/21 Oh, I think they did mean to fix it. But all over @Revalia@, the @Vules@ grew stronger@...@
+0/24 @So they put it off and never got around to it. Is that it?
+0/25 P-Probably... Nobody ever told me for sure, though@...@
+0/32 Was their plan to defeat @Rahu@ a failure, or unfinished? @Either way, it's worth a look@... right?@
+0/33 @@Veigy@ gets my vote! A treasure hunt to save the world! @Ooh, I like it! Now I'm all fired up!
+0/34 Hang on. We're going deep into @Vule@ territory, right? @Will @Tern@ be okay? @Nacht@ might show up again@...@
+0/35 U-Um, I... If I were to@...@
+0/41 @Wait. Someone's there.
+0/46 @We meet again, everyone.
+0/49 ...@@Meredy@! Are you here to get in our way?!
+0/52 ...@Please give tablet back. It belongs to @Meredy@ and friends.
+0/56 @Hah! Who'd just hand it over because you asked?
+0/59 Hmm... Please just hand it over. ...@Pretty please?
+0/65 @So @Zelos@ and his pals did drop it after all. ...Wait a minute.
+0/66 @Then why try to take it back by force? If it really works against @Rahu@, why fight us?
+0/67 @@Lloyd@'s right. We wouldn't have to sacrifice @Tern@, either. You guys aren't making any sense!
+0/68 ...@What on earth's happened since we first met @Nacht@?
+0/73 ...Too hard to understand. @@Meredy@ wants you to hand over @Tern@ and tablet.
+0/80 @......@I won't let you.
+0/81 @Tern@'s my friend. @I won't let you.
+0/83 @You're right, @Sophie@. Let's protect @Tern@ together.
+0/85 @Yeah. Sorry, but we can't give you the tablet... or @Tern@.
+0/92 So we have to fight after all@...@
+0/95 @Hey, stop! What do you think you're doing?!
+0/98 @@......@
+1/0 @Vules@ are coming out of it! @What IS that crystal?!
+1/3 It's a gate to @Vule@ territory. When it opens, @everything here turns into @Vules@.
+1/4 @Tern@ not strong enough to purify it. @Nacht@ said so.
+1/8 @...!@
+1/9 Everything turns into @Vules@...? @But surely that includes you, too?!
+1/13 This is what @Meredy@ has to do. @No matter what.
+1/17 @Do you really want to go home THAT badly?!
+1/18 @If the @Vules@ swallow this place up, your world's in danger, too!
+1/19 ...@Drop it, @Lloyd@. We've got enemies right in front of us.
+1/20 @Damn it all!!
+2/1 @Unless we do something about that crystal, won't they just keep coming no matter how many we beat?!
+2/2 @Yes. It's getting awfully tiresome.
+2/4 Should I break that crystal?
+2/5 @Yeah, that should stop any more @Vules@ from coming out.
+2/6 Okay. @I'll do it.
+2/9 @Wait, wait! It's too dangerous to charge in alone! Let's all go!
+3/3 @I smashed the crystal!
+3/4 @Way to go! Now all we have to do is beat the rest of the @Vules@ and we win!
+3/8 @......@
+3/13 @Hey, @Meredy@. You've lost. Why don't you give up already?
+3/14 @Meredy@, you've looked so miserable all this time. ...@You don't really want to fight us, do you?
+3/15 ...Then why don't you join us? @We can find a way to save @Revalia@ together!
+3/20 @...@...Not yet.
+3/21 I can't yet...
+3/22 @See you again, okay?@
+3/26 @@Meredy@?!
+4/0 ...@Ugh!
+4/17 @H-Hey, isn't @Meredy@ in pretty bad shape?
+4/18 @Yeah, it looks like her own crystal really is hurting her. At this rate, she'll kill herself!
+4/20 Kill herself...? She can't! @@Meredy@, stop!
+4/27 It isn't @Meredy@'s own spell. She's just the power source for it. @Why would anyone...?!
+4/29 She really is throwing her life away, @that idiot!
+5/9 @@...@Damn it, this really pisses me off!
+5/10 We won, but it sure leaves a bad taste in my mouth. @I'll give you that.
+5/11 Even @Meredy@ was in danger from the spell she cast... What the hell is @Nacht@ thinking?
+5/13 @That's awful...! It's like he doesn't even care if @Meredy@ dies!
+5/22 @@Nacht@!
+5/23 Why are you doing this?! @Nacht@, you said pain is where @Vules@ come from! Isn't that true?!
+5/24 @Nacht@! Answer me, @Nacht@!!
+5/25 @......@
+5/26 ...@Nacht@...
+5/28 @@......@
+5/30 @We should... hurry.
+5/31 If I could save everyone by doing it... should I@...?@

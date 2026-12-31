@@ -1,0 +1,47 @@
+0/3 ...
+0/4 How are you feeling, @Suzu@?
+0/5 Everything is in order.
+0/6 In fact, I would say morale is high across the entire group.
+0/7 No, I was asking about your health, @Suzu@...
+0/8 You wanted a report on my physical condition? My apologies. ...Let's see.
+0/9 At present, I have no injuries severe enough to put me out of action.
+0/10 Y-you mustn't let that happen!
+0/11 Of course. I shall do my utmost to remain an active member of this group.
+0/12 I'm on a mission, so please excuse me.
+0/14 Oh! Sh-she left...
+1/3 How are you feeling, @Suzu@?
+1/4 You mean my individual capabilities, @Annie@. Yes, all is well today too.
+1/5 @Achoo!
+1/6 ...Perhaps not today.
+1/7 @H-how careless...!
+1/8 Is it that serious?! It was a sneeze!
+1/9 @...No. I haven't trained enough.
+1/10 Sneezing is a reflex that expels dust and the like from the upper airway. With training, I could...
+1/11 No, I think it would be quite difficult to suppress a reflex.
+1/12 I... have a feeling I've always put completing my mission first, no matter what.
+1/13 So to make a sound on a mission... ...Achoo!
+1/15 ...
+1/16 Could it be a cold...? Any chills? A sore throat?
+1/17 No problems. After the battle, I'll look for a waterfall to train under. Excuse me.
+1/19 @A waterfall?! Wait! If it's a cold, that'll make it worse!
+2/3 ...I went looking for a waterfall to stand under and focus my mind,
+2/4 but I couldn't find the sort of waterfall I wanted nearby.
+2/5 Perhaps if I'd been able to go farther...
+2/6 @R-right. We can't have you going too far and getting into danger.
+2/7 @...Achoo!
+2/9 ...
+2/10 I really think it's a cold. May I examine you?
+2/11 @Annie@... Are you a doctor?
+2/12 I don't know. I can't remember. But if it's nothing serious, just a cold,
+2/13 there are home remedies you can use even if you're not a doctor.
+2/14 Home remedies...?
+2/15 Yes. There are all sorts of them, but first, keep warm. Absolutely no standing under waterfalls!
+2/16 I see...
+2/17 Let's have something warm to drink when we get back.
+2/18 And let's look for some spare blankets.
+2/19 If we wrap you up snug as a bug in lots of blankets, @Suzu@, you'll be warm in no time.
+2/20 ...
+2/21 Snug as a bug...? Hee hee.
+2/22 Oh, you finally smiled. You're so cute, @Suzu@.
+2/23 ...H-how careless! I really haven't trained enough...!
+2/25 @What?! It's okay to smile! W-wait! Please don't go to the waterfall!

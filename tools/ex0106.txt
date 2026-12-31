@@ -1,0 +1,391 @@
+0/14 @...?@ Anyone else feel a creepy tingling on the back of their neck?
+0/15 Coming down with a cold?
+0/16 Huh? In a dream world? @@Maybe a bug crawled down your shirt, @Lloydie@!
+0/18 @Lloyd@. ...I found no evidence of insects.
+0/19 @Huh? Oh, thanks, @Presea@.
+0/25 What is it, though? The Rufres all seem kind of restless too...
+0/26 Come to think of it, @Tern@ flew off in such a hurry a while ago. I wonder what's wrong.
+0/39 ...Oh, isn't that him coming back?
+0/41 E-e-everyone, it's terrible! The @Vules@' energy, all those negative feelings, they're swirling round and round!
+0/42 Swirling round and round@...?@
+0/43 Do you mean a tornado?
+0/48 A negative tornado@...@ A natural disaster unique to @Revalia@. What a disastrous storm!
+0/49 A master of storms?
+0/50 ...@A disastrous storm.
+0/51 If it's a tornado, won't it die down on its own?
+0/52 But it keeps getting bigger and bigger! If we leave it, something awful might happen...
+0/59 Maybe it's like the @Vules@' territory, only much worse.
+0/61 Perhaps @Nacht@ is up to something.
+0/63 @Whatever it is, we can't just leave it alone.
+0/65 Can you go, @Tern@?
+0/66 Yes... I'm a little scared, but... I'll go.
+0/80 @Eek! Wh-what a wind@...!@ Wait, @whoa... What IS this...?
+0/81 Here? When you said tornado, I thought it'd be outside. I'd never have guessed a cave...
+0/87 Is it that swirling thing there?
+0/88 It's beyond what I imagined. Look at all the @Vules@ gathering around it. Is it drawing them in?
+0/89 @Oof! @Ugh... That looks really, REALLY bad...
+0/102 It's less a tornado than a mass of pure negativity. ...So, what do we do?
+0/103 I doubt defeating the @Vules@ around it would quell it.
+0/109 @So all we gotta do is smash that thing, right?
+0/110 It's dangerous to charge in without knowing what's causing it.
+0/111 @So you're saying we should leave it alone?!
+0/112 @I never said that!
+0/113 ...Don't fight.
+0/114 ...@Tch.
+0/119 U-um, the @Vules@' energy is so strong it might affect you too if you let your guard down!
+0/120 ...Sorry. It does seem a little harder to control myself. I'll be careful.
+0/121 @Tern@, do you think you can purify that mass of negativity?
+0/122 I-I don't know@...@ I don't know if I can purify something that big all by myself...
+0/127 @W-wait! Isn't it getting bigger even as we speak?!
+0/128 ...So it seems. If only we knew what was making it grow.
+0/139 @Hey, look! Over by that swirling mass! There's someone there! ...A woman?!
+0/140 @Oh, you're right. But that close, I bet the @Vules@ have gotten to her too...
+0/141 We have to help... Hm? Doesn't it look like there's a faint glow at the heart of that mass?
+0/142 ...You're right. That might be what's causing it. @Let's go see!
+0/153 @Cress@! Please, reach out your hand! The vortex is going to swallow you up!
+0/154 ...@Kohaku@, run...
+0/155 I won't@...!@ Hurry@...!@
+0/164 This looks serious...
+0/165 He called the woman in white @Kohaku@. Is there someone called @Cress@ in that mass?
+0/166 @Hey, it's dangerous, @Kohaku@! Come over here, you too!
+0/174 @@...!@ Who are you@...?@
+0/175 ...No@...!@
+0/176 ...@Don't come any closer!
+0/186 @Aaaah!
+0/187 @Rubia@@! ...@@Wh-what's with her?!
+0/188 Such power! Is this the effect of that vortex of negativity?!
+0/189 @Hey, @Kohaku@... right? @Why?! If you wanna save him, more hands would help!
+0/198 @No! I'm the one who's going to save him! I... I'm not running away anymore!
+0/199 ...@I'll save him, no matter what!
+0/209 She seems fixated on saving him by herself...
+0/210 Could that be the @Vules@' influence?
+0/216 What do you think, @Tern@?
+0/217 Oh... Um, well...
+0/218 ...That's a yes, then. Which means that man @Cress@ may already be...
+0/228 @I always needed saving! Someone fought and got hurt@...@ I don't remember, but it was for me...
+0/229 And I hurt that person! So this time, YOU... @I'm going to save you!
+0/231 @Aaaaaaaaaaaaaaaaaah!
+0/241 @This is bad! It keeps growing! @@Ternie@, quit spacing out and say something!
+0/242 Is that... a nightmare@...?@ But why...?
+0/246 ...A nightmare?
+0/247 @Revalia@ is made of dreams. Happy dreams, fun dreams, painful dreams, scary dreams, they're all here.
+0/248 That mass seems to be made of nothing but misery, sadness, fear, pain@...@ Things like that...
+0/249 @Why the hell would only that stuff get together?!
+0/250 I-I don't know...
+0/257 ...@A flash!
+0/258 @What're you doing?! Don't tell me you're hunting treasure at a time like this...
+0/259 @No! That mass of... nightmares, was it? I saw a flash right in the middle! @Look closely!
+0/269 ...@Guh!
+0/277 Yeah... It flashed. The sword of the man inside.
+0/278 It seems the mass grows bigger every time the sword flashes.
+0/279 I'm not sure, but for a second it looked like the space around him warped. Could his sword@...?@
+0/283 Is it interfering with @Revalia@ itself, drawing nightmares to it@...?!@
+0/291 ...My family was taken away without warning.
+0/296 @...?@
+0/301 ...Against my will, fate forced me to fight a friend.
+0/307 Wha...
+0/308 @...@
+0/314 ...A dear friend is slowly losing what makes them human.
+0/319 ...Hey, you@...?!@
+0/324 ...I was only gone for a moment, and a whole village... Everyone... dies...
+0/325 ...@I've had enough! Stop it! @STOOOOOP!
+0/332 @Aaaaaaaaah!
+0/335 @Kohaku@! Watch out, everyone! It's drawing us in!
+0/344 A hole that sucks everything in... I wonder if @Rahu@ is like this.
+0/345 Indeed, if it's really drawing in every nightmare in this world, we may face the same thing.
+0/346 @Vules@... So many more now...
+0/347 ...Let's fight. If we can subdue him, we might be able to stop this vortex of nightmares.
+0/348 A sword that calls forth nightmares. Chilling thought. Be careful, everyone.
+0/353 Sticking my neck out in a place this dangerous... That's not like me...
+0/354 ...@Zelos@?
+0/355 @Oh, it's nothing, @Sophie@, sweetie. ...Don't worry, I'll do my share of fighting too.
+0/359 @All right... Let's go!
+1/4 @Kohaku@, are you okay?!
+1/5 ...Nobody believes me.
+1/6 @Vules@@...!@
+1/7 @Damn it, it's no good@...!@
+1/8 She really does exist@...!@ But nobody... Nobody believes me!
+1/20 Th-the @Vules@ have a really strong hold on her! Everyone, be careful@...!@
+1/21 So, like @Cress@, she's different from the others we've seen...
+1/22 I never dreamed we'd face another threat to this world before we'd even dealt with @Rahu@.
+1/23 Indeed. But any danger to this dream world is a danger to our own real world as well.
+1/24 Yeah, even in a dream, we can't afford to slack off.
+1/25 I... I'll do everything I can too! So please, everyone, don't lose@...!@
+1/26 @Of course we won't! We're counting on you too. @It's up to you, @Tern@!
+2/4 @Eek@...!!@
+2/5 The @Vules@' energy got stronger again...
+2/6 @Everyone, the @Vules@!
+2/7 Reinforcements@...!!@
+3/3 @Ugh! Did it have to be one that huge?!
+3/4 That's how strong the energy is here. Unless we stop it... no, stop @Cress@, more @Vules@ may come!
+3/5 @Ugh, tell me you're kidding!
+4/4 I've had enough... I won't let anyone else be killed!
+4/8 @Whoa! @H-hey, watch it!
+4/9 The @Vules@ aren't just influencing him. He hardly seems conscious of what he's doing.
+4/10 He's having a nightmare right here in the world of dreams.
+4/11 @How the hell can you guys be so calm?!
+4/12 Oh? I hardly think panicking would help.
+4/13 @W-well, yeah@...@ It's just... I can't stand seeing him like this...
+4/14 Then bring him back to his senses quickly.
+4/15 @Tch. I'm the only one making a fuss. I look like an idiot.
+4/16 I don't mind. It's very you. ...Come on, let's go.
+5/3 Did we do it@...?!@
+5/4 @Th-that was close@...!@ B-but this'll settle the @Vules@ down, right? @Right, @Tern@?!
+5/5 Ah... Ah... Ah...
+5/6 @Tern@?
+6/0 @...@
+6/10 @N-no way@...!@ He got up@...?!@
+6/11 You're still going to fight...?
+6/12 @Y-you've gotta be kidding! Is that even fair?!
+6/18 Th-this is bad. The @Vules@' energy has swallowed him up completely!
+6/19 It's like all those negative feelings are controlling him directly...
+6/20 They're forcing him to stand up?!
+6/21 @Damn it! ...Everyone, can you still fight?
+6/26 ...Yeah.
+6/27 Yeah...
+6/33 Barely...
+6/34 ...Let's save him. No matter what it takes, we're gonna save @Cress@!
+6/35 @Yeah!
+7/4 @Noooo! I'm scared! I'm so scared! @No, stay away@...!@
+7/5 ...Hard to believe she was brave enough to try to save @Cress@ alone just moments ago.
+7/6 Intense rejection and fear... She's like a completely different person.
+7/7 ...@Kohaku@'s full of scary things right now, isn't she?
+7/8 Yeah. Being drawn toward that mass of nightmares around @Cress@ must've really affected her.
+7/9 Will you and @Tern@ and everyone help her like you helped me?
+7/10 @Yes. But this time, you'll help us save @Kohaku@ too, @Sophie@.
+7/11 Me too... Together...
+7/12 Okay. I'll help @Kohaku@ too.
+7/13 We're counting on you, @Sophie@.
+7/14 @Yeah.
+8/3 W-we won@...!!@
+8/4 @We did it@...!@ The mass of @Vule@ energy's shrinking@...!@
+8/5 The sword seems to have stopped glowing too...
+8/15 ...Nobody told me@...!@ @Those guys were way too strong@...!@
+8/16 Is everyone... all right...?
+8/17 Honestly, I thought I was a goner! @I'm totally wiped out...
+8/18 @Hee hee, that was fun. ...Though I admit I'm a little tired too.
+8/33 ...@Ugh...
+8/34 @Cress@... W-we've got to hurry and bring them back to normal...
+8/35 Yes@...@ Let's heal them as soon as they're purified. @Rubia@, please take care of @Kohaku@.
+8/37 O-@okay. @Tern@, please purify them both.
+8/39 @@Meredy@ help heal too!
+8/40 Thanks, @Meredy@. @Don't push yourself too hard either, okay?
+8/41 @Okay! Leave it to @Meredy@! Counting on you, @Tern@!
+8/52 Y-@yes. You're all so badly hurt@...@ I'm sorry I'm not strong enough...
+8/53 You've got plenty of power. You're doing something none of us can do.
+8/54 @Guy@@...@ When I've finished purifying these two, I'll purify this place too.
+8/55 Okay, @Tern@. Thanks.
+8/56 Y-@yes!
+9/5 @Ugh...
+9/6 ...You're awake. How do you feel, @Cress@? Does it hurt anywhere?
+9/7 ...Who are you@...?@ How do you... know my name...?
+9/8 @Mmm...
+9/9 @Everyone, @Kohaku@'s awake too!
+9/10 Huh? Where am I@...?@ What was I doing@...?@
+9/14 She doesn't seem to remember anything.
+9/22 They probably did just get here.
+9/23 Just... got here@...?@
+9/24 @Hey! They're worn out, right? Talk later. Let's get back to the Rufres town already.
+9/25 @Whoa! @Lukey@ said something sensible!
+9/26 @Sh-shut up!
+9/27 @@Norma@, don't tease him. ...You're right, @Luke@.
+9/41 I've finished purifying this place too...
+9/42 ...Welcome back, @Tern@. Good boy, good boy.
+9/43 We're all exhausted, and @Tern@'s no exception. ...We'd best get back quickly.
+9/44 And who'll carry those two? They can't walk.
+9/49 Uh, I'll pass.
+9/52 Oh, I KNEW you'd say that!
+9/53 @What?! @Why don't YOU carry 'em, then?!
+9/54 @@Lukey@, you monster! That's so mean! @You'd make a delicate young maiden do manual labor?!
+9/55 @Huh? What maiden?
+9/56 @How rude!
+9/57 ...Let's all go together, okay?
+9/58 Fiiine...
+9/59 Fiiine...
+9/63 Being told off by a little girl... So much for your dignity, @Luke@ and @Norma@.
+9/77 ...Think you can move a little?
+9/78 @Yes. Thank you.
+9/79 You kept healing us even though you were all battered and bruised yourselves, didn't you?
+9/80 And this little guy too. You really pushed yourself...
+9/81 N-no, I didn't...
+9/82 I'm sorry...
+9/83 No need to apologize. Don't worry about it. They're all good people. Of course they'd help.
+9/84 Yeah... Thanks.
+9/89 ...Up for a talk? We'd like you to know about this world. @Tern@, can you talk too?
+9/90 Y-@yes, I'm all right.
+9/91 ...Don't push yourself.
+9/103 @Revalia@, the Rufres, the @Vules@, the Awakened Dreamers...
+9/104 ...We've caused you all so much trouble.
+9/105 It's not just you. Quite a few of us here have been through it too.
+9/106 Right. This time was just a bit... special.
+9/107 A dream, huh...
+9/108 Is something wrong?
+9/109 I thought I remembered nothing before waking up here@...@ But it feels like one long nightmare.
+9/110 I know. Somehow, inside that mass of @Vule@ energy, you were made to see all sorts of nightmares.
+9/111 Only the nightmares gathered in @Revalia@.
+9/112 I see@...@ I think it was all so painful, I almost believed it was real...
+9/115 Do you remember anything?
+9/116 ...No. It seems I've forgotten already.
+9/117 ...I don't remember much from before you saved us either.
+9/118 But I think... I wanted to help @Cress@ because he seemed to be in so much pain.
+9/119 @Yes. When we fought you, we could really feel how strongly you wanted to help him.
+9/132 ...@AAAAAAAH!
+9/133 @Whoa! What's with the sudden yelling, @Norma@?!
+9/134 @I forgot something HUGE! @@Cressy@! Lend me your sword! Your sword!
+9/135 @Cressy@...? You mean @Cress@?
+9/136 @Yep! @Cressy@'s sword! @@Soph@, you remember, right? How the sword flashed?
+9/140 Yeah, I remember. The sword was glowing.
+9/141 @And then, @Ternie@, you said, "The space around him warped," right?
+9/142 Y-yes...
+9/143 What if that sword's @some amazing treasure?! I mean, @it warps space!
+9/154 It might be what drew all those nightmares in. Isn't it dangerous?
+9/155 @What?! This sword?!
+9/156 @Cress@, do you remember anything?
+9/157 No...
+9/159 @Anyway, let me borrow it! And then let me keep it!
+9/161 @It's dangerous! We're in the Rufres town! What if it happens again?!
+9/162 @Stingy! @It could be a weapon against @Rahu@, you know!
+9/163 @Like, "Take this! Ultimate attack! Now YOU can have the nightmares!" @Or something.
+9/168 Sounds powerful... or maybe not at all...
+9/169 @How about this, then? "Coda Hammer, advanced version! Sweet dreams, everyone!"
+9/170 ...@Well? We study this sword and make it collect only good dreams instead of nightmares!
+9/171 I fear that would throw @Revalia@ into utter chaos...
+9/181 Y-yes. If there's even a chance of what happened earlier happening again, I'm scared...
+9/183 ...Well, things probably wouldn't work out that conveniently anyway.
+9/192 Hmmm@...@ @Yah!@
+9/195 @Hey! My sword!
+9/196 And then, @hiya!
+9/197 @Aaaah!
+9/199 ...Nothing happened.
+9/200 @Don't scare me like that, damn it!
+9/201 Hmm, maybe you imagined it after all, @Ternie@?
+9/202 Oh, um, well...
+9/203 @Don't ignore me!
+9/215 If nothing's happening, does that mean something else caused that phenomenon?
+9/216 N-no. I'm sure it was this sword. I definitely felt its power then.
+9/217 So it was. You said it warped space. Could those two have come straight from the Waking World?
+9/218 I doubt it. Like all your belongings, @Cress@'s sword isn't the real thing.
+9/219 Everything in @Revalia@ is recreated from dreams, wasn't it?
+9/220 @Yes. I think @Cress@'s sword probably works differently in the Waking World.
+9/221 So it worked that way here in @Revalia@ because everything's made of dreams?
+9/222 P-probably...
+9/234 @Huh? Well, even if that's true, how come nothing happens now?
+9/235 Maybe it's closely tied to its owner. And the @Vules@ aren't affecting him now, either.
+9/236 I sort of get it@...@ But even in a dream world, does everything depend on things like that?
+9/237 ...Maybe it does. I just touched my own weapon a moment ago without really thinking,
+9/238 and somehow, I felt this warmth in my heart.
+9/239 ...Your weapon warmed your heart?
+9/240 Yeah. Um, so I bet @Cress@'s sword is like that too...
+9/241 ...It's hard to explain, but no matter how powerful a sword is, it depends on the heart of the wielder.
+9/242 The heart...
+9/243 Our hearts were in turmoil, both @Cress@'s and mine, so its power did harm.
+9/244 Now @Tern@'s brought us back to normal, the bad power won't come out. ...What do you think?
+9/249 Yes, I think that's a good way of looking at it.
+9/250 @No, it's NOOOT!
+9/251 @Waaah! @@Cressy@, you jerk! @You fraud! @Give me back my innocent dreams!
+9/252 I-I'm sorry...
+9/253 @He apologized?! Geez, you're too serious! @I haven't seen you smile even once! @C'mon, smile!
+9/256 @Ow!
+9/258 @@Norma@! Their wounds may have healed, but they still need rest!
+9/259 @Aww. Okaaay. Sooorry.
+9/260 ...For now, rest here in the Rufres town. You'll be safe here.
+9/263 @Call us if you need anything!
+9/264 @Okay, thanks!
+9/265 ...Thank you so much for saving me. If I'd gone on having nightmares and hurting people...
+9/266 @There you go, all gloomy! @Smile, you!
+9/269 @Oof!
+9/271 @Norma@!
+9/272 Ha ha ha ha! @Sorry!
+9/274 @Pfft... Heh... @Ha ha ha ha! ...Okay. Sorry. I'll stop looking so glum.
+9/278 I think that's for the best. For your health too.
+9/279 @Well, get plenty of rest!
+9/280 @Okay!
+9/281 Yeah@...@ Thanks.
+9/292 So our power depends on our hearts, huh?
+9/293 I like the sound of that.
+9/294 ...Yeah.
+9/300 @Hah! Hah... @Hya!
+9/302 @...? @Huh? @A healing spell?
+9/306 @Cress@! What are you doing?! You mustn't overexert yourself!
+9/307 So that was you casting from behind me, @Natalia@. Thanks.
+9/308 @That's not the point!
+9/309 ...Sorry.
+9/310 @Cress@, are you well enough to swing a sword?
+9/311 Yeah, I feel a lot better. I'm sorry I've caused everyone so much trouble.
+9/312 I don't recall any trouble. We simply did what came naturally.
+9/313 We helped a fellow human being.
+9/314 @Right. We're friends, aren't we?
+9/315 Ha ha ha! Well, how can I argue with that? ...Thank you so much.
+9/316 ...Things were a little different with @Kohaku@ and me, but when humans like us
+9/317 fall under the influence of the @Vules@, we lose our minds, right?
+9/318 @Yes. That's right. Without @Tern@ and the other Rufres at our side, nowhere is safe.
+9/319 And if we leave the @Vules@ unchecked, both @Revalia@ and our world will eventually collapse...
+9/320 Yes, that's right.
+9/321 ...Take me with you. Knowing that, I can't just sit around here forever.
+9/322 It's my turn to help you. I'll help wipe out the @Vules@ so no one has to suffer.
+9/323 I have no objection, but... are you sure you've recovered?
+9/324 The moment you step outside this town, you all get hurt fighting @Vules@... am I wrong?
+9/325 Well...
+9/326 Above all, I want to go with you. With all of you beside me, I can fight.
+9/327 You all help one another in battle, just like @Natalia@ cast that spell on me, right?
+9/328 So I want to help everyone, just like you do. ...Take me with you.
+9/329 How can we possibly refuse after that?
+9/330 @Yeah. Let's keep looking out for each other.
+9/331 Then let me welcome you to the team, @Cress@.
+9/332 @Thanks. Good to be here, @Asbel@, @Flynn@, @Natalia@.
+9/333 We'll call you when it's time to leave. You've got things to get ready, right? We'll go get ready too.
+9/334 All right.
+9/335 ...I swear I'll make @Revalia@ a world where nobody has to suffer again.
+9/341 When she cast that healing spell from behind me, it felt... almost nostalgic...
+9/342 Does that have something to do with my memories@...?@ Strange. I thought I'd lost them.
+9/351 ...Hear that? Sounds like something's getting pounded over there.
+9/352 You don't think there's a fight?
+9/353 N-no way... There can't be! I'll go look!@
+9/354 @Hey, wait...! @Aaand he's gone...
+9/356 W-waaaaaaah!
+9/357 @@Tern@?!
+9/358 ...After him, everyone!
+9/366 Ah... Uh...
+9/370 @Tern@! What's wrong... Wait... Huh? You@...?@
+9/371 Hm? Oh, hi, everyone! @You're back!
+9/372 Feeling better now?
+9/373 @Yeah! I'm good as new, thanks to you!
+9/374 So, @Koha@, what were you up to? @Ternie@'s flat on the ground, scared stiff.
+9/375 ...Oh, maybe it's this?
+9/376 Oh, what's that called again?
+9/377 @A punching bag! I made it out of things I found in town.
+9/378 @Hey, that picture! The one drawn on there! @That's a Rufres!
+9/379 @Yeah. Everyone here filled me in on what's going on.
+9/380 So I figured I'd have to fight too, but I didn't know what I'd be fighting.
+9/381 For now I just drew the little guy who was nearby! @Well? Good likeness?
+9/382 Well, yeah, it looks like one... But Rufres aren't our enemies. You'll scare the others doing that!
+9/383 Hmm. I thought it'd help to picture an actual opponent instead of just a punching bag.
+9/384 ...And you've been beating the stuffing out of it here, right?
+9/385 @Yep! I smashed it to itty-bitty pieces!
+9/386 No wonder @Tern@'s scared...
+9/387 Really? I thought about a @Vule@, but I hear @Vules@ come in all shapes. I couldn't picture one...
+9/388 @I don't think that's the issue here. Hey, @@Koha@, are you naturally like this?
+9/389 @...? @Well, there's nothing artificial about me.
+9/390 @Oh, yeah. A natural airhead.
+9/391 @Couldn't you at least call her a free spirit?
+9/392 That's practically the same thing.
+9/393 Hey, everyone's going out to fight again, right?
+9/394 Yeah, that's right.
+9/395 I'm coming too! @I know I'll come in handy!
+9/396 ...I wondered when we fought, @Kohaku@. Your weapon's a baton, right?
+9/397 @Yeah! I'm good with a baton, but I've got some pretty good kicks too!
+9/398 @Wh-what@...?!@ With those gorgeous legs... I'm so jealous...
+9/399 Jealous... I mean, won't you get cuts on your bare legs kicking like that?
+9/400 @It's fine! I don't remember, but I'm confident! Here goes! @Hah!
+9/403 @Aaah! Don't kick that punching bag in front of @Tern@!
+9/404 @Urk...
+9/405 Oh dear...
+9/406 @?@
+9/407 ...Welcome aboard, @Kohaku@. First, could you throw that punching bag away?
+9/408 @Yep, got it! Great to be with you, guys! @Let's get crackin'!
+10/0 Why did everyone have to die?! All for this one little thing?!
+10/3 What sinister energy... I can't imagine standing a chance against such a foe. But I... I'll fight!
+11/0 Lies... Lies! It's all lies! I don't want to hear it! Stop it already!
+11/3 Damn it, how can I just stand by when someone's suffering like that?!
+11/4 ...I'm gonna save you, @Kohaku@, I swear!
+

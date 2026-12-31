@@ -1,0 +1,55 @@
+0/1 @...
+0/2 ...@
+0/3 Hey, what do you want?
+0/4 Nothing.
+0/5 Then stop following me around.
+0/6 @Try anything funny and I won't spare you just because you're a child!
+0/8 ...There are flowers this color, aren't there? Pretty.
+0/9 @Hey! Don't touch my cape!!
+0/10 Okay.@
+0/11 ...You didn't understand a word, did you?
+0/12 @Hey, @Leon@.
+0/13 What?
+0/14 I put a flower on your cape a little while ago. ...It looks nice on you.
+0/15 @Who asked you to?! On the back? @...Damn it, right where I can't see it...! @You! Take it off this instant!!!
+0/16 @...@
+0/17 @I said take it off! Are you deaf?!
+0/18 ...But @Leon@, you said not to touch your cape.
+0/19 @That's different! Take it off now!
+1/2 @Hey, @Leon@.
+1/3 ...What?
+1/4 @Leon@, is it true you were named after a flower?
+1/5 What?
+1/6 My name is @Leon@. I've never heard of a flower by that name.
+1/7 Oh...
+1/8 No, wait. My... epithet...
+1/9 @...!@
+1/10 ...Was there a flower in my epithet...?
+1/11 I think... the Rose of... Sein...? Ugh... I can't remember.
+1/12 @...@
+1/13 @Sophie@. Why do you ask?
+1/14 I'm not sure. I just wanted to ask.
+1/15 ...That's why you wasted my time?
+1/16 @You see, I think I was named after a flower, too. I'm not sure... It's just a feeling.
+1/17 Hmph... I see. You were trying to stir up your lost memories.
+1/18 ...So you and I are the same, @Leon@.
+1/19 @No! I told you I've never heard of a flower called @Leon@! Don't lump me in with you!!
+2/2 @Leon@, let's go together.
+2/3 ...Why should I take orders from you?!
+2/4 Because you and I are Team Flower, @Leon@.
+2/5 I'd like to see the flower you're named after, @Leon@.
+2/6 @I told you I'm not named after a flower!
+2/7 And don't make us a team without asking.
+2/8 @...Can't I?
+2/9 @Ugh...
+2/10 ...
+2/11 I'm tired of your nonsense. Do as you like.
+2/12 Really?
+2/13 Just don't trip me up.
+2/14 @...Okay. I'll make sure I don't.
+2/15 @...@
+2/16 @Stop staring at my feet! ...You thought I meant literally tripping me, didn't you?!
+2/17 Yes.
+2/18 Hmph. You're a funny one.
+2/19 Let's go!
+2/21 @Okay!

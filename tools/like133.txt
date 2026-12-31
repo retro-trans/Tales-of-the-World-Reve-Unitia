@@ -1,0 +1,51 @@
+0/3 @Hey, @Annie@, sweetheart! Fancy some tea later with yours truly?
+0/4 @...?!
+0/5 H-hey, no need to turn pale. Did I say something wrong?
+0/6 @N-no! I-it's nothing!
+0/7 Yeah? Okay, then. Hey, you're always cute, but that flustered look's pretty adorable too!
+0/8 @!!@
+0/9 @Wh-why'd you take half a step back? What's wrong? Not comfortable with this sort of thing?
+0/10 @N-no, I'm not all right, but... I'm all right!
+0/11 Um, @Zelos@! Would you mind talking to me some more another time?
+0/12 ...F-for today, excuse me! I have some research to do!
+0/14 @Oh? What's this? Does she like me?
+1/3 @@Annie@, sweetheart! How about that chat with yours truly?
+1/4 @R-right now?! Y-yes, please!
+1/5 I've come prepared too! As much as you can remember, please!
+1/6 Prepared? As much as I can remember? What's this about?
+1/7 ...Ah, whatever. So, what shall we talk about, @Annie@, sweetheart?
+1/8 Anything you want, @Zelos@! As much as you like!
+1/9 W-well, when you put it that way... Um...
+1/10 @Annie@, sweetheart, you have such lovely eyes. They shine like amber--
+1/11 You compared my eyes to jewels! I think that was in "You're a Gem"...
+1/12 @Huh? What's that?
+1/13 @Oh, nothing! Please go on! I want to hear more of that!
+1/14 @Huh? Oh, um...
+1/16 ...Such beautiful hair. May I... touch it?
+1/17 Expressing a desire to touch my hair! I read that somewhere too... In "The Lady with the Shining Hair"...
+1/18 @...Huh? @Annie@, honey, you keep saying things that sound like book titles.
+1/19 Everything you've said so far, @Zelos@... It all fits...! Now I'm sure...
+1/20 @A-@Annie@, sweetheart? Are you listening to me?
+1/21 @I-I need to prepare something for next time. Would you mind talking to me again later?
+1/22 S-sorry! See you later!
+1/24 @...Isn't @Annie@ acting a little strange? Even I'm a tiny bit confused here.
+1/25 N-no, it's 'cause I'm the one, right?! She's gonna confess her love! All right, here's my chance!
+2/3 @@Zelos@!
+2/4 Woo-hoo! @Annie@'s really gonna confess!
+2/5 Um, well...
+2/6 @Yes, yes? What is it, @Annie@, sweetheart?
+2/7 ...May I have your autograph?!
+2/8 I knew it. So you really do love... Wait.
+2/9 @Huh?! My autograph?! Why?!
+2/10 I figured it out! @Zelos@, your words, your gestures... All the work of one person!
+2/11 @Uh, well, I am me. I'd be pretty worried if I were someone else.
+2/12 @Don't hide it! You're the author, right?! The one who wrote this romance novel!
+2/13 @Zelos@, everything you say and do is in books by the same author!
+2/14 @There's no mistake!
+2/15 Oh... So that's why you kept mentioning titles last time we talked...
+2/16 @Yes! Your autograph, please! R-right here! Front or back cover of my diary, anywhere!
+2/17 You've got it all wrong! I've never written a romance novel! I can't remember, but I'm pretty sure!
+2/18 @I'm positive! Please! I'm a fan of your books!
+2/19 @You've got the wrong guy!
+2/20 @No, I'm certain! I hope you'll tell me all sorts of stories, maestro!
+2/21 @Maestro?! Ooh, I like the sound of that... Wait, seriously, it's not me!

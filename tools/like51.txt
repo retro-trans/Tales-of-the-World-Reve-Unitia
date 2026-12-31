@@ -1,0 +1,46 @@
+0/1 @Look out, @Presea@! Behind you!@
+0/2 @...!@
+0/3 Whew. Just made it.
+0/4 @Spada@. Thank you... for saving me.
+0/5 Jeez, you're just a kid. @Don't push yourself so hard!
+0/6 A kid...?
+0/7 Huh?
+0/8 Am I... a child?
+0/9 @Oh, uh, I didn't mean anything bad by it, okay?
+0/10 ...No, I think you're right. @I am a child.
+0/11 @H-Hey?!
+0/12 I'll do my best not to hold you back next time, @Spada@... Goodbye.@
+0/13 @...What's with her? She's awful cold for a kid...
+1/2 @...@
+1/3 @(@Presea@'s still sore about me calling her a kid the other day, huh?)@
+1/4 @...@
+1/5 @H-Hey, @Presea@.
+1/6 @Spada@. What is it?
+1/7 Uh, look. I'm sorry about the other day.
+1/8 Hm? What do you mean?
+1/9 What do I mean? The other day!
+1/10 @...?@
+1/11 ...Uh, no. Never mind.
+1/12 I see. Well, if you'll excuse me.@
+1/13 ...She totally dodged that one.
+1/14 @Does she hate me now? Well, not like I care.
+1/15 @Agh! Damn it!@
+2/2 There's too damn many of 'em! Tch, can't we do something?!
+2/3 Leave it to me.
+2/4 @Hey, wait!
+2/5 @...Destruction!
+2/7 H-Holy crap...
+2/8 @Spada@, are you hurt?
+2/9 Nah. @Man, are you strong! I'm really sorry I called you a kid.
+2/10 A kid...? Oh, you mean... the other day. It's all right. I don't mind.
+2/11 Huh? You don't?
+2/12 No.
+2/13 @Man, I worried for nothing! ...You're so damn hard to read.
+2/14 Hard to read?
+2/15 Listen. @When you're happy, smile! @When you're mad, get angry!
+2/16 Smile... Get angry...
+2/17 @Yeah, that's right. And if that's hard for you, tell me! I can at least hear you out.
+2/18 @...!@
+2/19 Got it?
+2/20 ...@Yes!
+2/21 @There! Knew you could smile!

@@ -1,0 +1,35 @@
+0/2 @Hey, hey, @Presea@! @Presea@ and @Meredy@ have same hair!
+0/3 @Yes, that's right. You and I wear our hair the same way, @Meredy@.
+0/4 @@Presea@, looks so good on you!
+0/5 @Oh... Thank you. Your hair is so fluffy, @Meredy@. I think it suits you very well, too.
+0/6 @It does? Thanks! Yes, @Meredy@'s hair very fluffy!
+0/7 Fluffy... @My hair isn't fluffy@...@
+0/8 @Is bad if not fluffy?
+0/9 @No, that's not it@...@
+0/10 @Then all good! @Meredy@ and @Presea@ same! @Meredy@ fluffy, @@Presea@ straight!
+0/11 Fluffy@...@
+0/12 ...Squish, squish@...?@
+1/2 ...@@Meredy@?
+1/3 @Hm? What is it?
+1/4 Um... If it's not too much trouble, @@Meredy@, may I touch your hair?
+1/5 @Meredy@'s hair? @Yes, go ahead!
+1/6 @Well, if you'll excuse me@...@
+1/8 ...So soft... It's soft and downy...
+1/9 @Yes! @Meredy@'s hair fluffy and downy.
+1/10 Yes. Fluffy and downy... It feels... so nice.
+1/11 ...May I touch it a little longer?
+1/12 @Waiil! Of course! All you like!
+2/2 @......@
+2/3 @What is it, @Presea@? Want to touch @Meredy@'s hair again?
+2/4 Oh, yes... @But would it bother you?
+2/5 Not at all! @Here, go ahead!
+2/6 ...@Then, if you'll excuse me again.
+2/8 ...So fluffy@...@
+2/9 @@Presea@, you like @Meredy@'s hair that much? Makes @Meredy@ happy, too!
+2/10 Downy... Fluffy... Squishy@...@
+2/11 ...Squish, squish...? ...Toe beans@...?@
+2/12 @Beans? Did you say beans? @Presea@, you hungry?
+2/13 Ah... @I suppose so. I do feel a little hungry.
+2/14 Oh! Then @@Meredy@ shares secret snack! Don't tell anyone, okay?
+2/15 @Thank you. ...Um, when we're done eating, may I touch your hair again?
+2/16 @Yes! Easy as pie!

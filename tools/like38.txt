@@ -1,0 +1,46 @@
+0/1 @@Leon@, @Leooon@! @Meredy@ made snack! Here, for @@Leon@!
+0/2 Hey, we're in the middle of a battle. Don't talk to me.
+0/3 @But if we leave it out, it'll give you stomachache!
+0/4 You want to feed me something that'll make me sick...? What is this dangerous stuff?
+0/5 @Pudding!
+0/6 ...Hmph... Very well. If you insist, I suppose I could take it off your hands.
+0/7 @Really? Hey, @Leon@, can @Meredy@ stay here and eat with you?
+0/8 Do as you please.
+0/9 Thank you! @@Okay, let's eat!
+0/10 @... @@...@@
+0/11 Mmm, yaotutuya! ...Hm, what's wrong, @Leon@?
+0/12 You! What did you put in this?! Why the hell is this pudding so spicy?!
+0/13 Ah, satay... @Sprinkled satay on top. Is spice.
+0/14 @Are you an idiot?! Who in any world puts spices on pudding?!
+0/15 Get out of my sight! @No, bring me water! @Hurry up!
+0/16 Y-Yes!@
+1/1 @...@
+1/2 ...You've been staring at me for ages. What do you want? Spit it out.
+1/3 @Um... @Leon@, sorry... Didn't know @Leon@ hates spicy food. @Meredy@ didn't know...
+1/4 ...Don't get the wrong idea. I don't dislike spicy food.
+1/5 @But making pudding spicy is unforgivable. Such a thing... I'll cut it down!
+1/6 @Uh, see... So, um...
+1/7 Is there something else? I'm busy. Hurry up.
+1/8 ...No, nothing...@
+1/9 ...Hmph. What's with her?
+2/1 @...@
+2/2 ...You again. What do you want this time? Answer me. Nothing's creepier than that silence of yours.
+2/3 ...@Leon@, you... hate @Meredy@?
+2/4 ...I never said I hated you.
+2/5 @Y-You don't? @Leon@, @here... Token of apology. Please don't be mad anymore...
+2/6 ...Surely you didn't make it spicy again?
+2/7 @No, is okay. Sweet this time. @Will you... eat it?
+2/8 Heh. Very well.
+2/10 @...@
+2/11 @...Well, how is it?
+2/12 @H-Hehehe... It seems your mind knows only two options. Sickeningly sweet or scorching hot.
+2/13 ...Sugar. It's pure sugar. This is @nothing but a lump of sugar shaped like pudding!
+2/14 @L-@Leon@... Heard you like sweet things. @So...
+2/15 @"How could anyone eat this?!" ...Is what I'd like to say. But I'll take it.
+2/16 ...So stop cowering. People will think I'm hurting you.
+2/17 @...Okay, I understand...
+2/18 ...Hey, @Meredy@.
+2/19 @Y-Yes?!
+2/20 I look forward to the next one. Aim between blazing hot and sickly sweet. Understood?
+2/21 ...! @@Yeah, got it! Half Red Satay and half White Satay!
+2/22 Leave the satay out.

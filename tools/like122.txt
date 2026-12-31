@@ -1,0 +1,48 @@
+0/3 Hah!
+0/4 ...Ugh, there's no end to them...
+0/5 There really is no end to them.
+0/6 You think so too? Where do these @Vules@ keep coming from...?
+0/7 @I mean your injuries!
+0/8 @...Injuries?
+0/9 I see minor cuts on your arms, legs and the back of your right hand.
+0/10 Your sleeve hides it, but from the way you blocked that blow, you must have a bruise on your arm.
+0/11 There's no end to them.
+0/12 I do have a few cuts, but they're minor--
+0/13 There's no such thing as a minor injury!
+0/14 You just called them "minor."
+0/15 A wound is a wound. Listen, even a tiny cut can prove fatal!
+0/16 I appreciate the concern, but there are still @Vules@ out there. Defeating them comes first.
+0/18 @@Julius@!
+1/3 ...
+1/4 ...
+1/5 @What's wrong, @Annie@?
+1/6 I'm standing by so I can heal you the moment you're hurt, @Julius@.
+1/7 I believe you have your own duties.
+1/8 Of course I know that. I'm keeping an eye on everyone else too.
+1/9 It's just that you seem to be pushing yourself terribly hard, @Julius@.
+1/10 And you don't often ask for help, @Julius@. I'd hate for anything to happen to you.
+1/11 "Pushing myself"? That's unfair. Some people here are far more reckless than I am.
+1/12 Besides, what if staying by my side means you're too late to help someone else?
+1/13 @Well...
+1/14 Even as we speak, someone could be falling outside your field of vision and mine.
+1/15 Could you really live with that?
+1/17 @...Um, well...
+1/18 ...I'm going to check!
+1/20 ...Hesitation can cost lives, @Annie@.
+2/3 ...By the look of you, you didn't have time to worry about me.
+2/4 ...No. So many people needed treatment. I really do have to... watch the whole field.
+2/5 @Exactly. Suppose we're on a team together. I lead the attack and you're my healer.
+2/6 If you fall, I'll likely fall too. And if anyone supporting me falls, we've failed as a team.
+2/7 Everyone can attack with weapons or spells, but not everyone can heal, can they?
+2/8 So you, especially, need to keep yourself safe first.
+2/9 And look after the whole team... all your friends.
+2/11 Those words...
+2/12 Hm?
+2/13 @I'd take those words seriously coming from an adult who knew how to take care of himself!
+2/14 @Here! More cuts on your right hand!
+2/15 Oh, so there are. ...Ha ha ha! I can't tell which of us is scolding the other anymore.
+2/16 @Honestly. You seem like such a responsible adult. Why do you push yourself so hard?
+2/18 Maybe that's just the way I am.
+2/19 But from now on, if I get so much as a scratch, I'll come to you for treatment.
+2/20 @Yes, promise me you will!
+2/21 @I promise.

@@ -1,0 +1,43 @@
+0/2 @@...@
+0/3 @What's up, @Rubia@, honey? Don't tell me you've fallen for me!
+0/4 ...We're alike.
+0/5 Huh? How so?
+0/6 @Our hair! We've both got red hair, @Zelos@. Don't you think we look a little alike?
+0/7 @Ah, well, now that you mention it...
+0/8 ...@Maybe you and I are actually brother and sister, @Zelos@! @Um, can I call you "big brother"?
+0/9 Huh? @Y-Yeah...
+0/10 Hm? You look a little pale. @Big Brother, are you feeling sick?
+0/11 @Uh, sorry, @Rubia@, honey. Maybe we could drop the whole "big brother" thing after all...?
+0/12 @Why?
+0/13 @Beats me, but whenever you call me "big brother," I break out in a cold sweat.
+0/14 @What, a cold sweat?! Big Brother, you must've caught a cold!
+0/15 Wait right here! @I'll go get someone right now@!!@
+0/16 @Ah, wait! Hey, @Rubia@, honey@...@
+1/2 Oh, Big Brother!
+1/3 @Ack...
+1/5 @How have you been feeling since then? Are you over your cold?
+1/6 @L-Like I said, @Rubia@, honey, could you stop calling me big bro--
+1/7 @Oh! Big Brother, you're sweating again...! You're still not all better, are you?
+1/8 @I'll bring you something to perk you up, Big Brother!
+1/9 @Would you like a drink? Or a gel? Oh, I could cook you something, too!
+1/10 @No, like I said, it's not a cold@...@
+1/11 @Think of me as your little sister and lean on me all you want, Big Brother!
+1/12 ...Uh, okay. For starters, @your big brother could go for some water, I guess@...@
+1/13 @Water, got it! I'll be right back with it--!!@@
+1/14 ...Big Brother @Zelos@, huh? Why does that make me feel like this@...?@
+2/2 Um, Big Brother@...@
+2/3 @Oh, @Rubia@, honey. What's with the long face?
+2/4 Um, Big Brother, have you been feeling down @because of me@...?@
+2/5 @!
+2/6 @No, no, no way! Besides, yours truly's in tip-top shape! See?
+2/7 @But you won't even look at me... I said a bunch of things I shouldn't have@...@
+2/8 @You got it all wrong, @Rubia@. You're my darling little sis here! @If anything, you cheer me up, see?
+2/9 @Really?
+2/10 @Really, really! Take your big brother's word for it! So cheer up, okay?
+2/11 @I'm so glad! I've always wanted a cool big brother like you, @Zelos@!
+2/12 @Gwahahaha! It's tough being so popular!
+2/13 @...@If only I had a little sister as open as you, @Rubia@@...@
+2/14 @Is something wrong?
+2/15 @Nah, it's nothing. Hey, @Rubia@, honey. @I think someone's calling you over there.
+2/16 @Hm? Okay. I'll go on ahead, then, Big Brother.
+2/19 ...She really is a good kid. @A little too bright for the likes of me.

@@ -1,0 +1,35 @@
+0/3 @Hey, @Senel@. Got a minute?
+0/4 Oh, @Hisui@. What's up?
+0/5 This is a dream world, right...? So that means... I mean...
+0/6 You're asking that now?
+0/7 Well, the thing is... I can't swim.
+0/8 What about it?
+0/9 You know those dreams where you're drowning? I've had a few myself... So, uh, well...
+0/10 ...You're afraid of drowning. What's that got to do with me?
+0/11 When we found water the other day, you dove right in and swam like a fish.
+0/12 ...You saw that?
+0/13 @Please! Teach me the trick to not drowning!
+0/14 Sure. We'll practice sometime soon.
+1/3 @Hey, @Hisui@, don't stop! Stop in the water and you'll sink!
+1/4 @You bastard...! With weights... on both arms... and legs... of course... I'll sink!
+1/5 They simulate water pressure and resistance. Getting in would be quicker, but you flatly refused.
+1/6 Who the hell... tells a guy... scared of drowning... to jump... straight in?!
+1/7 Quit complaining. Move your hands harder or you won't pull any water.
+1/8 @Damn it... Like this... it's hard... just lifting... my arms...
+1/9 Giving up, then?
+1/10 @Don't be... stupid! Don't... underestimate me! Hyaaah!
+1/11 See? You can do it. Okay, let's add more weight.
+1/12 @M-more?! G-gimme a break...
+2/3 @@Hisui@, there you are. About today's routine...
+2/4 @Senel@, about that... Could we call it off after all...?
+2/5 ...Hm? I wasn't planning to force you.
+2/6 @...Sorry. It's pathetic, but after all that training, my mind still goes blank when I see water...
+2/7 ...I see. Took real guts to keep up with that training. But if that's how it is, it can't be helped.
+2/8 I'm the one who asked you to do this. I'm really sorry...
+2/9 It's fine. Everyone has things they can't do. Don't worry about it so much.
+2/10 @But...
+2/11 If we fight by the water, I'll handle things underwater. You're better off covering me from shore.
+2/12 From shore, huh?
+2/13 Don't fret over your weaknesses. Help out with your strengths. I'm counting on your bow.
+2/14 Thanks, @Senel@. If I'm ever drowning, I'm counting on you.
+2/15 @...Yeah. Leave it to me.

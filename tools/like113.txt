@@ -1,0 +1,33 @@
+0/2 Everyone over here's okay... Oh, @Reid@, wait! Let me heal you!
+0/4 @Thanks, @Cheria@! You saved me.
+0/5 Anytime. Phew... Is that everyone...?
+0/6 @Hey, you okay? I appreciate the healing, but don't go overdoing it.
+0/7 Sorry I worried you. I'm fine.
+0/8 Bunch of reckless types, huh? Come to think of it, they run you ragged. Tough job.
+0/9 Tough...? Well, yes, I suppose. Nobody pays enough attention to their injuries...
+0/10 @Right? They all charge in without thinking ahead.
+0/11 @Hee hee! Oh, @Reid@.
+0/12 @Whoops, still enemies left. Don't worry about me, @Cheria@. I can look after myself.
+0/13 @Thanks. That's a load off my mind.
+1/2 @Oh, for goodness' sake! You there! Don't run ahead! I haven't healed you yet!
+1/3 @Take it easy. They've got gels. They'll use 'em if they have to.
+1/4 True, but...
+1/5 Yeah, you can't leave 'em alone, huh? Bunch of walking disasters.
+1/6 @Hee hee! You're about the only one who understands.
+1/7 @Yeah. I get the feeling we both had our hands full like this back home too.
+1/8 @Yes, I can't remember, but... I think someone was always dragging me along...
+1/9 Yeah, some busybody who just had to stick their nose in everything...?
+1/10 Once they get an idea, off they go, free as a bird... I wish they'd think of us worriers...
+1/11 Tell me about it...
+1/12 @Oh, sorry. Listen to me complain.
+1/13 @Nah, it's fine. I'm glad you get what it's like to worry all the time.
+2/2 @! Oh no!
+2/3 @Demon Fang!
+2/6 @Reid@, you saved me.
+2/8 No point worryin' about everyone else if you forget about yourself.
+2/9 @Yes, you're right. I'll be careful. But speaking of that, @Reid@, you look hurt too.
+2/10 @Whoops. Guess I've got a ways to go too.
+2/11 Don't worry. Leave the healing to me.
+2/13 And now you're the one saving me.
+2/14 @Hee hee! It goes both ways. We really are two of a kind.
+2/15 @Guess so. Well, here's to two of a kind sticking together.

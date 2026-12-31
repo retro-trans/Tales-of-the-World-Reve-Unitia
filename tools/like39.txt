@@ -1,0 +1,45 @@
+0/0 @@@...@Hmph. Small fry. You're way too weak.
+0/2 ...@Emil@, you scary @Emil@ now...?
+0/3 @...Huh? R-Right now? Oh, you mean the me with red eyes.
+0/4 Sorry I scared you. Um... Am I still scary like this...?
+0/5 @No, @Emil@ not scary now! But when you get angry all of a sudden, little scary...
+0/6 S-Sorry... Hey, @Meredy@. Next time we're free... um... d-do you want to... talk a little?
+0/7 @Waaetitindi...?
+0/8 Huh...? Oh, um, well... I want you to see I'm not scary, @Meredy@. What do you think...?
+0/9 @Yeah, okay! Next time, promise!
+0/10 ...! Th-Thanks! @(O-Okay... I'll do my best to make friends with her!)@
+1/1 W-Well, @Meredy@... Let's... t-talk, okay?
+1/2 @Yes! Promised. @Meredy@ talks with @Emil@!
+1/3 U-Um... H-Hey, @Meredy@, is there anything you like?
+1/4 @Hmm, let's see. @Meredy@ good at dancing! Want to see?
+1/5 Dancing, huh? Sure, will you show me?
+1/6 You bet!@
+1/11 @How... was it?
+1/13 @...That was amazing, @Meredy@! But don't you get dizzy spinning around like that?
+1/14 @Not at all! @Emil@, thank you for saying so! What does @Emil@ like?
+1/15 Me? Hmm, let's see. I seem to be pretty good at cooking.
+1/16 I wonder if I used to cook back home...? Anyway, I like cooking.
+1/17 @Baiba! Amazing! @Hey, @Meredy@ wants to try @Emil@'s cooking sometime!
+1/18 @R-Really? Then I'll make something for you next time, @Meredy@! Um, uh...
+1/19 @Thank you, @Emil@! Is a promise!
+1/20 @Y-Yeah! A promise.
+2/2 @O-Okay... It's over...! ...Huh? @Meredy@, what are you doing?
+2/3 @Um... @Meredy@ forgot it was her turn to cook...
+2/4 What? So you're doing the prep work now?
+2/5 Yeah... Trying hard...
+2/6 Pfft, hehe... Peeling potatoes in the middle of a battle...
+2/7 @Mean to laugh at me!
+2/8 @Oh! @S-Sorry! Um... Can I help, if that's okay? I promised I'd cook for you the other day...
+2/9 @Really?! Big help for @Meredy@! Can you cut daikon, then?
+2/10 @Sure, leave it to me. ...There... we go...
+2/11 ...Hey, @Meredy@. @Meredy@?
+2/12 Hm? What? ...! @Baiba! @Meredy@ is daikon!
+2/13 Th-That sounds like something else... I tried to make it look like you. How is it?
+2/14 Even dancing! @Amazing!!
+2/15 Y-Yeah. You said you liked dancing, @Meredy@.
+2/16 @Waiil! Hey, @Emil@! Can I have this? @Will treasure it!
+2/17 Huh? S-Sure, but... It'll dry out and get all wrinkly, you know?
+2/18 @Is okay! Will you give it to me? @Treasure!
+2/19 Ahaha. Sure. @Then this one's a present for @Meredy@.
+2/20 @Thank you! Hey, @Emil@, will you teach @Meredy@ how to cook, too?
+2/21 @Of course. Let's cook together again sometime.

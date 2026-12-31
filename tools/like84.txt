@@ -1,0 +1,66 @@
+0/1 @@...*munch munch*@
+0/3 Hi, @Rita@. What are you eating?
+0/4 Hm? A sandwich.
+0/5 @Oh, that looks good!
+0/6 ...Just so you know, @I don't have one for you.
+0/7 I see. That's too bad, but it can't be helped.
+0/8 Come to think of it, @Rita@, you never eat with us. ...Why's that?
+0/9 Why? I can't stand eating with everyone. That's all.
+0/10 @I like to eat at my own pace somewhere quiet with a book.
+0/11 I like sandwiches because I can eat them one-handed without getting my book dirty.
+0/12 ...I see.
+0/13 ...So, @did you want something?
+0/14 Nothing, really... But @Rita@, sandwiches alone aren't a balanced diet. Try other dishes sometimes.
+0/15 @It's my choice! I don't want to hear you complain. @Leave me alone.
+0/16 I didn't mean to complain@... @I just think eating together is fun.
+0/17 @Oh, shut up@...@ @I said leave me alone!
+0/19 @...@She says that, but I can't just leave her alone.
+1/2 ...@Whew. That should do it.
+1/4 Hi, @Rita@!
+1/5 ...What? Come to complain again?
+1/6 No. I made you a sandwich. Will you try it?
+1/7 @Huh? You just told me the other day it wasn't a balanced diet! @What's gotten into you?
+1/8 @...@
+1/9 ...@W-Well, I guess I'll take it. ...Thanks.
+1/10 ...@You're welcome!
+1/13 ...Wait, @whoa! What's this? It's stuffed to bursting! What'd you put in here?
+1/14 Apple Gel, Sage and Chamomile. Oh, and I soaked the bread in a Life Bottle. @What do you think?
+1/15 @@...!@
+1/16 @Go ahead and eat it. That should give you plenty of nutrients!
+1/18 L-@Like HELL it will!!
+1/19 @Aaaaaaah!
+1/24 @Why is it full of items?! Normally you'd use @vegetables or meat @or something!
+1/25 Hmm... Well, we're in battle. I thought it might be nice.
+1/26 @It's NOT! I'm not eating @that abomination!
+1/28 @(All right... Good! Everything's going according to plan!)@
+1/29 @(...And I'll take responsibility for this sandwich myself...!)@
+1/30 @*munch munch*... @Urk!@
+2/2 @Hi, @Rita@!
+2/3 ...Now what? If it's another one of your freak sandwiches, forget it!
+2/4 Oh, really? That's a shame.
+2/5 I tried something different this time. I stuffed in even more fillings and made a whole bunch!
+2/6 Then I'll just have to... serve these to everyone. @@@It happens to be my turn to cook today.
+2/7 @What?! @H-Hold on! @@You're feeding those to everyone else?!
+2/8 I can't waste precious ingredients. If you won't eat them, @Rita@, the others will have to...
+2/9 @D-Don't you dare!
+2/10 I'm going to.
+2/11 ...Unless, say, you come to where everyone's gathered for dinner and stop me.
+2/12 ...
+2/13 @You... You're so earnest. Or should I say stubborn@...!@
+2/14 That's right. @Rita@, if you don't come, everyone's going to eat these sandwiches...
+2/15 @F-Fine! @I'll go! @That's what you want, right?! ...@Jeez, you look so nice, but you're really mean.
+2/16 @Who'd go that far just to get me to eat with everyone?!
+2/17 I would. We're friends.
+2/18 @What a pain! ...Jeez, all right already.
+2/19 If I have to, I'll eat with the others once in a while.
+2/20 @Yes! My plan worked!
+2/21 Your plan, huh...? So, what are you going to do with that mountain of sandwiches?
+2/22 ...@Huh?
+2/23 You can't waste precious ingredients... Right?
+2/24 ...Ha ha ha. @O-Of course not. ......Ha ha ha.
+2/25 I'll watch.
+2/26 ...Huh? @@@Huh?
+2/27 I said I'll watch. Come on, take responsibility and eat up!
+2/29 @M-Mmphaaaaargh...!
+2/31 @Pfft... The schemer outsmarted himself, huh? ...Or rather, @what an idiot.
+2/32 @Well, someone else will have to cook today! @Get up, sleepyhead. Let's go, @Cress@!

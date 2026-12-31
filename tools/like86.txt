@@ -1,0 +1,40 @@
+0/1 H-@Hey, you@... @You have such lovely legs.
+0/2 Huh? R-Really? @Thanks!
+0/3 I'm jealous. If I had legs like yours, I could go to the beach and...
+0/4 The beach?
+0/5 @Oh, no. Never mind!
+0/6 ...@Hey, @Kohaku@, what do you usually eat?
+0/7 What do I eat@...?@ The same thing as everyone else.
+0/8 @Not with legs like that! You must eat something special. @Won't you tell me?
+0/9 You think so? I don't really kno--
+0/10 Or is it exercise@...?@ They say regular exercise is essential to keeping skin soft and supple...
+0/11 @Hey, @Kohaku@! What kind of exercise do you do? @Tell me everything!
+0/12 Uh, um@... @I can't remember, but I'll try to think of what I do differently!@
+0/13 @Yes, please! I can't wait to hear!
+1/0 @...@
+1/2 Well? Did you remember anything about the secret to those legs?
+1/3 About that... I'm sorry, I can't remember a thing.
+1/4 N-No...!
+1/5 I really don't think I do anything special...
+1/6 @That can't be! Fighting with your legs like that would normally make them all bulky with muscle!
+1/7 And yet, @Kohaku@, your legs are so long and slender, and your skin's as fair as snow. So beautiful...
+1/8 Hmm@... @I don't go out of my way to do anything, so I really don't know.
+1/9 But @Cheria@, I think you're very pretty, too--
+1/10 @No, there has to be something... @It doesn't make sense otherwise!
+1/11 @I won't... I won't give up! Legs like yours! @With legs like that, I'd be even prettier!
+1/12 @Huh? Hmm. I don't know what to tell you...
+1/13 Something I do differently@... ...@Oh. Could it be...?
+2/1 @Oh, @Cheria@! I figured it out!
+2/2 You mean... @the secret to your legs?! @R-Really?!
+2/3 @Yeah! I bet it's this! @Look!
+2/4 @...@Um, what is that?
+2/5 It says "miso." I don't know much about it, but it's the one thing I've always kept with me.
+2/6 I tried putting it on an Apple Gel, and it was delicious! @Want to share some, @Cheria@?
+2/7 @B-But this... I really can't imagine it going well with an Apple Gel...
+2/8 @It'll be fine! Just trust me and try it! @Here!
+2/9 ...@O-Okay. If it'll give me beautiful legs... @Here goes!
+2/10 @...@@
+2/11 @See? Delicious, right? Now we're @miso buddies!
+2/12 @...@@
+2/13 @There's plenty more, so help yourself! I'm going to give some to everyone else, too!@
+2/14 @...I-It's a long road... to beautiful legs... isn't it...?

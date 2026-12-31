@@ -1,0 +1,40 @@
+0/2 What should I do? I... But...
+0/4 @@Emil@! What's wrong?
+0/5 @Oh, @Marta@, sorry. I worried you, didn't I...?
+0/6 @I don't think you have to apologize, but what's up?
+0/7 @I'm wondering if I'm any help to everyone in battle, being the way I am...
+0/8 The Rufres summoned us because they needed help, and they got someone like me. I feel awful...
+0/9 @That's what you've been worrying about?
+0/10 @Huh? What do you mean, "that's"...?
+0/11 You do your share of fighting, @Emil@. There's no need to mope about it!
+0/12 @Y-you think so...?
+0/13 @You're worried because you want to help everyone, right, @Emil@?
+0/14 @Y-yeah. I can't just leave everyone in trouble...
+0/15 @Then chin up! You'll do fine, @Emil@!
+0/16 @Th-thanks, @Marta@. I'll give it my best.
+1/3 @Eek!
+1/5 Hyaaah!
+1/10 @E-@Emil@?! Did you just save me?
+1/11 @Quit spacing out or you'll get yourself killed!
+1/12 @H-hey, it's not like I asked you to save me...
+1/13 @Just get behind me.
+1/14 Huh...?
+1/15 @You're hurt, right? Hurry up and heal yourself.
+1/16 @Emil@, were you worried about me?
+1/17 @Shut up!
+1/18 @Looking out for me when I'm hurt... Gasp! @Emil@, are you my Prince Charming?!
+1/19 @Wh-what the hell kind of nonsense are you spouting?!
+2/2 Hmm, what do I do...?
+2/3 @Um, @Marta@, is something wrong?
+2/4 @@Emil@! You're not like you are in battle today.
+2/5 @Huh? Oh, y-yeah... Um, sorry...
+2/6 Don't apologize! Actually, that's what I've been worrying about.
+2/7 There's the sweet @Emil@ who's a little timid but works so hard for everyone,
+2/8 and the strong @Emil@ who's a little rough but protects me. They're both so cool...
+2/9 @Huh? B-but they're both me... Um, I think so, anyway...
+2/10 @!! You're right! If I love both sides of @Emil@, that means I love EVERYTHING about @Emil@!
+2/11 @L-love?!
+2/12 @Thanks, @Emil@! You helped me realize something really important! @I love you soooo much!
+2/13 @W-wait a minute, @Marta@! You can't just tell me you love me out of the blue...
+2/14 @It's not out of the blue for me! But if you say so, @Emil@... Okay, let's start as friends!
+2/15 @Friends... Y-yeah! I'd like that, @Marta@!

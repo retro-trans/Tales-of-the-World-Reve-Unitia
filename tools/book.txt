@@ -1,0 +1,30 @@
+Turn Order|Agility (AGI) sets the turn order for all units. Higher AGI means your turn comes sooner. A unit's turn to act is its active turn. At the start of each active turn, it recovers AP and takes any damage from ailments.
+Artes Points|Artes cost AP. You recover 10% AP each active turn. Skills and accessories can boost this rate. Choose Wait without attacking, using an arte or using an item to regain 10% AP. Items like Orange Gels also restore AP.
+Artes|Units may learn new artes as they level up. Artes cost AP and can deliver powerful blows, hit multiple targets, heal allies or change stats.
+Spells|Spells take time to cast but have 100% accuracy. Many offer powerful effects such as elemental attacks, area attacks or group healing. You cannot request support when casting a spell.
+Strikes|Strikes take effect at once. Accuracy depends on the stats of both the user and the target. These powerful attacks are the mainstay of combat. Many allow you to request support for even more damage.
+Terrain|Some artes affect the ground. Only one effect can apply to each tile. The latest replaces the last. Effects can raise allied stats, lower enemy stats or restore HP. They expire after a set number of turns.
+Facing|After attacking or starting to cast a spell, choose a direction to face as you end your turn. Attacks from the side or rear hit harder and more often. Facing also affects the odds of skills like Guard and Counter triggering.
+Over Limit 1|Attacking or taking damage gradually fills the Over Limit (OVL) gauge. At 100%, you can activate Over Limit. It lasts until the end of your third active turn after activation.
+Over Limit 2|During Over Limit, all stats except HP and AP rise by 10%. Guard, Magic Guard and Counter trigger 100% of the time. You can also use any mystic arte you have learned.
+Mystic Artes|Units learn these powerful artes at certain levels. They require Over Limit but cost no AP and take no time to cast. Using a mystic arte ends Over Limit, even if you have turns left.
+Ailments 1|Some attacks cause ailments.~Poison costs 10% of max HP per turn.~Paralysis lowers AGI and DEX by 30%.~Petrified units cannot act. All enemy attacks hit them for 1.2x damage.
+Ailments 2|Ailments last until battle ends or the unit is knocked out. Items such as Panacea Bottles and spells such as Recover can cure them. Skills, accessories and items can prevent them.
+Stat Changes|Sharpness, Booing and Flare Bottles can raise or lower stats. Effects end at the start of the third active turn after use. Repeating an effect does not stack it.
+Affinity 1|Build affinity between certain units by deploying them together, placing them next to each other or using items on them. Once they are close enough, have them Talk in battle to raise their affinity level.
+Affinity 2|Higher affinity gives bonuses to Support and Cover. There are three levels. The highest appears as Lv.MAX. Normally, a unit can reach Lv.MAX with only one partner.
+Support 1|For single-tile attacks or strikes, request help from a unit with Support. Skill level sets how many times they can assist per battle. Uses do not refill. Support artes are usually weaker.
+Support 2|Assists can attack, heal or change stats. Some powerful artes cannot assist. From affinity level 1, higher affinity makes assists stronger and lowers their AP cost.
+Cover|With Guardian, a unit may cover an affinity partner under attack in any of the eight adjacent tiles. The guardian takes 80% of the original damage instead. Raise the Defender skill level to reduce that damage.
+ZOC|Units with the Zone of Control skill reduce enemy movement around them. Use this to stop enemies from getting behind you or reaching your back line.
+Status|At base, open Status to view the stats of any ally on the roster. You can also mark favorites here. Sort by favorites to put those allies at the top of the list.
+Unit Stats 1|LV - Current level~HP - KO at zero~AP - Spent on artes~NEXT - EXP to next level~Res - Take less damage from these elements~Weak - Take more damage from these elements
+Unit Stats 2|PATK - Physical attack~PDEF - Physical defense~AATK - Spell attack~ADEF - Spell defense~DEX - Crit rate and aim~AGI - Turn order and aim~MOV - Movement range
+Equipment|Use Equipment to give units accessories you have collected. Select an item to preview the changes. Stats that will rise appear in blue. Stats that will fall appear in red.
+Shop|Spend gald earned in battle on healing items, battle supplies and accessories. Sell items for gald or invest gald in shop upgrades to expand the selection.
+Skills|Spend skill points (SP) earned in battle to learn skills. Each unit starts with a different set of skills available. Use skill books to unlock skills a unit could not learn at first.
+Items|At base, use herbs such as Sage to raise base stats. You can also use skill books to unlock new skills for individual units.
+Options|Text Speed changes how fast text appears. Difficulty sets the challenge level. Adjust Music Volume, SFX Volume and Voice Volume separately to balance music, sound effects and voices.
+World Map 1|Choose the next story map to advance. Once you reach a certain point, you can revisit cleared stages as free maps. If the story battles get too tough, earn EXP and gald on free maps to strengthen your units.
+World Map 2|Huge Vules called Giganto Monsters sometimes appear on free maps. They are formidable foes, but defeating them earns lots of EXP and gald. They may drop rare items too. Look for the Gigant symbol on the map.
+Deployment|Later you can choose whom to deploy. Use Reposition to set starting tiles and check enemy stats. Select Characters returns you to the roster. Choose Deploy to start the battle.

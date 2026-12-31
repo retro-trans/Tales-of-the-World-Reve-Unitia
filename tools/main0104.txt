@@ -1,0 +1,114 @@
+0/4 @@So, what do we do now?
+0/5 @We know what's happening. Now we need to find out why there are so many @Vules@.
+0/6 First, we'd better make sure the town is safe.
+0/9 We'll clear the @Vules@ from around town, then. @Very well. Let's go.@
+0/10 @W-wait! Beating them isn't enough!
+0/11 @Huh? It isn't?
+0/12 @Vules@ just lose their shape when you beat them. It comes right back. You have to cleanse... purify them.
+0/14 That's what the Rufres do, isn't it? But in that case...
+0/15 @Right. We'll need help from one of the Rufres.
+0/17 @Um, you're staying close to town, right? You won't go far, will you?
+0/18 @Yeah, that's the plan.
+0/19 @Th-then I'll go... with you.
+0/20 Thanks! @All right, let's go!
+0/30 @We did it! @Tern@!
+0/31 @R-right!
+0/34 @Wait! There's one left! Get back, @Tern@!
+0/35 @W-w-whoa!
+0/37 Ngh! What a tough hide!
+0/40 Swords don't even scratch it?! That's going to be a problem.
+0/43 Surely it has some weakness...
+0/44 @Fireball!
+1/1 @A spell?! Such power!
+1/2 That was close! Who's that@...?!@
+2/0 Here they come again! Just how many are there?!
+2/3 Aah!@
+2/4 @Are you all right?!
+2/5 @Y-yeah, I'm okay! Listen, I need you to buy me some time!
+2/10 @Time?
+2/15 They're weak against fire! Just until I can cast a fire spell, please!
+2/20 @So we keep 'em busy till then? @Got it!
+3/0 Sounds like they want to cut this sequence! Fireball!@
+3/1 Incredible!
+3/3 Yeah!
+4/3 @We did it! We did it!
+4/4 Thanks. You really helped us out, @um...
+4/5 @I'm @Rubia@! I'm so glad I finally found someone...
+5/2 @@...@And that's why we were out here fighting @Vules@.
+5/3 @Revalia@... A world of dreams... @So that's why I can't remember anything...
+5/4 I felt like I'd been traveling with someone. I thought we'd gotten separated, so I went looking...
+5/5 And @that's when you ran into us.
+5/6 @Yeah... Maybe the person I was with isn't even here.
+5/7 @Then why don't you come with us?
+5/8 Huh?
+5/12 Perhaps your companion has awakened somewhere too.
+5/13 @Right. There are probably other Awakened Dreamers. We'll have to look for them sooner or later.
+5/14 @And with you casting spells, @Rubia@, we'll be in good hands.
+5/15 ...Thanks! @I'd love to join you!
+5/23 @Heave-ho... Whew! There. One custom barricade, courtesy of Lloyd!
+5/24 That should make it harder for the @Vules@ to get into town.
+5/25 @Th-thank you, @Lloyd@!
+5/28 @Nice work. You really know your way around tools.
+5/29 No problem. I like making things. @Anyway, what's next?
+5/30 @Well, there are more and more @Vules@. I don't think we can take them all down ourselves.
+5/35 We must deal with the cause, then. @@Tern@, do the Rufres have any idea what it might be?
+5/36 ...I-I'm sorry. We don't know either.
+5/37 The Dream Keepers might've known something, but...
+5/38 @Where did those Dream Keepers go?
+5/39 We don't know that either. Last anyone saw, they were heading for the mountains to the west...
+5/43 West, huh? Should we go take a look?
+5/44 @Indeed. Sitting here will solve nothing. We must take action.
+5/45 @Um, excuse me...
+5/46 @Yeah. We might even run into other Awakened Dreamers.
+5/47 @Um, listen! You can't go too far from town! @Vules@ are strong where there aren't any Rufres!
+5/48 In @Vule@ territory, even shapeless @Vules@ are dangerous. Who knows what might happen even to you...
+5/49 @So we'd be fine if a Rufres came along? You can purify shapeless @Vules@, right?
+5/50 W-well, yes, that's true@...@
+5/51 But n-nobody in town could go into @Vule@ territory. It's t-too scary...
+5/54 @You're kidding! You dragged us here without even asking...
+5/55 @It can't be helped. The Rufres hardly seem suited for combat.
+5/56 @And even so, @Tern@ worked up the nerve to come out and help us near town.
+5/57 But if it's scary... I mean, I'm scared too...
+5/58 @Hey, how do we get back to our own worlds, anyway? Can we go home once we deal with the @Vules@?
+5/59 I think... if we do the summoning ritual in reverse, you'll wake up in your own worlds.
+5/60 We can do it if I ask everyone in town. ...I'll go... tell them.
+5/61 ...No, that's all right for now.
+5/62 Huh?
+5/67 @@Revalia@ and our worlds affect each other, right? Then we can't just go home.
+5/68 @@Flynn@'s right. For the sake of our own worlds, we can't leave things like this.
+5/69 Besides, even if this is all just a dream, I won't turn my back on someone in trouble.
+5/70 Everyone...
+5/71 @Yeah, no way I'm going home now. I kinda feel like I've fought for someone like this before.
+5/76 Oh, come on! You're making me look like the bad guy here! @I'm in too!
+5/77 How splendid, all of you! Of course, you may count on me as well.
+5/78 @...@
+5/79 @...@I'll...
+5/80 The question is, how are we going to get around outside town?
+5/81 @I'll do it!
+5/82 ?!
+5/83 I-I'll c-come with you again! I-I'll go with you!!
+5/88 @You? We'd appreciate it, but we might go a lot farther this time. Don't force yourself...
+5/89 @I-I'm going! You're all working so hard. I can't just wait here in t-town...
+5/90 @I won't do it!
+5/91 ...@Are you sure?
+5/92 I-I'm scared, I really am. B-but I've made up my mind.
+5/93 ...@All right. We're counting on you, @Tern@. And in return, we'll keep you safe.
+5/94 @Yes! P-please look after me!
+5/95 @I salute your courage, @Tern@.
+5/96 @All right! Now that's settled, let's get going!
+5/102 @@Tern@, have you got a moment?
+5/103 @Y-yes? Wh-what is it?
+5/104 We don't know what lies ahead. I think we could use a little more support.
+5/110 Could you ask the other Rufres if there's anything they could do to help? Whatever they can manage.
+5/111 Help...? L-like what, for instance?
+5/119 Well... perhaps they could gather supplies, such as medicine in case we get hurt?
+5/120 Medicine... I think I've seen some. Of course, it came from a dream too...
+5/121 A dream, huh? Will it even work?
+5/123 We can only hope. Medicine, weapons, anything. Let's have them gather whatever looks useful.
+5/126 It might be handy if they laid it all out like a shop.
+5/127 A-a shop? Um, well... @J-just a minute! I'll go ask them!
+5/128 I do hope they find something we can use.
+5/129 Yeah. Who knows what kind of @Vules@ we'll run into next?
+5/137 Um, everyone in town will help gather things. But it's our first time. What if we mess it up...?
+5/138 That's how it is at first. @You'll be fine once you get the hang of it!
+5/139 @Let's give them a little time, then go see how it's coming along.

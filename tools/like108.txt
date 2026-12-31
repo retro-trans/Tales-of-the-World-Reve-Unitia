@@ -1,0 +1,41 @@
+0/2 @...Hey, @Annie@.
+0/3 @Yes?
+0/4 @I often see you reading when we get back to town. Do you read a lot?
+0/5 @Y-yes! Oh, absolutely! I love it!
+0/6 I asked the Rufres, and they got me all these wonderful books!
+0/8 @I-I see...
+0/9 You like books too, @Veigue@!
+0/10 @Well, I... I wonder... I don't think I dislike them...
+0/11 @Then please! I've been wanting to discuss a book with someone else who's read it.
+0/12 Come to think of it, I have a few on me right now.
+0/13 Um, I recommend this one, and this one, and this one too. Oh, and there are about seven more in town...
+0/14 @@Annie@. One's enough.
+1/1 @@Veigue@, did you read the book?
+1/2 @...Yeah, I finished it.
+1/3 @Wow, you're a fast reader! S-so, what did you think?
+1/4 I just love the main character's personality! And then there's the youngest member of the cast...
+1/6 ...
+1/7 @S-sorry! Here I am doing all the talking.
+1/8 No, it's fine.
+1/9 @S-so, @Veigue@, what did you think...?
+1/11 ...
+1/12 @I-I'm sorry, @Veigue@! It wasn't your kind of story, was it?
+1/13 I'll lend you some different books next time! About seven!
+1/14 ...One's enough.
+2/2 @@Veigue@, how did you like this one?
+2/3 @...@Annie@. Are the books you read always... like this?
+2/4 @Like this...? Oh, you mean the genre?
+2/5 ...Yes! All the books I lent you are romance novels!
+2/6 I seem to love them... It's like, well, I long for something like that myself...!
+2/7 ...I see.
+2/8 @U-um... You don't really like these books... do you?
+2/9 No, I...
+2/10 @O-of course you do, @Veigue@! You've read every book I gave you all the way to the end!
+2/11 ...
+2/12 @S-so, what did you think? What are your impressions?!
+2/13 I thought the third one I lent you was such a lovely story!
+2/14 How does the story strike you from a man's perspective?!
+2/15 @...L-let me think about it. I'll tell you what I thought... sometime.
+2/16 @Really?! I'll look forward to it!
+2/17 I have about twenty more I'd like to lend you. Shall I go get them all now?
+2/18 @...One at a time is fine.

@@ -1,0 +1,32 @@
+0/3 @Hah! Huh! Take that!
+0/6 Okay, next...! ...Hey, you.
+0/9 Yes?
+0/10 @You've been watching me, haven't you?
+0/11 Oh, did I distract you? Sorry.
+0/12 Something wrong?
+0/13 I was just watching you fight. All your moves are so quick and elegant.
+0/14 @Nothing special.
+0/15 @Hee hee! Not to you, I suppose. ...Mind if I watch a little longer?
+0/16 Fine, but stay out of my way.
+0/17 Of course. Don't worry, I won't spoil your fun.
+1/4 Luna Fang! ...Oh?
+1/7 @Sorry. Was I in the way?
+1/8 It's fine. Your turn to watch me today? Returning the favor?
+1/9 You called my fighting elegant the other day, but yours puts mine to shame.
+1/10 @Oh? I think it's nothing special.
+1/11 You can really jump. I'd say you make height work to your advantage.
+1/12 @Hee hee! I hardly think about it, but that's flattering. It's easy to find blind spots from above.
+1/13 @I see. I'll remember that.
+1/14 Yes. I think it's good we can learn from each other.
+2/3 @Demon Fist!
+2/6 @Luna Rise!
+2/9 Your moves are as sharp as ever, @Judith@!
+2/10 Thanks. You're not half bad yourself.
+2/11 @All right, let's break straight through!
+2/12 Are you sure? There are quite a few of them over there.
+2/13 That's not like you. You'd welcome that, wouldn't you?
+2/14 @Oh? Do I look that eager for a fight?
+2/15 With this many, it'll be worth our while to wipe them out. Right?
+2/16 @Hee hee! Let's put it that way, then. Shall we?
+2/17 @I'll leave that side to you, @Judith@!
+2/18 @Be a good escort, won't you?

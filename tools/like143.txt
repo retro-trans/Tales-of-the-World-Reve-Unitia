@@ -1,0 +1,45 @@
+0/4 ...
+0/5 What's wrong, @Caius@?
+0/6 Oh, @Ludger@. Nothing. I don't know why, but I'm kind of irritable...
+0/7 @I see. Well, @Caius@, in that case...
+0/8 I'll lend you this.
+0/9 @Hm? What's this?
+0/10 Just what you need, @Caius@. Next time you turn into a beast, @Caius@, call me right away.
+0/11 Call you, @Ludger@? I don't get it...
+0/12 @Trust me, this'll get rid of that irritation. I guarantee it.
+0/13 @O-okay, if you're that sure...
+0/15 Please do.
+1/4 @@Ludger@!
+1/5 Hey, @Caius@. How've you been since then?
+1/6 @I feel great! All that irritation's gone too.
+1/7 ...Who knew all I needed was a good brushing?!
+1/8 Hey, @Ludger@, why were you carrying a brush around anyway?
+1/9 Good question. I don't really know. I just had it.
+1/10 @Caius@. Never underestimate a good brushing. And if you get the urge to groom a lot, watch out.
+1/11 You might be under too much stress.
+1/12 @Stress...?!
+1/13 Notice anything else? Itchy claws? A sudden urge to run around as fast as you can?
+1/14 @N-no... I don't think so, not yet...
+1/15 Okay. I'll get things ready in case that ever happens. Don't you worry, @Caius@.
+1/16 @Oh, uh... Thanks, @Ludger@.
+2/4 @@Ludger@!
+2/5 Oh, @Caius@. How was it?
+2/6 @H-how was it?! Why'd you build that huge tower thing in the Rufres town?!
+2/7 And why'd you have to write "For Caius" on it?! Everyone'll laugh at me!
+2/8 I wanted you to get enough exercise. Sometimes you wanna run wild, right? And climb high places?
+2/9 No, I don't!
+2/10 And... oh, yeah! Quit putting weird boards on the wall in my room!
+2/11 Oh, that. You need a scratching board, right? Sharpen your claws on that. Don't scratch the furniture.
+2/13 I don't do that! I'm not a cat!
+2/14 @Oh...
+2/15 ...Sorry. @Caius@, was I confusing your beast form with a cat...?
+2/17 @...But, hey...
+2/18 Hm?
+2/19 That fluffy round bed in the back of my room... That can stay. I slept really well.
+2/20 I see.
+2/21 Maybe you love cats so much you thought my beast form was one, @Ludger@.
+2/22 ...Maybe so.
+2/23 Hey, back to that bed... Could it be a little softer around the neck?
+2/24 @Okay, got it. I'll fluff it up even more when we get back.
+2/25 @All right! That's a promise!
+2/26 @Yeah.

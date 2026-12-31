@@ -1,0 +1,36 @@
+0/3 @@Suzu@, may I have a moment?
+0/4 Yes, @Natalia@. What is it?
+0/5 There's something about you that concerns me a little.
+0/6 @Concerns you...? Have I offended you somehow...? I'm sorry.
+0/7 Oh, no. That isn't what I meant.
+0/8 I'll be direct. @Suzu@, do you find it difficult to get along with us?
+0/9 N-no, not at all.
+0/10 I'm glad. But in that case, @Suzu@, I'd like us to speak more freely with one another.
+0/11 @More freely...?
+0/12 @Yes, indeed. Your manner always seems rather distant, as if you've put up a wall.
+0/13 Aren't we comrades in arms? To win, we ought to understand each other better.
+0/14 @A wall...? But @Natalia@, I... don't know any other way to behave.
+0/15 Oh, don't worry about that. I shall instruct you personally.
+0/16 @I-instruct me?
+0/17 @Yes! Let's practice together!
+1/3 @Good day, @Suzu@. Lovely weather, isn't it?
+1/4 @G-good day, @Natalia@... Um, a most pleasant day, indeed...
+1/5 Still a little stiff. It's just a casual greeting. Could you say it with more of a smile?
+1/6 @With a smile...
+1/7 L-like this?
+1/8 ...Your cheeks appear to be twitching...
+1/9 @My apologies. If only I were more skilled...
+1/10 Don't apologize. You're working very hard.
+1/11 Yes, but I have far to go...
+1/12 @Suzu@...
+2/3 @Oh, @Natalia@! G-good day...!
+2/4 ...@Suzu@, I owe you an apology.
+2/5 @What?
+2/6 I wanted so much to grow closer to you that I seem to have pushed you too hard...
+2/7 @No, it's entirely due to my inexperience.
+2/8 No. I've finally realized that speech and manners don't determine how close we are as friends.
+2/9 @Natalia@...
+2/10 There's no point in keeping up appearances if it costs you who you are. Forgive my selfishness.
+2/11 @No, I fell short. But I think talking to you, @Natalia@, has made me a little less "stiff."
+2/12 What a relief to hear you say that. @Suzu@, let's grow closer while staying true to ourselves.
+2/13 @Yes! I look forward to it!

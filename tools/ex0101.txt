@@ -1,0 +1,133 @@
+0/4 Is this where you first met @Tern@?
+0/5 @Not quite, but close. It was a forest like this one, only the air didn't feel so heavy.
+0/6 @A lot's happened since then. It's all gone by so fast...
+0/7 @You're such a PAIN!
+0/8 ...Who was that?
+0/11 W-well, @it certainly wasn't me!
+0/15 @There must be another Awakened Dreamer over there! Let's go!
+0/25 @I said stay away from me!
+0/26 @You don't get it! You don't even @TRY to get it!
+0/27 Why...?
+0/28 @Why am I always the one who... gets the short end of the stick...?
+0/35 @Found 'em! Hey, there's two of them.
+0/36 I can't tell what's going on, but it looks like they're fighting.
+0/42 @@Vules@ too!
+0/43 Have they fallen under their sway after all...?
+0/48 Stop it, both of you! Snap out of it!
+0/52 @Shut up! Stay out of it! Get out of my sight!
+0/53 I... I haven't done anything... @Why won't you just leave me alone?!
+0/58 It looks like the @Vules@ have them both completely fooled.
+0/59 Guess we'll have to get @Tern@ to purify them... Like he did for me.
+0/63 ...What do you want?
+0/64 More empty praise? Gonna call me a freak just 'cause you can't understand me?
+0/65 @I'm sick of it!
+0/68 @H-hey, wait a sec!
+0/72 There you go again... @Making fun of me again! I can... I can...
+0/73 I really can... @Aaaaaah!
+0/78 @H-hey, why are they BOTH coming this way?!
+0/79 @Whoa, hang on! They're after US now?!
+0/85 ...So we do have to fight them.
+0/86 @Eyes front! Here they come!
+1/5 That boy hardly looks like the fighting type...
+1/6 He's still an Awakened Dreamer. And look at that greatsword. Underestimate him at your peril.
+1/12 What about the girl? How's she gonna fight?
+1/13 I don't see anything that looks like a weapon... A mage, perhaps?
+1/14 @We'd better be on our guard until we know what she can do.
+2/2 @Aaaaaah!
+2/3 @W-what?! He swings a sword like that AND casts fire spells?! @Where does that leave me?!
+2/8 @Oh, relax, @Rubia@. Guys like that are usually jacks of all trades, masters of none.
+2/12 @Look who's talking... Wait, this is no time for that.
+2/17 @Fire spells at a distance and a sword up close. He'll be a tough one.
+3/4 @Oof!
+3/5 @@You okay, @Lloyd@?!
+3/6 @All of you, just go away! Leave me alone!
+3/11 ...Could it be you're lonely?
+3/12 @Shut up! Quit bothering me! Just leave me alone!
+3/17 @Hmm. She seems quite adept at magic. Keep too much distance and you'll be in trouble.
+3/21 We should get in close before she flings any more spells at us.
+3/24 @All right, let's close the gap in one go and take her on!
+4/4 Ugh... No... I don't want @this...
+4/5 @Why... Why is it my fault...? I'm just doing what I always do...
+4/11 @No matter how often we do it, fighting other humans always leaves a bitter taste...
+4/12 @@Tern@, would you purify them?
+4/16 @Y-yes!
+4/24 Mmm...
+4/26 You're awake. @Are you all right?
+4/30 Take it easy. You put up one heck of a fight before you passed out.
+4/33 Um, what happened to me...? And...
+4/34 @Hey, where the heck are we?! Who are you people? Explain!
+5/5 A dream world? What's that supposed to mean? @You expect me to buy that nonsense?
+5/6 ...Well, that's quite a reaction.
+5/7 We couldn't believe it at first either... @Are you two okay? You were moaning in your sleep.
+5/11 Come to think of it, you said something about a freak...
+5/12 @Hmph!
+5/15 @Ow! @What was that for?!
+5/16 @I don't know why, but that word really ticks me off.
+5/22 @What a loudmouth... She's a pain.
+5/23 @You're one to talk...
+5/30 @And how are you feeling, um...?
+5/31 @Oh, L-@Luca@. @Luca Milda@...
+5/32 ...Um, is that true? Did I say all that while I was, um... out of my mind?
+5/33 It was the @Vules@. Once @Vules@ take hold of you, you're trapped in your own inner darkness.
+5/34 @...So those feelings were inside me all along... right? I never knew I thought that way...
+5/35 @Try not to take it too hard. Who doesn't have a dark thought or two now and then?
+5/36 @...@
+5/39 @It's like we've got another @Tern@ on our hands.
+5/46 @So what'll you two do? Want to come with us?
+5/47 I-I, um...
+5/50 There's no rush. Let's head to the Rufres town first. It's safe there. @All right?
+5/51 @Oh... Okay...
+5/52 Give me some time to think too. I want to get a better handle on this whole crazy mess.
+5/56 @All settled? Let's go, then.
+5/60 @All right, let's get out of here before more @Vules@ show up.
+5/69 @Hey, got a minute? So none of you have gotten your memories back yet?
+5/70 @Hm? @Oh, come to think of it, no.
+5/71 @What do you mean, "come to think of it"?!
+5/72 @Well, hanging out with everyone, I kinda stopped worrying about it. I still wanna go home.
+5/73 No thanks. Having all these vague impressions and no actual memories drives me nuts.
+5/74 @Those floating guys, the Rufres, right? I asked them all kinds of stuff.
+5/75 Oh, so you've come to terms with our situation?
+5/76 More or less. What they told me about how @Revalia@ and our world are linked adds up.
+5/77 And there's one thing I know for sure. I left something important back in our world.
+5/78 Something? You don't mean someone... a friend?
+5/79 ...That's the part I'm not sure about. Maybe, maybe not. Maybe they're separate things.
+5/80 @Either way, it's driving me up the wall. @So I've decided to help you guys out.
+5/81 @Huh?
+5/82 @That'll get me back home sooner, right?
+5/83 Besides, I'm getting curious about this world. I bet I'll see a lot if I stick with you.
+5/84 @Great!
+5/85 @W-what's with you all of a sudden?
+5/86 @We'll feel a lot safer with a mage like you around, @Rita@. Glad to have you, @Rita@!
+5/87 @Yeah, g-glad to be here...
+5/96 Um...
+5/97 @Hello, @Luca@. Getting used to life here yet?
+5/98 @Um, Mr. @Flynn@, sir...
+5/99 @What is it?
+5/100 Well... I thought maybe I could @c-come with you all after all.
+5/101 @Are you sure? It's dangerous out there. There are @Vules@.
+5/102 @I... I want to know what sort of person I really am. @So...
+5/103 You think fighting, putting yourself in danger, might give you an answer?
+5/104 ...I don't know. To be honest, I don't like violence...
+5/105 @But sitting here doing nothing... @I hate that even more!
+5/106 I see... All right.
+5/111 @Hey, @Luca@! How's it going?
+5/112 @Oh, uh, hello.
+5/113 @Hey, we're all Awakened Dreamers here. No need to be so formal.
+5/114 @@Lloyd@, @Luca@ is coming with us too.
+5/115 @Really?! @So you finally made up your mind!
+5/116 @Y-yeah. I-is that okay?
+5/117 Of course it is! @What brought this on all of a sudden?
+5/118 @W-well, I thought I shouldn't just sit here forever.
+5/119 @And I thought maybe that way I could make friends with all of you...
+5/120 @Friends? What are you talking about?
+5/121 @Oh, s-sorry. I'd just be a bother...
+5/122 Don't act like we're strangers. @We've all been friends for ages, right?
+5/123 @Oh...!
+5/124 @And now we'll be traveling and fighting side by side too.
+5/125 @You're amazing. You can use a sword AND magic!
+5/126 @You've gotta be smart to use magic, right? I haven't got a clue. @Teach me sometime!
+5/127 @S-sure. I'd be happy to.
+5/128 Well, I'll go tell the others.
+5/129 @I'll... do my best.
+6/0 Aaaaaaah! Enough... I've had enough...! Everyone would be better off if I just disappeared!
+6/3 Huh? What the hell are you on about, idiot? There's nobody in this world we can do without!

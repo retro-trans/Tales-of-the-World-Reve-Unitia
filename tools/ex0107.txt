@@ -1,0 +1,139 @@
+0/7 @We came to check out a bad feeling, and... what the heck is this?
+0/8 @A vortex of sinister power... What could it be?
+0/16 No obvious source. It seems to sustain itself. I've never seen anything like it.
+0/17 @H-hey, maybe we shouldn't get too close...
+0/19 U-um, that's @Vule@ energy.
+0/27 @Vule@ energy? Then why hasn't it taken form? That's what @Vules@ do when they gather, right?
+0/30 Indeed. I've never seen so much energy gathered in one place without taking form.
+0/34 If it hasn't taken form, does that mean it's harmless on its own?
+0/36 Look out! Don't go near it!
+0/38 Huh?!
+0/39 @Tern@'s right. One careless step and you could be dragged in.
+0/40 ...What happens if you're dragged in? Do the @Vules@ take you over?
+0/41 No. I suspect you'd be torn to pieces and absorbed into the vortex. Nothing of you would remain.
+0/42 Yikes, scary!
+0/45 Good thing you didn't touch it.
+0/52 A mere touch could destroy even your sense of self... What terrifying power.
+0/53 Tch. That damn vortex makes me sick.
+0/54 But hey, if all we gotta do is keep our hands off, can't we just leave it alone?
+0/61 ...It's a mindless vortex now, but won't it pose a threat if it keeps growing, @Nacht@?
+0/62 Yes, so @Tern@ and I will purify it while we can. It may take some time, though...
+0/65 Hey, someone's coming.
+0/75 @@...@
+0/76 @@...@
+0/85 Are those... Awakened Dreamers?
+0/86 What a surprise. Who knew there were so many left?
+0/87 They're...!
+0/88 What's wrong, @Nacht@? Do you recognize them?
+0/93 They were with us before we met you. They fought to hold back @Rahu@ and went missing...
+0/94 You guys are okay!
+0/97 Wait, @Luke@!
+0/108 Huh? @@@Whoa! Hey, what was that for?!
+0/117 ...Under their sway after all. Though after facing @Rahu@, perhaps they're lucky that's all.
+0/118 But they're ignoring us. Don't people under their sway usually attack us on sight?
+0/124 The vortex is pulling them in!
+0/125 Oh no! They'll be absorbed!
+0/126 We can't allow that! We must stop them!
+0/133 Y-yeah, we've got to do something!
+0/134 Oh, so all we have to do is stop them. That's all.
+0/135 Don't be so casual about it. If they don't stop and enter that vortex, they'll die.
+0/143 @Tern@!
+0/144 Right!
+1/2 If we get in their way, they'll fight back. This'll be a tough battle.
+1/7 I don't know the details, but they're Awakened Dreamers like us. We have to save them.
+1/8 And we have to keep from getting caught in the vortex ourselves...
+1/13 Even so, we have to do it. Let's go, everyone! Don't let a single one through!
+2/5 @All right! We did it!
+2/6 @Not yet! More are coming!
+2/7 @Gah, come ON! Snap out of it already, you guys!
+3/2 @Whoa! What was that?!
+3/3 @The vortex is growing stronger! Even getting close will affect you. Be careful!
+3/9 @Just great. Danger in front and behind, huh?
+3/10 @But if we wanna bring 'em back to their senses, we can't run away now. Let's buckle down.
+3/11 @Yes. We'll save everyone, I promise.
+3/18 @@Meredy@ help too! Save everyone!
+3/19 @Oh dear. With all of you so determined, I suppose I can't very well sit this out. What a pity.
+4/5 @The vortex is disappearing! You did it, @Tern@!
+4/6 Hah, hah... I... I did it somehow...
+4/7 Good work. You did so well.
+4/13 @You did it, @Tern@! Good boy, good boy.
+4/14 @Yeah, purifying a vortex that powerful is really amazing.
+4/20 Since the vortex drew it all in, the @Vule@ energy in this whole area seems to have dropped considerably.
+4/21 Those guys should be waking up soon. Let's go say hi.
+4/32 @...Mmm... Huh? What happened to us?
+4/33 What's going on? Weren't we... @Rahu@...?
+4/34 Nobody appears to be hurt...
+4/40 So happy... Everyone safe...
+4/41 @H-hey, @Meredy@! Why do you look like you're about to cry?
+4/46 @Where are we...?
+4/47 @@Melancholium@... No, it's not, is it?
+4/52 @Man, my head hurts...
+4/53 @This is just like when I came back to my senses.
+4/58 Which means...
+4/59 We fell under their sway again...?
+4/64 Looks that way. And it seems we've been rescued again. Am I right?
+4/65 We've all saved each other, I suppose. For now, let me just say, welcome back.
+4/72 What a relief. I've been worried all this time.
+4/73 @Geez! If you were alive, you could've at least let us know!
+4/74 @Hey, don't ask the impossible. Though even I didn't expect to find 'em out here.
+4/79 You seem to know each other. Mind filling the rest of us in on what's going on?
+4/88 ...So that's what happened.
+4/89 @Yes. We challenged @Rahu@. That's the last thing I remember.
+4/90 @Then how'd we end up out here?
+4/96 Perhaps when I was separated from @Rahu@, you were freed too. There's no way to know now...
+4/97 So you fought @Rahu@ before we did. Guess that makes you our seniors.
+4/103 @Yep. Feel free to show us some more respect.
+4/104 @Yeah, I kinda like the sound of that. "Seniors."
+4/105 But if we were in that state, @Rahu@ still hasn't been destroyed. Am I wrong, @Nacht@?
+4/112 No, you're right. I need your help again. I'm sorry to ask when you've only just recovered...
+4/113 Don't worry. This is about defeating @Rahu@, right? No time to waste!
+4/114 That's what we were summoned for in the first place, after all.
+4/121 Anyway, I'm just glad you're back.
+4/122 @Yeah, let me thank you again.
+4/123 Right. One wrong move and we might've been wiped out for good.
+4/129 @Yep, yep. The more I hear, the closer a call it sounds.
+4/130 @But we're okay now! Come on, let's go!
+4/138 ...They're sure fired up, huh?
+4/139 @Aren't we getting a little left out here?
+4/140 @Ha ha, you can't blame them. It's practically a miracle they're together again.
+4/148 They got to see friends they didn't even know were still alive. It's only natural.
+4/149 Yes. I'm moved too.
+4/150 Indeed. I'd say it's cause for great joy.
+4/158 They had their own strong bonds too.
+4/159 Just like us, right?
+4/160 Yeah, we're friends too. We're all the same.
+4/167 Quite right. And how reassuring to have them with us.
+4/168 Yes! I'm so happy @Nacht@ has so many friends too!
+4/169 Yeah! With all of us here, @Rahu@ doesn't scare me!
+5/0 Is this feeling anger, or sadness...? No. I must remain coldhearted at all times.
+5/1 If you're the cause... I'll eliminate you!
+5/4 Such fighting spirit... A girl so young must have a good reason to wield a sword...
+5/5 I'll bring you back to your senses. Hang in there a little longer!
+6/0 Mmm... I feel so tired and sleepy...
+6/1 Feels like I could sleep so peacefully over there... Weird, my feet are taking me there on their own...
+6/4 Are you an idiot?! You'll die if you go that way! Stop! I said stop!
+6/5 ...Damn it, why do I have to save such a stupid-looking man?!
+7/0 I should've died! If I'd died, she... she could've been happy!
+7/3 Hmm. No idea what you're talking about. Don't really care either. But you're loud, so I'll shut you up, okay?
+7/4 Yes, yes. Just stop for now, or I'll make you my guinea pig!
+8/0 Wasn't there anything I could've done back then...?!
+8/1 Even as a kid... Wasn't there... anything?!
+8/4 @Reid@, you hurt so much... Hey, don't go that way!
+8/5 @Meredy@ save you! So... no more hurting, okay?
+9/0 ...I know. If I try hard enough, he'll be a good person again.
+9/1 ...It's all your fault!
+9/4 Huh?! You make it sound like I'm to blame! Quit talking crap and get away from there!
+9/5 ...Tch. Fine, I'll drag your ass back by force if I have to!
+10/0 ...I think I hate you. That hatred was all I had.
+10/1 You killed him... I can never... forgive you!
+10/4 ...You won't listen. I lost my senses too, and everyone saved me. So now... we'll save you.
+11/0 Damn it! What am I missing?! I have something to protect! Why... Why won't you give me power?!
+11/3 Hmm? Part of me's kinda curious about you... and part of me couldn't care less.
+11/4 Agh, geez! Just don't go that way!
+12/0 You take lives so easily, and you say you'll bring people back?! The dead don't come back! My... My...
+12/3 Hey, listen to me! Don't go calling us murderers just like that!
+12/4 Anyway, it's dangerous over there! Stay away!
+13/0 Guhhh! Gaaaaaah!
+13/1 Like hell I'll let you! You think I'm gonna let you pull that self-sacrifice crap?!
+13/4 What's he talking about...?
+13/5 Huh...? Deep in my chest... it hurts... I can't leave him like that! He's in so much pain!

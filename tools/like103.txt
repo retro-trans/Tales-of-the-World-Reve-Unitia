@@ -1,0 +1,40 @@
+0/2 @Hey, hey, @Reid@! @Listen to @Meredy@, please!
+0/3 @Whoa, you're too close...! Um, you're @Meredy@, right?
+0/4 @Yep! @Listen, @Reid@ special to @Meredy@, I think. Want to talk lots!
+0/5 @S-special? What do you mean?
+0/6 @Don't know... No memories... Big trouble!
+0/7 @Well, yeah. We've got amnesia.
+0/8 @But @Meredy@ know even without memories. @Reid@ special to @Meredy@! For sure!
+0/9 @I said back up a little! If you can't remember, how can you be so sure?
+0/10 @Hmm, why? @Thought maybe being close would help. But...
+0/11 @You still don't know, huh?
+0/12 @@Reid@ and @Meredy@ alike! That's why special!
+0/13 Alike? I think we're totally different.
+0/14 @We alike! @Meredy@ find same thing as @Reid@! For sure!
+1/2 @@Reid@! @Come find how @Reid@ and @Meredy@ alike!
+1/3 You were serious about that...?
+1/4 @Of course! @Meredy@ sure to find it!
+1/5 @Yeah, yeah. Good luck.
+1/6 @First... Um, well, @Meredy@ girl. @Reid@...
+1/7 @We're starting THERE?! Look at me! I'm a guy!
+1/8 @Right! Then, in battle...
+1/9 @I fight with a sword. You cast spells. Different again.
+1/10 @Different? Too bad. Then, what you good at...? Oh! @Meredy@ love singing and dancing!
+1/11 @S-singing and dancing?! ...You want me to sing right here, right now?
+1/12 @...Um, better not... Don't know why, but have very bad feeling about @Reid@ singing!
+1/13 A bad feeling? That's pretty rude...
+1/14 @Reid@ and @Meredy@ same... What else...?
+1/15 @You're not even listening!
+2/2 @What's wrong, @Meredy@? You look down.
+2/3 @Can't find how @Reid@ and @Meredy@ alike... Big trouble!
+2/4 @You still haven't given up?
+2/5 @No giving up! @Meredy@ never, ever give up!
+2/6 @But you couldn't find anything, right? Anything we have in common.
+2/7 @Hmm... @Meredy@ in trouble!
+2/8 @Hey, you know what I think? So what if we're different?
+2/9 @Baiba! @Meredy@ not giving up yet!
+2/10 @It's not about giving up. Maybe you and I came from the same world.
+2/11 Maybe that's why you felt something special. But how can we tell without our memories?
+2/12 @Yeah...
+2/13 So while we're here, what does it matter? Even if we're different in every way, we're pals.
+2/14 @Reid@ and @Meredy@ pals... @That's it! Pals! Being pals is same! Thanks, @Reid@!

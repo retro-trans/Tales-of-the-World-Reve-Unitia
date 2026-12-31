@@ -1,0 +1,81 @@
+0/2 ...Mmm... Yaaawn... I slept great...
+0/3 @Huh? Wait, where am I?
+0/4 Hmm, no idea... Oh well, maybe I'll remember later. Huh? What's that?
+0/6 Something shiny floating there. And... Oh, good, people! Hey! You over there!
+0/13 @...@
+0/14 @...@
+0/16 Man, am I glad to see someone! I'm @Stahn@. I just woke up over there and-- Whoa!
+0/17 Stop! Leave him...!
+0/24 Whoa, hey! You can't just attack out of nowhere! That's dangerous! Oof!
+0/25 Out of my way... I... I have to...!
+0/26 @You too?! Hey, both of you, calm down!
+0/28 @Raaaaaagh!
+0/29 @Aaaaaagh!
+0/36 @Did I do something? Come on, we can talk this out!
+0/44 ...I hear something.
+0/49 Are those... Awakened Dreamers? They seem to be chasing just one man.
+0/50 Maybe the one running away's still in his right mind.
+0/51 Only for now. We must save him and purify the other two before it's too late!
+1/2 Come on, both of you! Calm down first!
+1/4 Awakened Dreamer, listen to me!
+1/5 Awakened...? Well, yeah, I'm awake. What's up? Are you on my side?
+1/6 We're on our way! Hold out until we get there!
+1/8 @What a relief! These two are acting weird. Mind giving me a hand calming them down?
+1/12 ...I'm already less than thrilled to be saving a guy. And this one really throws me off.
+1/17 Wait! Hey, don't those two who've gone nuts look like they're trying to protect the crystals?
+1/18 So they do. Fascinating behavior, but we have little choice. Let's destroy the lot of them.
+1/22 You mean "defeat" the two guys, right...?
+2/3 More?! Give it a rest already! There's no end to 'em!
+2/4 It's those crystals. They're solid @Vule@ energy, drawing in the @Vules@' aura and giving it form.
+2/9 Then destroying them should prevent any more enemies from appearing, right?
+2/10 Understood. I'll destroy them.
+3/4 All right, both crystals smashed!
+3/5 Waiil! We did it! No more new @Vules@ now!
+3/6 Let's finish this before anything else happens.
+3/10 Right!
+5/4 @Whaaat?! Wait a minute! After all that work, nobody said they'd come back!
+5/5 The crystals are masses of @Vules@ too. It seems the one left intact draws in enough energy to regrow the other.
+5/6 So once we smash one, we have to get the other before that happens. Got it. Let's hit 'em both fast!
+6/5 That was close. I'm @Stahn Aileron@. Thanks for the help!
+6/6 All that trouble for a guy... Say, how'd you manage to stay sane?
+6/7 Sane? What do you mean?
+6/8 Those monsters that attacked us are called @Vules@. Get too close and you end up like those two.
+6/9 Oh, is that it? Maybe I was okay because I got a good night's sleep!
+6/10 Huh?
+6/11 Man, I've never slept so soundly I forgot everything but my name before!
+6/21 ...Was @Stahn@ summoned later than the others?
+6/22 I doubt they performed the ritual that often... In his case, a good sleep might actually explain it.
+6/24 ...I've finished purifying them.
+6/34 Ugh...
+6/35 @...Where am I?
+6/36 You're awake. How do you feel? Do you know your name?
+6/37 Y-yeah. I'm... @Ludger@. @Ludger Will Kresnik@.
+6/38 @That name...
+6/39 Well, that's a surprise. I'm @Julius Will Kresnik@... Do you remember anything about me?
+6/41 ...Sorry. I can't seem to remember a thing. But thanks for saving me.
+6/44 It's no use. We've all forgotten everything but our names.
+6/53 @How about you? You okay?
+6/54 Yeah, I'm @Loni Dunamis@. Can't remember anything else either.
+6/55 Seems like we're all in the same boat, so don't worry. I'm just glad you're okay.
+6/58 You're really forgiving... Takes a big man, you know?
+6/61 You kept calling out to both of them the whole time they were attacking you.
+6/62 Huh? You mean I attacked him?!
+6/64 @I-I'm sorry! I'm so sorry!
+6/65 @Whoa, hey! It's okay, really. I didn't even get hurt.
+6/66 But I just feel so damn guilty for some reason! I'm really, really sorry!
+6/72 Think these two are connected too?
+6/73 How lively. Now that we've renewed old friendships we can't verify, shall we be on our way?
+7/0 Raaaaagh!
+7/3 Calm down! Please!
+7/6 I... can't! Never again...!
+7/9 He looks like he's in pain... All right, I'll save you, I swear!
+8/0 Who's that young man...? I thought I'd lost my memories, but something about him nags at me...
+8/3 Stay away! Stay away, stay away! I'll... I'll...!
+8/6 I don't know. But I can't just leave him!
+8/9 Aaaaaagh!
+8/12 Snap out of it! Can you hear me?!
+8/15 ...You... You... Gaaaaaah!
+8/18 I knew it. There's something between us... Hold on, I'll save you, I promise!
+9/4 All right, both crystals smashed!
+9/5 Let's finish this before anything else happens.
+9/6 Right!

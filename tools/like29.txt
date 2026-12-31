@@ -1,0 +1,40 @@
+0/0 That ought to do it... @Good. It's ugly, but pretty impressive for something I threw together.
+0/1 Now I just put it on my head and-- @Huh? Where's the switch...? Let's see...
+0/3 You look like you're having fun. That's quite a distinctive hat... It suits you.
+0/4 @I-It's not a hat! What kind of hat looks like this?! @Can't you tell? @It's a machine!
+0/5 My, what an impressive hat.
+0/6 @I said it's not a... You're doing this on purpose, aren't you?
+0/7 @Hehe, who knows? So what does it do?
+0/8 @Th-That's none of your business...
+0/9 Top secret, then?
+0/10 @It's nothing that big! @Geez, would you quit bothering me?!@
+0/11 @...Oh, what a shame.
+1/0 Why...? The design's sound, and there's nothing wrong with the assembly. @Why won't you work...?!
+1/2 ...You've been tinkering with that hat a lot lately.
+1/3 @I told you it's not a... You again? What do you want?
+1/4 You were working on that machine at night, too. I got curious about what was worth losing sleep over.
+1/5 Curious...? W-Well, fine. @You know how we've all lost our memories in this world? I want to know why.
+1/6 @I think we struggle with the @Vules@ because when we lost our memories, we forgot our artes, too.
+1/7 @So I thought getting our memories back might give us an edge... But this little guy won't work right.
+1/8 @@...You're very kind.
+1/9 @Wh-What?! @How'd you get that out of what I said?!
+1/10 @Well, I think you're doing all this because you're worried about everyone. ...Am I wrong?
+1/11 @O-Of course you are! I'm only doing this to make sure we win. @Don't be stupid!
+1/12 Hehe... Of course. Sorry for interrupting. @Good luck with your research.
+1/14 @...Hmph! I don't need you to tell me that!
+2/0 @......@
+2/2 ...@Rita@.
+2/3 ...@What, you again? Come to make fun of me?
+2/4 Worked hard, didn't you? So very hard.
+2/5 @Stop it. I don't need comforting. @Go away. I don't want to talk to anyone.
+2/6 I meant the machine. This little guy... worked so hard.
+2/7 @@...!
+2/8 @@...@Yeah, he gave it everything he had. Tried so hard, he pushed past his limits... and broke...
+2/9 I'm grateful. To you, too, of course.
+2/10 ...Th-Thanks...
+2/11 Say, @Rita@. Will I get to see this little guy again?
+2/12 @...Of course you will. I'm definitely fixing him. Come see him as often as you want.
+2/13 ...I see.
+2/14 @...?@
+2/15 @Well, I'll look forward to it. Let me see him again when you're done.
+2/16 @...You're a weird one. After all that, @you'd better come see him!

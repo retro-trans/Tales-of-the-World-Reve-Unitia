@@ -1,0 +1,35 @@
+0/2 My weapons seem fine. I'll need to check my supplies later to see if I'm running low...
+0/5 @Hi, @Suzu@. You've been over here by yourself with your head down. Something wrong?
+0/6 Oh, @Cress@. How embarrassing to have you see me like this.
+0/7 Embarrassing?
+0/8 There was a lull, so I was checking my weapons and supplies.
+0/9 I want to be sure I have enough in an emergency.
+0/10 @Hey, that's a great habit! Nothing to be embarrassed about. I should follow your example.
+0/11 Not at all. I should follow yours, @Cress@. Your fighting is remarkable, @Cress@.
+0/12 Praise from you makes me feel I need to stay on my toes, @Suzu@.
+0/13 But I'm glad if my daily training is paying off.
+0/14 Yes, I believe practice is very important.
+0/15 You think so too, @Suzu@?
+0/16 Yes. I make an effort every day to keep up my training.
+0/17 @Same here! Ha ha! I think you and I are going to get along.
+1/2 What should I do...? But to ask such a thing...
+1/3 @Suzu@, is something wrong? You look awfully troubled.
+1/4 @@Cress@! Um... Actually, @Cress@, I wanted to ask you something...
+1/5 @A question? Of course! Ask me anything. I'll answer if I can.
+1/6 @Cress@, what sort of training do you do each day?
+1/7 My routine? Well, I start with 1,000 practice swings, then I always go for a run around town.
+1/8 After that, I go through all my sword forms. Then...
+1/9 You do all that every day without fail? ...Impressive.
+1/10 It's not that much. Besides, whenever I train, I see you working even harder, @Suzu@.
+1/11 @Th-thank you. Just seeing you practice, @Cress@, inspires me to work harder.
+1/12 Me too. Looks like we inspire each other. Hey, want to train together next time?
+1/13 @Yes! I'd be honored!
+2/2 Hah! All clear!
+2/3 @Nice moves, @Suzu@! I can see your training paying off.
+2/4 No, I've a long way to go. Your sword strokes are different today, @Cress@.
+2/5 Thanks. Maybe that's the training too. All right, let's keep it up and wipe them out!
+2/6 @Yes!
+2/7 I was thinking of doing a bit more exercise later, @Suzu@. Are you in? Don't push it if you're tired.
+2/8 @I'd love to join you. I feel like I can get even stronger training with you, @Cress@.
+2/9 @That's the spirit! Okay, one more push!
+2/10 @Yes! I look forward to it, @Cress@!

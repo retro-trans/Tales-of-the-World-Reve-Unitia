@@ -1,0 +1,54 @@
+0/1 @Hey, @Luke@. Eaten yet?
+0/2 Huh? You again...? @I just ate!
+0/3 @Oh, okay. The others were making something that looked pretty good.
+0/4 I thought you might like it, @so I brought you some@...@
+0/5 @I don't want it!
+0/6 @And quit acting like we're pals! I don't know you, and I sure don't remember us being friends!
+0/7 Well, yeah, @none of us remember anything. Hahaha!
+0/8 @Aaargh! I'm mad at you, damn it! Why've you been smiling this whole time?!
+0/9 @Oh, sorry. Didn't even notice. Oh, you don't want this, right? @Guess I'll eat it, then.
+0/11 @Tch... What's his deal? @Guy@, was it? What a weirdo!
+1/0 @...@
+1/2 @Hey, @Luke@. What're you writing?
+1/3 @Whoa?! You idiot, don't just pop up like that! You nearly gave me a heart attack!
+1/4 @Oh, sorry, sorry. Is that a diary?
+1/5 @@Y-You read it?!
+1/6 @No, I didn't.
+1/7 ...@For real?
+1/8 @@For real. I swear. I did get a look at the cover when you slammed that notebook shut, though.
+1/9 @Then how'd you know it was a diary? It doesn't say "diary" on the cover@...@
+1/10 Hmm, how did I know? If I had to say@...@
+1/11 @Call it a hunch.
+1/12 @A hunch?! What kinda power lets you tell what's in a notebook on a hunch?! You're amazing!
+1/13 @Hey, that's a nice, honest reaction. Didn't expect that. I'm surprised I got it right myself.
+1/14 ...So why are you keeping a diary?
+1/15 Beats me. @But I feel like I've been doing it forever.
+1/16 @I get kinda antsy if I don't write things down.
+1/17 @Huh. You're surprisingly diligent back in your own world, then.
+1/18 @What's that "surprisingly" supposed to mean?! ...Tch, talking to you really throws me off@...@
+1/19 @Yeah? I kinda enjoy talking to you.
+1/20 @Sh-Shut up! I've got a diary entry to finish, so get lost!
+1/21 Hahaha. @As you wish, sir.
+2/0 @Ugh... What a drag. Nothing to do@...@
+2/2 What's up, @Luke@? You look pretty bored.
+2/3 @Gah?! You again?! Where do you keep springing from?!
+2/4 ...@But you really are amazing. You got it right again. Honestly, I'm bored to death.
+2/5 Hahaha, honest as ever. @Then how about we spar a bit?
+2/6 @With you...? Oh yeah, you use a sword, too.
+2/7 @All right, you're on! I'm gonna win, though!
+2/9 @Oh, you're fired up. Sorry, but I don't plan on letting you win, either.
+2/11 @Ha! Keep talking! Here I come!
+2/12 @@@@...!@
+2/26 @...?!@(H-He's reading my moves? @H-How the hell does he know?!)@
+2/28 Next, a diagonal cut from the left@...@
+2/29 What?! Hey! @W-Wait, time out!
+2/30 @H-How do you know where I'm gonna swing?!
+2/31 @You really can read my mind, can't you?! That's cheating!
+2/32 @Hm? No, I just had a feeling@...@
+2/33 @Bullshit! You're using some kinda weird power!
+2/34 I'm gonna figure out what it is! @Then I'm gonna beat you for sure!
+2/35 @Hahaha, okay, okay. I'll take you on anytime.
+2/36 Seriously?! @Then spar with me again tomorrow!
+2/37 @I'll hit you with something you'll never see coming!
+2/38 @Sure, looking forward to it, @Luke@.
+2/39 Hehe, just you wait, @@Guy@!

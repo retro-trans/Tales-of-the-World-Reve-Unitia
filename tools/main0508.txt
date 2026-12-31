@@ -1,0 +1,78 @@
+0/5 These the ruins with the old Rufres legends? A lot grander than I expected.
+0/6 The Rufres once lived here. It's deserted now, but the tablets recording our lore should remain.
+0/7 And one of them might tell us how to defeat @Rahu@, right?
+0/11 Let's hope it's that easy... What's wrong, @Nacht@?
+0/12 ...I sense @Vules@. Stronger than the last time I came. And... I can sense Awakened Dreamers too.
+0/18 Hey, more friends to join us!
+0/19 What an optimist. They're with the @Vules@, right? They've probably lost it already.
+0/20 Well, then we'll have to fight. Steel yourselves and let's go.
+0/30 @I've had it with you, you bastard!
+0/31 You're the one who needs to cool off. But if you're itching for a fight, I won't stop you.
+0/32 @Bring it on!
+0/33 Both of you, this isn't the time...
+0/34 Just hang back. Leave this to me.
+0/35 Hah! Like you can count on this guy. Listen, @Suzu@, leave this to me!
+0/36 @@What did you say?!
+0/37 @@Huh? You wanna go?!
+0/38 As I was saying, I...!
+0/48 They're fighting. Guess they got taken over after all, huh?
+0/49 But they don't seem too friendly with the @Vules@ surrounding them...
+0/50 ...They're in their right minds. The @Vules@ haven't gotten to them yet.
+0/51 @Huh? Then why are they...?
+0/62 Phantom Fist!
+0/67 Needle Sparrow!
+0/76 @Back off! I'll protect @Suzu@!
+0/79 No, thank you. I can fight on my own without anyone protecting me.
+0/89 Are those guys... idiots?
+0/90 My, what a carefree bunch we have here.
+0/92 Um, but if we don't do something, the @Vules@ will...!
+0/99 Are those the tablets lined up at the back?
+0/100 So we gotta get through the @Vules@ either way. Might as well pick those guys up on the way.
+1/3 @H-hey, what the hell is that huge thing?!
+1/4 @Baiba! That a @Vule@ too?
+1/9 It's unlike the other @Vules@. It seems more interested in... the tablets than those three.
+1/10 Impossible. @Vules@ have no intelligence. How could one act like that...?
+2/3 Wh-what was that noise?!
+2/4 That... looks like some sort of cannon.
+3/4 @Hey, it's getting away!
+3/5 @Baiba! It took tablet!
+3/6 @Wha...?!
+4/5 @Whoa!
+4/6 @What was that attack?!
+4/7 It's that cannon! Don't just rush in!
+4/14 What's going on, @Nacht@?! You didn't say anything about that!
+4/15 The cannon mechanism is clearly part of the building. And did that shot hit the @Vules@ too...?
+4/16 @Vules@ don't attack each other, right? Then maybe the cannon's here to guard the ruins.
+4/19 You mean the Rufres built it? Could a people who don't fight build such a device, @Nacht@?
+4/20 ...I don't know. And that @Vule@ that ran off with the tablet... What's going on?
+4/25 Whatever it is, it's way too dangerous! Can't we stop it?!
+4/26 ...Can our attacks reach that far?
+4/30 Looks tricky. Maybe we're better off using the cannon fire to take out the @Vules@.
+4/31 I'm worried about that @Vule@ that got away. Let's break through quickly.
+5/2 It's about to fire! Look out, everyone!
+6/3 Ha! Serves 'em right! Keep this up and we've got it made!
+6/4 Enjoy yourself, but let your guard down and you're toast!
+7/3 Who are you...?
+7/4 We're friends. I'll explain later. For now, we'd like your help.
+7/5 ...Yes. Understood.
+8/3 Who are you?
+8/4 I'll explain later. Please come with us for now.
+8/5 ...You don't seem like enemies. All right.
+9/3 You bastards aren't... enemies?
+9/4 No. We'll explain later. For now, please help us defeat the @Vules@.
+9/5 Hmph. Fine by me.
+10/3 No sign of the big one.
+10/4 Damn, it's quick on its feet for something so huge.
+10/9 Why did it take the tablet...?
+10/10 I don't know why it took it, or even which tablet it took... We must follow it and find out.
+10/15 Hey, what the hell is all this? You're gonna explain, right?
+10/16 We woke up here... What's going on?
+10/17 I'm sorry. I'll explain on the way. Right now I want to go after that @Vule@ as fast as we can.
+10/18 What? I'm not going anywhere till I hear--
+10/24 My name is @Suzu Fujibayashi@. Thank you for coming to our aid.
+10/27 Why, you're most welcome. Such lovely manners. As for your two companions...
+10/31 ...@Hisui Hearts@.
+10/34 ...@Senel Coolidge@.
+10/38 @Hisui@ and @Senel@, huh? Glad to have more friends along! Good to meet you!
+10/39 @Uh, yeah...
+10/43 Now that introductions are over, how about we get going? We'll lose it if we don't hurry.

@@ -1,0 +1,45 @@
+0/2 @Hey, @Norma@, do you think we'll see Cookie again?
+0/3 Hm? Cookie? Like the snack?
+0/4 No, Cookie's the @Vule@ we saw on the road the other day. I don't think it noticed us, though.
+0/5 @What? Y-You... @You name @Vules@?!
+0/6 @Uh-huh!
+0/7 You're one strange girl... @And Cookie? For a @Vule@...?
+0/8 You think so? @Oh, you're good at making up names, too, aren't you, @Norma@?
+0/9 @You bet! Okay, @Lettie@, @how about a naming contest sometime?
+0/10 Huh? @Sure, okay!
+0/11 If I win, @Lettie@, I get @that sparkly gem on your chest!
+0/12 ...@So it's a deal!@
+0/13 @Norma@, this doesn't come off... Oh, there she goes.
+1/2 @Hey, @Lettie@! Remember that @Vule@ we saw the other day?
+1/3 @Yeah! We met it on the road like Cookie, right? It didn't notice us at all!
+1/4 Well, well? You've thought of one, right?
+1/5 Hm? One what?
+1/6 @*crash*
+1/7 @Come on! I told you @we were having a naming contest!
+1/8 @Oh, that's right! Um, let's see... @Hmm...
+1/9 @Ooh, ooh, me! It had an evil look on its face, so... @Baddykins!
+1/10 @Wow, you're fast, @Norma@! I lose!
+1/11 @Heh heh! @How about that? Best of three! @Lettie@, I'm @one win away from your gem! Match point already!
+1/12 Hmm... What would be a good name?
+1/13 ...Wait, you're still thinking?
+1/14 ...@Oh!
+1/15 Got one?
+1/16 @Yeah! Um, Tiger!
+1/17 No, no, no. There was nothing even remotely tigerish about it...
+2/2 ...@@Lettie@! @Please! For the sake of my second win, @let me beat you!
+2/3 Oh, the naming contest, right? Sure!
+2/4 Come to think of it, we saw another one earlier, didn't we? A different one from Tiger.
+2/5 @Yep! That's the one we're naming!
+2/6 Hmm, um, let's see...
+2/7 @Okay, I got it! @That one's Ferobon! @And I win!
+2/8 Which means... @that gem of yours is mine, @Lettie@!!
+2/9 A name that suits that one perfectly... Hmm...
+2/10 ...Wait, @L-@Lettie@...? Still thinking?
+2/11 Hmm... Let's see... @Oh, Kitty!
+2/12 No, no! It had nothing to do with cats, either...!
+2/13 @I mean, that's on a whole other level! @Argh, fine! You win, @Lettie@!
+2/14 ...Huh? Why did you lose, @Norma@?
+2/15 ...Yep, yep. I just can't compete with how naturally spaced out you are, @Lettie@.
+2/16 Huh??? Really? I don't get it, but... @Yay!
+2/17 Still... Next time, I'll win that gem @in a different contest! Just you wait, @Lettie@!@
+2/18 Oh, @Norma@, wait! @I'm telling you, it doesn't come off!!

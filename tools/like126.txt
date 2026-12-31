@@ -1,0 +1,35 @@
+0/3 What a pain! Crescent Dance! Okay, next!
+0/4 @...Oh, come on! Hey, you're in the way!
+0/5 @Huh?! What's that supposed to mean?!
+0/6 Exactly what I said! Quit hopping around in my line of sight!
+0/7 @Hopping?! Well, quit swinging that weird sash around! YOU'RE in the way!
+0/8 Then hold the enemies back so I don't have to come forward! You're on the front line!
+0/9 I'm doing that already! Maybe you're just slow with your spells!
+0/10 How am I slow?! ...This is stupid. Do what you want. I'm done with you.
+0/11 Oh, I'll do what I want, all right!
+1/3 @Hey, you.
+1/4 What? Did you come all this way to complain?
+1/5 I'm not you. You clearly won't stop hopping, so I came up with a combo that makes use of it.
+1/6 @Huh?! Why should I do what you tell me?!
+1/7 Quit yapping. You're wasting time. Just do as I say!
+1/8 @Fine! If you insist, I'll do it! But if you slow me down, I'll never forgive you!
+1/9 You said it. Careful those words don't come right back at you.
+1/10 Everything you say ticks me off! If this doesn't work, it's your fault!
+1/11 Relax. My calculations are flawless. It'll work as long as you don't screw up.
+1/12 @Oh, yeah?! I'll do it perfectly! Just watch!
+2/3 @Hah! Swallow Waltz!
+2/6 @There! Fireball!
+2/9 Next! Here goes!
+2/10 Got you! Stone Blast!
+2/13 @We did it! Right on the money, just as calculated!
+2/14 @I'M the one who did the calculations!
+2/15 Details, details! Pretty smooth, huh?
+2/16 @Hmph. Not bad.
+2/17 Knocking 'em out one after another like this feels great! Way to go, @Rita@!
+2/18 It's the expected result. Nothing to get excited about...
+2/19 I thought all you did was nag, but I've changed my mind! Let's keep teaming up!
+2/20 @...What?! I've had enough of teaming up with you!
+2/21 Aw, you can't just admit it, can you?
+2/22 @Wh... A-are you stupid?!
+2/23 C'mon, c'mon! Plenty of enemies left!
+2/24 @...Oh, fine! I'll do it as many times as it takes! Let's go, @Marta@!

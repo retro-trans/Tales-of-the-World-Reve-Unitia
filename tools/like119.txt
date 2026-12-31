@@ -1,0 +1,43 @@
+0/3 @Here I go! Ninja Art, Izuna Drop!
+0/7 There goes @Suzu@, running ahead alone again...
+0/8 @Hisui@? Is something wrong?
+0/9 @Hey, @Suzu@. You're pretty good.
+0/10 No, I still have much to learn.
+0/11 Yeah? Well, don't push yourself too hard out there alone. You're, uh... still little.
+0/12 ...I see I've worried you. All because I haven't trained enough...
+0/13 @Hey, that's not what I meant...
+0/14 It's all right, @Hisui@. I may be a child, but I believe I'm capable of fighting.
+0/15 @Well, that's admirable and all, but...
+0/16 I'm sorry I worried you. I'll redouble my training. Excuse me!
+0/18 ...There she goes... I just can't leave her alone...
+1/3 Hey, @Suzu@.
+1/4 Yes, @Hisui@? What is it?
+1/5 Uh, look. If anything's bothering you, tell me, okay? I'll help.
+1/6 ...Sorry. I've made you worry again, haven't I?
+1/7 Don't get me wrong. You fight just fine. For some reason I can't leave you alone, is all.
+1/8 What do you mean?
+1/9 I don't remember, but I bet I had a kid sister or brother... Someone I looked after.
+1/10 A younger sister...
+1/11 I'm not saying that's you. But that's why I can't help worrying about you.
+1/12 I appreciate your concern... But I must fight. I feel like... that's how I've always lived.
+1/13 Whaddya mean?
+1/14 I don't remember, but I doubt the life I led... allowed me to depend on anyone.
+1/15 The warmth of a family... I doubt I ever knew that.
+1/16 @Suzu@, you...
+1/17 Sorry, I have training to do. Excuse me!
+1/19 Damn... I just made her feel worse...
+2/3 @Th-this is...
+2/4 What's up, @Suzu@? You froze at the sight of dinner. Stomachache or something?
+2/5 @@Hisui@! N-no, it's nothing.
+2/6 Yeah? All right, then. Oh, Mabo Curry tonight!
+2/7 Yes...
+2/8 @Looks good!
+2/9 ...Tastes great too! Hey, @Suzu@, you haven't touched yours.
+2/10 @N-no, it's just... Well... It's a little too spicy for me...
+2/11 Huh. Guess you're still a kid in some ways after all.
+2/12 I'm fine! I can eat it! I can't let food go to waste...!
+2/13 Then I'll take it. Sorry. I'm so hungry, one plate ain't enough.
+2/14 @Hisui@...?
+2/15 Look, I've got a sandwich. You'll eat that, right? It's yours.
+2/16 ...Thank you.
+2/17 Don't mention it. I'm just eating what I like.

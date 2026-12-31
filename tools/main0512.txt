@@ -1,0 +1,161 @@
+0/3 How's the battle outside going? I hope @Judith@'s all right.
+0/14 Um, listen! The @Vules@ haven't taken her over!
+0/15 @Now you tell us!
+0/16 @Really? But without a Rufres here, how@...?@
+0/21 @...@@Who are you@...?@
+0/26 Are those the Awakened Dreamers @Judith@ mentioned? And there with them... @Tern@?!
+0/27 Why is he here...? Wait. If @Tern@'s with them, then they're...!
+0/29 Wait, @Judith@. They're not enemies.
+0/35 Huh?! That voice@...@
+0/41 @Wh-what?!
+0/42 @Oh no! The bridge is collapsing!
+0/48 @Ah...!
+0/56 That was close.
+0/58 My heart nearly stopped. Since you're here, I take it everything went well on your end?
+0/59 For now. I'm glad I made it in time. Two groups of sane Awakened Dreamers nearly came to blows.
+0/60 @So it seems. They had a little one like you with them.
+0/62 My successor. I never imagined he could come all this way at his age.
+0/63 Hehe. He must mean a lot to you. You look so happy.
+0/64 There goes the bridge. I hope everyone made it across safely.
+0/65 Don't worry. You're the only one who fell.
+0/66 @Well, if it was all a misunderstanding, I owe them an apology. Mind taking me back up?
+0/74 Even with your help, I never dreamed my successor or any of the young ones could get this far.
+0/75 @As I said, you've done very well, @Tern@.
+0/76 @Wow... He praised me@...@
+0/78 @@Nacht@, why are all the Dream Keepers at the @Melancholium@...?
+0/80 What?! What's this?
+0/81 @...Oh no!@@@
+0/91 It's as if @Rahu@'s calling me... Is the barrier nearing its limit? Or is it...?
+0/101 Everyone!
+0/102 The very air's shaking all through the @Melancholium@! What's going on, @Nacht@?!
+0/103 ...The barrier. The Dream Keepers are losing ground to @Rahu@.
+0/108 @The barrier's going to break?! No...!
+0/109 @H-hey, say it does. What happens then?
+0/113 ...I don't know. But at the very least, @Rahu@'s power will explode outward and engulf the @Melancholium@.
+0/114 Then it'll swallow all of @Revalia@. And...
+0/115 In every world, the minds of all who dream will die. With no one left to dream it, this world will vanish too.
+0/119 @Everything's gonna disappear? Like hell it is! You gotta be kidding me!
+0/120 @Hey, look at that!
+0/129 Something's crawling out of the darkness... Is that @Rahu@?!
+0/130 @Oh, boy. That looks like exactly the kind of thing I'd rather not tangle with.
+0/131 ...No. It's a part of it. Just a tiny piece of @Rahu@ that's slipped through a crack in the barrier.
+0/132 So the main body's still inside? That's insane.
+0/133 @Damn it, then we've got even more reason to kick this thing's ass!
+0/134 @You're right, @Luke@. We can't let that thing run loose!
+0/135 @Agreed. Let's annihilate it.
+0/137 Yes. For the sake of all we hold dear, we must stop it here!
+1/3 This @Vule@ is an extension of @Rahu@. Beating it should weaken @Rahu@ and buy time to restore the barrier.
+1/4 With that child here too, I have all the more reason to stop @Rahu@!
+2/2 @More are coming!
+2/3 Something's strange about those reinforcements...
+3/4 @Rahu@ swallowed a @Vule@?!
+3/5 Is it me, or does that thing look healthier?
+3/6 @Rahu@ grows stronger by absorbing other @Vules@. If we don't stop it, it'll just keep growing!
+4/3 @Watch out! More coming!
+4/4 They keep taking shape. It seems they won't stop until we destroy that piece of @Rahu@.
+4/5 @Then let's take it down fast!
+5/2 Hah... Hah... Did we... do it...?
+5/9 Ngh...
+5/15 @@Nacht@!
+5/16 @Hey, hang in there!
+5/17 He's out cold. He's too exhausted to keep his Dream Weaver form.
+5/23 Is it over? We won, right?
+5/24 Hope so. But we can't tell how the barrier's doing.
+5/29 The air still feels just as foul to me...
+5/30 No new @Vules@ have appeared. I'd say things have settled down for now, wouldn't you?
+5/39 @Whoa, what the...?!
+5/42 @Look, again! Just like before... Another piece of @Rahu@!
+5/52 Hasn't the barrier recovered yet? Oh, crap, now we've got @Vules@ too!
+5/53 This is bad. The air's getting foul fast, and @Nacht@'s still out. Should we get out of here?
+5/54 @No, we'd endanger the Dream Keepers. If they fall and the barrier goes, we'll be in far worse trouble.
+5/60 Then we'll all just have to hold them off till @Nacht@ wakes up!
+5/61 Still full of energy after all that fighting, @Stahn@... Whoa, again?!
+5/71 @Aaaah!
+5/72 @H-hey, the @Melancholium@ isn't about to come down on us, is it?!
+5/73 It seems to have stopped. But...
+5/81 There's a huge crack in the floor... Damn, we've been cut off!
+5/83 @Nacht@'s... on the other side.
+5/85 No choice. Those of us on this side will have to face them alone.
+5/87 @Jade@, @Nacht@ could fall under their influence again. Could you take him somewhere safe?
+5/95 @Understood. Good luck out there. ...Come along, everyone.
+5/96 @W-we're running away?! We're just gonna leave them behind?!
+5/97 What choice do we have?! Unless you can fly, there's no getting across that gap!
+5/103 ......
+5/104 ...Let's go.
+5/110 @Out of my way! Damn it all!
+5/117 This is it, everyone. We can't purify them, but we can hold them off. Are you ready?
+5/122 @Yeah. We hold the line here, no matter what.
+5/123 @Rahu@'s not getting its way. Heh, what a big target.
+5/124 I still have much to learn... but I'll give it my all.
+5/130 We'll be fine! None of us is alone!
+5/131 @Stahn@'s right! With all of us together, this'll be a cinch!
+5/136 Let's do it. For all our worlds!
+5/137 ...Yes. For every world!
+5/143 Hasn't been much of a dream... But I want to win this and wake up back home!
+5/144 Yeah. There's gotta be stuff I need to wake up and do. So I'm winning this one.
+5/145 @Me too. Let's all make it back to our worlds. Here we go!
+5/157 Hasn't @Nacht@ woken up yet?
+5/158 @Ugh...
+5/159 Hey, he's awake! @Nacht@!
+5/160 Where am I...? Where are the others...?
+5/165 Inside. They volunteered to hold the enemy off for us.
+5/166 Though now we're up to our necks in @Vules@ both inside and out!
+5/167 That presence... Is @Rahu@ still trying to get out?
+5/168 Without anyone to purify the enemy, they're in terrible danger. I have to go!
+5/172 @Nacht@! Wait, @Nacht@!
+5/181 @Julius@! Everyone!
+5/187 There's... no one here. No @Rahu@ either... Only ordinary @Vules@...
+5/188 Gone... Why...? Why the hell isn't anybody here?!
+5/189 Don't tell me... Did they get wiped out...?
+5/196 No. There's no sign of @Rahu@. That means it's still inside the barrier.
+5/197 That's right... They fought and pushed it back. Even without a Rufres to purify it.
+5/198 ...Then is it over?
+5/199 No, not yet.
+5/204 What do you mean?
+5/205 You can't see it, but the barrier hasn't fully healed. @Rahu@ will probably get out before it does.
+5/206 @No! All that hard work for nothing?
+5/207 I won't let it be for nothing. I swear it.
+5/212 @Nacht@, what are you planning?
+5/213 For a moment, @Rahu@ is quiet. While I have the chance, I'll pin @Rahu@ down myself.
+5/214 Wait, @Nacht@. You must know by now how deeply @Rahu@ has already eaten away at you.
+5/215 The way you speak and act proves it. Direct contact with @Rahu@ is far too dangerous now.
+5/216 Thank you for your concern. But I can't let this chance pass. It's my duty.
+5/217 ...I was so happy to see @Tern@, my successor, make it this far. But I was worried too.
+5/218 That child is my hope made flesh. Yet if I can, I want to keep him out of danger. So...
+5/219 So you're gonna do it yourself? Even if it means sacrificing your life?
+5/221 You did the same for us. And you had no obligation to do so.
+5/227 It's no big deal. If we didn't, our worlds would be in danger and we couldn't go home. That's all.
+5/228 It's the same for me. There's something I want to protect. That's all.
+5/229 ......
+5/230 ...Then get going already. And come right back.
+5/235 @H-hey, why isn't anybody stopping him?!
+5/236 I'm not worried. That child is still here. And so are all of you.
+5/237 You...
+5/238 Thank you, everyone.
+5/240 Ah...
+5/247 This is my duty. How fortunate I am to have people who grieve to see me go...
+5/248 If only I could have told you. @Tern@, my successor, please...
+5/256 It's gone quiet...
+5/257 The @Vules@ are gone too. Even the air feels a little lighter. Does that mean the barrier's back?
+5/261 Wh-what happened?
+5/267 ......
+5/270 @@Nacht@?! You're all right! What about the others...?
+5/273 Wait, @Luke@.
+5/274 Huh?
+5/276 ...@Jade@? And @Yuri@, @Zelos@, @Luke@, @Meredy@ and @Presea@ too.
+5/277 @Tern@... Where's @Tern@? My head's so fuzzy... I can't quite remember...
+5/281 @Nacht@, you...
+5/282 ...Oh, yes. I thought of a way to defeat @Rahu@. I'll tell you later. Right now... I want to go outside.
+5/285 H-hey!
+5/286 Wait, @Nacht@! Shouldn't you get some rest? Hey, I said wait!
+5/293 Was that... Was that really @Nacht@?
+5/294 I don't know. Inside, at least, he may no longer be the man we knew.
+5/295 @Nacht@ was more affected by @Rahu@ than any of us. Then he took it on directly. Who can say what--
+5/297 Enough. At least @Rahu@'s quiet now. Just like he wanted.
+5/298 Besides, he's still alive. So are we. That means it ain't over yet. Right?
+5/299 Well, yeah. Even like that, @Nacht@ came back. Maybe there's still a chance for the others too.
+5/305 Yes. I believe it too. I'm sure... we can bring the old @Nacht@ back.
+5/306 @Meredy@ will try hard too! We do it for sure!
+5/311 Everyone... You're right. How unlike me.
+5/312 @Very well, everyone. Shall we begin our next battle?
+5/313 @Yeah. If we fail, we keep trying till we get it right. Brace yourselves, everyone!

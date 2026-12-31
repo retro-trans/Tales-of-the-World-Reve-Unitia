@@ -1,0 +1,69 @@
+0/4 @@@Luke@ sure knows how to run. Are we really going the right way?
+0/5 @The tracks are clear. We've never been this way before.
+0/6 @Where are they going? Aren't they heading for the @Melancholium@@...?@
+0/7 ...Someone's there.
+0/15 @...@
+0/18 @A child? No... Huh?
+0/21 @Luke@ and @Meredy@ went on ahead.
+0/22 @My name is @Presea@. I do not wish to fight you. Please hand over @Tern@ peacefully.
+0/23 @From here you can still make it back to the Rufres town.
+0/27 @You just want @Tern@? ...I knew it. She's with @Luke@.
+0/28 @@Presea@, you're one of the Dreamers at the @Melancholium@ too, right? Is @Nacht@ nearby?
+0/32 @...@
+0/36 Um, excuse me... I-I@...@
+0/38 @Don't worry, @Tern@. We would never leave you here alone.
+0/41 @Damn right. We'll protect you!
+0/45 @Why would @Nacht@ want @Tern@ and no one else?
+0/50 @...@
+0/54 @Oh, the silent treatment? Rude! I dunno about this...
+0/55 @Yeah. Sorry, but we can't agree to that.
+0/59 ...@Then I have no choice.
+0/62 Hey, @wait a second!
+1/1 ...@Vules@!
+1/2 @Damn it! So it comes to this after all!
+2/0 @Ngh...
+2/3 @It's over. Can't we stop now?
+3/1 It's... @not over yet.
+3/4 @What?!
+4/6 @Whoa, hang on! How'd it get so BIG?!
+4/7 One hit from that thing and we're dead!
+4/8 @It is a little on the large side.
+4/9 @A little?! You call that a little?!
+4/11 @Heh, now we're talking! I'll take you on!
+4/19 What's this@...?@
+4/22 @Huh...?
+4/23 @Natalia@, look out!
+4/28 @Aah!
+4/29 @Are you all right?!
+4/30 @Y-yes, just barely@...@
+4/35 ...I'm taking this child... with me.
+4/40 @Huh? W-whoa!
+4/42 Oh no! @Tern@!
+5/3 @Damn it, the @Vules@ are in the way!
+5/4 That @Vule@ ignored @Presea@. Are they in league after all@...?@
+5/5 @Either way, taking on that giant with our current strength is too risky.
+5/6 @Agreed. Let's slip past it somehow and go after @Presea@ for now.
+5/7 @Right. Okay, let's hurry.
+6/4 ...@No luck. I can't find them.
+6/5 @She really gave us the slip@...@
+6/12 ...@No luck. I can't find them.
+6/13 @She really gave us the slip@...@
+6/14 @Presea@... She didn't smile much, did she?
+6/15 @Well, sure. She came to kidnap @Tern@. It'd be weird if she was smiling, right?
+6/16 @Yeah, I know... Something about her just bothered me. Sorry, it's nothing.
+6/27 I'm starting to feel cold... Hey, aren't the @Vules@ getting stronger?
+6/28 @If we don't hurry, they might take us all over@...@
+6/29 Going back to town would be safest, but we might never be able to leave again.
+6/37 Yeah, I doubt we can count on the other Rufres.
+6/38 @So we're going after her?
+6/39 @Yeah. Let's go.
+6/48 ...@What's wrong, @Flynn@?
+6/49 @I was wondering... Were the giant and the ordinary @Vules@ really all @Nacht@'s doing?
+6/50 @Nacht@ didn't seem like a villain when we met him. If @Nacht@ really did that, what was his reason?
+6/51 @He sure didn't seem like an enemy. I think he meant to explain everything to us.
+6/52 @@Presea@ and the others don't seem bad at heart either. Something's off.
+6/53 ...I don't care. They took @Tern@ by force. He was terrified. @I can't forgive that@...@
+6/54 @You're right. Let's focus on getting @Tern@ back.
+7/0 @Presea@... right?
+7/1 We don't want to fight you either. But we need @Tern@. We can't hand him over, no matter what.
+7/4 ...So negotiations have failed. Then I must... take @Tern@ from you... whatever it takes.

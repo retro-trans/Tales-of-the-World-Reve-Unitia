@@ -1,0 +1,52 @@
+0/3 You're quite the expert, aren't you?
+0/4 I'm honored by your praise.
+0/5 Your fighting skills are remarkable. But a child as young as you on the front lines--
+0/6 There's no need to worry.
+0/7 If you insist... Let us have a contest.
+0/8 @A contest?
+0/9 Anything will do. If you doubt my fighting skills, I challenge you to a duel.
+0/10 I'll stake my life on it.
+0/11 ...No, you don't have to go that far.
+0/12 I've seen more than enough of your fighting skills day to day.
+0/13 Then how can I prove to you, @Julius@, that I'm no child and can be of service?
+0/14 @All right. Let's have a battle of intelligence.
+0/15 Intelligence...?
+0/16 Yes. We lost our memories upon coming to this world,
+0/17 but each of us still has a distinct personality. Something must lie underneath it all.
+0/18 @I see. That's possible.
+0/19 Whoever gathers more information on that wins. What do you say?
+0/20 ...I accept your challenge.
+0/21 Go easy on me.
+1/3 I've gathered information on you, @Julius@.
+1/4 Oh, so you've been investigating me? All right, let's hear it.
+1/5 One. You seem fond of tomatoes, @Julius@.
+1/6 Yes. But I make no secret of it. Hardly useful information.
+1/7 Two. You consistently evade cooking and household chores. Quite skillfully, too.
+1/8 @Y-you're not wrong...
+1/9 Three. One evening a few days ago, @Julius@, you were wandering alone in the dark.
+1/10 You peered behind every hiding place... As if looking for some kind of animal...
+1/11 @Y-you saw that...?! There was no one there!
+1/12 What were you doing? Keeping watch for @Vules@? Or were you searching for a creature?
+1/13 @N-no, I... Even I don't...
+1/14 Well? Information you seek despite having no memory...
+1/15 I believe that's valuable intelligence about what lies beneath your personality, @Julius@.
+1/16 @...Yes. You may be right. I'll concede that.
+1/17 @Julius@, have I proven my strength to you?
+1/18 Yes. It seems you excel at intelligence work as well as combat.
+1/19 But this is a contest... I can't let you keep beating me.
+1/20 I see. So you'll gather information on me, @Julius@. ...I accept!
+2/4 ...I've gathered intelligence on you. And the situation is quite urgent.
+2/5 I left the moment I sensed you nearby. I should have no blind spots.
+2/6 Then answer me this. Do you know what's for dinner tonight?
+2/7 No.
+2/8 Curry.
+2/10 @...!! A-an oversight...!
+2/11 You avoid curry. Or rather, spices. Because they "make your tongue tingle." Am I wrong?
+2/12 @Ngh...! But @Julius@, that's hardly information about what lies beneath my personality!
+2/13 @True. But armed with this information, you and I can work together.
+2/14 Together...? You don't mean...
+2/15 Yes. Someone put eggplant in the curry. Eggplant, which I hate, in curry, which you hate. Join forces?
+2/17 @Julius@... Let's go stop them at once.
+2/18 The vegetables were still simmering. Go ahead, infiltrate the kitchen and remove the eggplant.
+2/19 I'll keep the curry powder out of the pot at all costs. Together... we'll stop tonight's menu!
+2/20 @Yes, sir!

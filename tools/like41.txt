@@ -1,0 +1,61 @@
+0/0 @...Not even a warm-up.
+0/1 Your swordsmanship is amazing!
+0/2 @...?@
+0/4 You're literally faster than the eye can see...! And you wield two swords.
+0/5 @...@
+0/6 Oh... Your two blades are different lengths. It's amazing how well you move with them!
+0/7 @...@
+0/8 What kind of training lets you wield blades of different lengths at once? Blood, sweat and tears...?
+0/9 ...Shut up.
+0/10 Pardon?
+0/11 I said shut up. ...I can't stand people like you who act as though we're old friends.
+0/12 @...S-Sorry.
+0/13 I'd never seen swordplay quite like that, so I had to say something. ...I'll be more careful.
+0/14 @A-As long as you understand.
+0/16 @Right, thank you!
+0/21 @(...He's so earnest it's disturbing.)@
+1/0 ...Haaah! Take that!
+1/2 @Stay out of my way!
+1/4 I see... Launching the enemy leaves them unable to act... But that only works if you're as fast as he is.
+1/5 @...@
+1/6 Grave!
+1/8 ...Hmph. No match for me.
+1/9 @Oh, @Leon@ can cast offensive spells, too?
+1/10 So even distant foes... How rare to find someone who can fight on the front, middle AND rear lines...
+1/11 @...@
+1/12 Which means...
+1/13 @...@
+1/15 @Hey, you!
+1/16 @Whoa! I didn't mean to get in your way...
+1/18 Must you say every single thought that crosses your mind out loud?!
+1/19 @Oh... W-Was I saying that out loud?!
+1/20 You were practically broadcasting it! @It's annoying!! And creepy!
+1/21 ...Sorry. I'm just interested in your swordplay...
+1/22 @...Hmph. You told me before. I know.
+1/23 If you're that interested, I'll lend you my spare dagger. It's better than listening to you mutter.
+1/24 R-Really? @Thank you.
+1/25 Oh, but I'm also interested in that longsword of yours...
+1/26 @What?! ...N-No! I'll never lend you this one!!
+1/28 ...Why not?
+1/29 I... I don't remember, so I can't tell you why.
+1/30 I just don't want anyone but me touching this sword... That's all.
+1/31 I understand. I'll borrow your dagger, then.
+1/32 @Thank you!
+1/33 ...Hmph. Suit yourself.
+2/1 Hah! @Hup! ...@Hyah!!
+2/3 @...@
+2/4 @What do you think? I've been practicing working your dagger into my swordplay.
+2/5 Let's see. Not bad.
+2/6 @Really?
+2/7 But you'll never move like me. Your form's too rigid, as if an army or order of knights drilled it into you.
+2/8 You probably trained there for years. That's why you can't use my techniques.
+2/9 I see... Yes, maybe you're right. Thank you. Here's your dagger back.
+2/10 ...Don't let every little thing get you down. You have no need of swordplay like mine.
+2/11 @Huh?
+2/12 Your blows are heavy and your guard is solid. That's a way of fighting I can't manage.
+2/13 You... I'd trust you to watch my back.
+2/14 @That's an honor! Thank you, @Leon@!
+2/15 @Hmph. Here, I'll lend it to you for a little while. Give me your sword in exchange.
+2/16 B-But that's the sword you treasure so much!
+2/17 I said a little while. ...Give it right back.
+2/18 @...Of course!

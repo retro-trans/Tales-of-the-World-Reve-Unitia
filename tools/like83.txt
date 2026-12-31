@@ -1,0 +1,44 @@
+0/1 @...@
+0/2 ...What's wrong, @Jude@? Is there something on my face?
+0/3 @Aah! No, ma'am! It's nothing!
+0/4 Hm? That's what they call formal speech. Why use it with me?
+0/5 Well, I thought you were older than me, Miss @Milla@...
+0/6 ...Miss @Milla@?
+0/7 Is that wrong, too...? I mean, does it bother you?
+0/8 @No, call me what you like. It just sounds unfamiliar. So does that formal tone.
+0/9 Maybe you had a nickname, Miss @Milla@...
+0/10 @Perhaps. ...How frustrating, having no memories.
+1/1 Um... Miss @Milla@?
+1/2 Oh, @Jude@. Hmm, there's something about this "Miss @Milla@" that troubles me...
+1/3 ...@Jude@. Would you try calling me something else?
+1/4 Something else?
+1/5 There are several ways humans address one another, aren't there? Go ahead, try a few.
+1/6 @What?! A-All right... M-@Milla@, sweetie?
+1/7 @...@
+1/8 Dame @Milla@?
+1/9 No, that's not it.
+1/10 Lady... @Milla@?
+1/11 @! That's it, @Jude@!
+1/12 @What?! "Lady @Milla@" sounds right to you?!
+1/13 <MMM>Yes. Is that strange?
+1/14 @No, not at all... ma'am.
+1/15 Miss @Milla@... I mean, Lady @Milla@ must be someone important...
+2/1 Lady @Milla@, are you hungry?
+2/2 @Hmm, I'm fine for now.
+2/3 Lady @Milla@, perhaps you should heal soon.
+2/4 ...Hmm, I will.
+2/5 @...@
+2/6 ...Lady @Milla@?
+2/7 @Jude@.
+2/8 Yes?
+2/9 That title and that manner of speech still feel wrong.
+2/10 Wrong, huh? I feel the same way. It's kind of uncomfortable.
+2/11 You might be someone important... No, that's odd. I have no memories, after all... Sorry, @Milla@.
+2/12 !! @That's it, @Jude@!
+2/13 @Whoa?!
+2/14 The way you just spoke and what you called me. That's what I want from you.
+2/15 Um... You mean I can just call you @Milla@?
+2/16 @Yes, please do. Keep that tone, too.
+2/17 @Okay!
+2/18 @Let's go, @Jude@! We'll wipe out the @Vules@!
+2/19 @Yeah, you got it, @Milla@!

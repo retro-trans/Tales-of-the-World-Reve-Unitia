@@ -1,0 +1,50 @@
+0/3 ...Hey, @Ludger@.
+0/4 @Yeah?
+0/5 I have a special favor to ask.
+0/6 That's rare, @Senel@. You asking me a favor. What is it?
+0/7 Want to bake bread with me?
+0/8 @...Come again?
+0/9 @Bread.
+0/10 Sure, I don't mind. But why all of a sudden?
+0/11 I heard you're a good cook. I think I... probably liked baking bread.
+0/12 So I'm now convinced that if I work with you... we can make some really good bread.
+0/13 @O-okay. So what kind of bread are we making?
+0/15 Haven't thought that far ahead.
+0/16 You just thought of this, didn't you...?
+0/17 Let me know if you have any good ideas. Let's talk again later.
+0/18 @Sure, okay.
+1/3 @Senel@, you dropped something. A note?
+1/4 Yeah, I've been thinking about what bread to make.
+1/5 Good timing, @Ludger@. Anything on here you'd like to make?
+1/6 Let's see...
+1/7 ...French toast, chocolate cornets, hot dogs... Yeah, they all sound good.
+1/8 Yeah. I think so too.
+1/9 There's more below. Um, tropical pizza... Tropical...? What's this?
+1/10 Pizza piled high with fruit. I think cheese and ham are essential too.
+1/11 ...I-interesting combination. Um... What's this scallop crepe?
+1/12 A crepe filled with whipped cream and scallops.
+1/13 @...?! Uh, um... And this fish hot pot bun...?
+1/14 I'd put seafood in that one too. Squid and salmon would be good. Not sure we can get them, though...
+1/16 @Senel@. Let's make tomato bread.
+1/17 Really? With a good cook like you, I figured putting seafood between bread wouldn't be a problem.
+1/18 @Tomato bread. It's all I knead.
+1/19 What's wrong, @Ludger@? You're talking funny...
+1/20 @Tomato bread. It's all I knead.
+1/21 Okay. If you insist, that's what we'll do.
+1/22 Let's start on the tomato bread as soon as we get back to town.
+1/23 @S-saved...
+2/3 @Ludger@, thanks. Everyone loved it. We could hardly bake fast enough to keep up.
+2/4 Yeah, it was good practice for me too. Not often you get to bake that much bread.
+2/5 I'm glad I asked you.
+2/6 @Ha ha ha! I'm glad to hear that.
+2/7 ...Hey, changing the subject, can I ask you something?
+2/8 What?
+2/9 While we were baking, @Senel@, you kept looking for pudding to put in the bread.
+2/10 I did?
+2/11 @You don't remember?! I had to stop you over and over!
+2/12 I was too busy to remember.
+2/13 Do you like pudding, @Senel@?
+2/14 @...I don't know.
+2/15 Maybe it's tied to your memories. Let's make pudding bread next time, then.
+2/16 No, I want your help making fish hot pot buns.
+2/17 @@...!@

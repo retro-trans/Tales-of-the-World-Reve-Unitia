@@ -1,0 +1,105 @@
+0/4 @@The Wastes of Despair, huh? The view's as depressing as the name.
+0/5 @No kidding. If I were all alone out here, I'd lose heart even without the @Vules@ taking me over...
+0/8 @But we're not alone. That's why we can do this. Right, @Tern@?
+0/11 @Well said. I couldn't agree more.
+0/15 @Yeah! As long as we're together, we'll be fine. Right, @Tern@?
+0/17 @Y-Yes! I'm sure we will!
+0/18 @Aww, isn't that sweet? You're all best buddies now!
+0/29 Too bad you can't read the room to save your lives.
+0/30 @@Zelos@, you read books. Can't read a room!
+0/31 ...@@Meredy@, sweetie, you're throwing me off here. Mind keeping quiet for a sec?
+0/35 @@Zelos@ and @Meredy@... Were you lying in wait for us again?
+0/38 As if! You think we've got that kind of time? @We've been hunting for that orb you're after, too.
+0/39 Perfect timing. I'm sick of looking, so how about you do the legwork for me?
+0/40 ...And if you do find it, @I'll smash it to bits.
+0/46 @You're STILL going on about that?!
+0/50 @Heh, that's rich coming from a two-faced turncoat like you, @Luke@.
+0/54 @Isn't the spread of @Revalia@'s @Vules@ the work of @Rahu Necria@?
+0/55 Even @Nacht@ must want to defeat @Rahu@. So @why are you getting in our way?!
+0/60 @Who knows? Maybe he does. Maybe he doesn't. Who cares?
+0/63 @What@...?!@
+0/69 @Um, l-listen--
+0/71 @Ah-ah, @Meredy@, sweetie! Don't go spilling the beans.
+0/72 @......@
+0/77 ...Why? If @Rahu@ returns, @Revalia@ won't be the only world in danger. @Our own will be, too!
+0/78 @Isn't there someone you care about back home? Surely you don't want your world to be destroyed.
+0/82 Everything wiped out, nice and clean... @Maybe that wouldn't be so bad.
+0/88 ...You don't CARE if the world ends?!
+0/94 You@...@
+0/99 No... @Really? @Do you really mean that?
+0/100 Even if we can't remember, we all have family and friends we love back home... @Don't you?
+0/102 @What's wrong with you?! You can't seriously mean you don't even care about your own world!
+0/109 ...@So, what's it gonna be? You gonna look for that orb? Or--
+1/0 @Vules@@...!@
+1/4 @@Zelos@, looks like time's up!
+1/5 @Aw, man. I wasn't done talking yet! @Nacht@'s got no patience.
+1/9 @Nacht@?! He's here, too?
+1/12 Of course! Otherwise @Meredy@ and friends get swallowed up by @Vules@!
+1/15 Where is he?!
+1/19 Don't know. But don't worry! Only @Meredy@ and friends fight you.
+1/20 @There you have it. Looks like you're fresh out of choices.
+1/24 If we must. In that case, @I'll take you down first, then look for the orb.
+1/27 @Ooh, I love it when you talk cold like that. ...@Well then, shall we dance?!
+2/0 @@Zelos@, do we really have to fight?!
+2/4 Come on, make up your mind already. ...@@Meredy@, sweetie, do your thing.
+2/5 @You bet!
+3/1 @Watch out! More enemies!
+3/2 You said you just happened to be here, @but you had this planned all along!
+4/0 @Raaaagh!
+4/3 @Baiba! So strong! @Meredy@ can't lose!
+5/0 @More reinforcements?! How many more have you got waiting?!
+5/3 @Relax, that's the last of 'em. They do pack a bit of a punch, though.
+5/6 @I'm sick of this crap! I'll take you all down!
+6/1 @I'm sick of this crap! I'll take you all down!
+7/2 @Whew! We got every last one... right? Damn, what a pain.
+7/3 @@Luke@'s right. There's no point in fighting anymore. @What's it going to be, @Zelos@?
+7/7 Owww... You guys really don't know how to hold back. @I quit! That's it, I quit!
+7/10 @Huh? What's that supposed to mean?
+7/14 You're a little slow on the uptake. I said we surrender. @Right, @Meredy@, sweetie?
+7/15 @Yep, we surrender! @Meredy@ soooo tired!
+7/16 @Nice work, @Meredy@, sweetie! Just a little longer, okay?
+7/17 @I know!
+7/25 @Something smells reeeally fishy here.
+7/26 They've gone out of their way to stop us at every turn. @What do we do?
+7/27 @U-Um, I don't sense anything like malice from either one of them.
+7/28 ...Can we really trust them? I simply can't tell.
+7/32 @It is a bit much to expect us to trust them after all this. ...@Shall we open them up and see?
+7/33 ...Please don't.
+7/34 @Oh, what a shame! Heh heh heh!
+7/46 @@Zelos@, last time you lost, you ran off right away. Why give up so easily this time?
+7/47 @Hmm, now that I can't tell you.
+7/49 @Don't glare at me! I'm kidding. Well, we've lost @Nacht@'s protection. We're easy prey for @Vules@ now.
+7/50 I'll explain eventually. For now, @let's just say we were won over by your burning passion!
+7/51 To make it up to you, @we'll help you find that orb. Heh heh heh!
+7/52 @Yes, yes! We help! Come on, hurry!
+7/57 @What the heck@...@
+7/58 ...Time's precious. @Let's save the questions for later and find that orb.
+7/59 @Are we really letting @Zelos@ and Meredy help? Can we trust them@...?@
+7/60 @I doubt @Meredy@'s up to anything else, at least. She doesn't seem to be lying.
+7/61 Honestly, I don't know... But @Tern@ said he didn't sense any malice. @Let's trust them.
+8/2 We don't seem to be having much luck...
+8/3 Not in a place like this. We just have to keep looking. Hang in there.
+8/10 ...Hm? Could this be...?
+8/18 Heeey! I kinda found something!
+8/19 @Did you find the orb?
+8/20 All these people looking, @and @Zelos@ finds it? Of all people?
+8/21 @Waiil! You amazing, @Zelos@!
+8/28 No fair@...@
+8/29 @H-Hey, he's not gonna smash it, is he@...?@
+8/39 ...Here. One orb.
+8/40 Huh? @Oh, uh, thanks.
+8/42 You sure handed it over easily.
+8/43 @I did say I'd help. Besides, you'd all gang up on us if we tried anything now.
+8/44 Well, I think that proves @my good intentions, don't you?
+8/55 @Sooo shady.
+8/56 We found the orb. @Why don't we take his word for it for now?
+8/57 ...@Yeah, let's do that. So this is the Orb of Hope. @Any luck, @Tern@?
+8/58 @@.........@Still no response. But I can feel its power.
+8/62 No response again... It looks like we'll have to learn the right way to use them.
+8/64 @Hey, hey! You know how these things go. They're usually useless until you collect the whole set!
+8/74 That's possible. Anyway, there's only one left. Finding it should be our first priority.
+8/79 @Watch your backs. @Nacht@, @Jade@ and the others are bound to have a trap waiting for you.
+8/80 And @Yuri@'s tough. @You've probably figured it out, but he was holding back last time.
+8/81 ...So was our pal @Jade@. Even I don't know what he's got up his sleeve. @You'd better be careful.
+8/82 ...@Yes. @Jade@ very scary. @Presea@, too! You need to be careful!
+8/83 ...@Even so, we have to go.

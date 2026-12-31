@@ -1,0 +1,46 @@
+0/3 ...In a land so very far away that no one could get there lived a curious little one named @Tern@.
+0/4 @Tern@ had a very kind heart, but the monsters called @Vules@ that plagued everyone...
+0/8 What are you doing, um... Lady @Estellise@... I mean, Miss... @Estelle@?
+0/9 @Oh, @Flynn@!
+0/10 @...Um, why do you hesitate so much just saying my name?
+0/11 And please, just call me @Estelle@.
+0/12 No "Lady" or "Miss." I'd like you to talk to me normally.
+0/13 @M-my apologies... Oh, uh... I mean, my... apologies... Huh?
+0/14 Oh, @Flynn@, you just said the same thing twice.
+0/15 @Oh, um, indeed, my lady.
+0/16 No "indeed, my lady." Say, "You're right"!
+0/17 @Ugh... Y-you're right.
+0/18 @Yes, very good. Talk to me that way next time too, okay? See you later!
+0/20 Oh... I never did find out what she was doing...
+1/3 ...@Tern@ called his friends to help him face the wicked @Vules@.
+1/4 His friends' names were... Um... There are so many. I'll have to write everyone's names down later.
+1/5 Oh, but if it's a story...
+1/9 Lady @Estellise@, as I asked you the other day, what are you doing?
+1/11 @Flynn@...
+1/12 @Oh, my apolo... I mean, I'm... sorry. It just slips out... Why is that...?
+1/13 Um... @Estelle@, might I inq... What are you up to?
+1/14 @A close call, but you pass. I'm thinking up a story about @Tern@.
+1/15 I work it out while we're traveling and write it down when we get back to town.
+1/16 Wow, making up a story! That's amazing... E-@Estelle@, are you, um... a writer?
+1/17 I wonder... But I'm having such a wonderful experience, I want to leave a record of it.
+1/18 @...Is that strange of me?
+1/19 No, I think it's a fine... great idea. Let's bring peace to @Revalia@ so you can finish your story.
+1/20 Say, maybe that story will become one of this world's history books.
+1/21 @A-a history book for @Revalia@?! C-could I really do something that amazing?
+1/22 @We'll have to work hard to make that happen, Lady @Estellise@. ...Oh.
+1/23 @...Really, @Flynn@?
+1/24 @S-sorry...
+2/3 ...
+2/4 Estelli... No, @Estelle@. What's wrong? You seem rather down, my lady...
+2/5 Ugh... No use. I keep slipping into formal speech without thinking. Why on earth...?
+2/6 @Oh, all right. I understand. I won't mention it again. I don't want to force you.
+2/7 But... we're friends, right, @Flynn@?
+2/8 Yes, friends and comrades in arms. No question about it.
+2/9 @What a relief. Then since we're friends, you'll play a big part, won't you?
+2/10 @A big part? W-well, of course I won't hold back in battle, and I mean to bring peace to this world...
+2/11 It's settled! I'll give you a big part in the story I'm writing too, @Flynn@!
+2/12 @Tern@ has many friends, but he's especially close to @Flynn@. They share the good times and the bad!
+2/13 @...Huh?
+2/14 Is that a problem? It's all true. ...Do your best to go down in history, @Flynn@!
+2/15 @I-I will. I'll endeavor to... I'll do my best to live up to your hopes.
+2/16 @Yes!

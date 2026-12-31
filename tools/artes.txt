@@ -1,0 +1,415 @@
+0|Attack (Sword)|Strikes with the equipped sword.
+1|Attack (Twin Blades)|Strikes with the equipped pair of swords.
+2|Attack (Dagger)|Strikes with the equipped dagger.
+3|Attack (Quickie)|Calls on Quickie to attack.
+4|Attack (Chakrams)|Strikes with the equipped chakrams.
+5|Attack (Axe)|Strikes with the equipped axe.
+6|Attack (Greatsword)|Strikes with the equipped greatsword.
+7|Attack (Straw)|Blows bubbles at the enemy through the equipped straw.
+8|Attack (Staff)|Strikes with the equipped staff.
+9|Staff Attack (Annie)|Strikes with the equipped staff.
+10|Staff Attack (Tern)|Strikes with the equipped staff.
+11|Staff Attack (Nacht)|Strikes with the equipped staff.
+12|Attack (Spear)|Strikes with the equipped spear.
+13|Attack (Bow)|Fires the equipped bow.
+14|Attack (Sash)|Strikes with the equipped sash.
+15|Attack (Baton)|Strikes with the equipped baton.
+16|Attack (Fists)|Strikes with bare fists.
+17|Attack (Ninja Blade)|Strikes with the equipped ninja blade.
+18|Attack (Spinner)|Strikes with the equipped spinner.
+19|Attack (Crossbow)|Fires the equipped crossbow.
+20|Attack (Dhaos)|Strikes with bare fists.
+21|First Aid|Restores 30% of one ally's max HP.
+22|Nurse|Restores 50% of max HP to all allies in range.
+23|Healing Circle|Enchants the chosen area to restore 15% of max HP each active turn.
+24|Resurrection|Restores 40% of max HP to all allies in range.
+25|Raise Dead|Revives one ally with 50% of max HP.
+26|Recover|Cures one ally's ailments.
+27|Recuperate|Cures ailments for allies in range.
+28|Barrier|Raises one ally's P. DEF and A. DEF by 30% of base values for 3 turns.
+29|Field Barrier|All allies in range gain 30% of base P. DEF and A. DEF for 3 turns.
+30|Photon|Focuses light on one foe.
+31|Ray|Strikes foes in range with countless rays of light.
+32|Tidal Wave|A massive flood engulfs foes in range.
+33|Fireball|Fires a ball of flame at one foe.
+34|Eruption|Unleashes a lava flow on foes in range.
+35|Explosion|Drops a fireball from above, blasting foes in range in a huge explosion.
+36|Wind Cutter|Slices one foe to ribbons with blades of wind.
+37|Air Thrust|Cuts foes in range with blades of wind.
+38|Cyclone|Whips up a tornado to strike foes in range.
+39|Stone Blast|Pelts foes in range with stones from the ground.
+40|Rock Break|Drives sharp rocks up from the ground into foes in range.
+41|Ground Dasher|Unleashes the earth's destructive power on foes in range.
+42|Lightning|Calls down a small bolt of lightning on one foe.
+43|Thunder Blade|Cleaves the area ahead with a giant sword of lightning.
+44|Meteor Storm|Calls meteors from afar to strike foes in range.
+45|Grave|Thrusts several boulders up beneath one foe.
+46|Black Hole|Opens a rift in space, dealing heavy damage to foes in range.
+47|Healing Wind|Restores 25% of max HP to nearby allies.
+48|Judgment|Strikes foes in range with the light of judgment.
+49|Heal|Restores 60% of one ally's max HP.
+50|Sharpness|Raises one ally's P. ATK and A. ATK by 30% of base values for 3 turns.
+51|Cure|Fully restores one ally's HP.
+52|Pow Hammer (Spell)|Drops a toy hammer on one foe.
+53|Holy Lance|Pierces one foe with a holy lance.
+54|Demon's Lance|Pierces one foe with a lance of darkness.
+55|Eclair de Larmes|Brands foes in range with a blazing cross.
+56|Holy Song|Raises nearby allies' attack and restores 10% of their max HP.
+57|Negative Gate|Opens a dark dimension to strike foes in range.
+58|Ancient Nova|Incinerates foes in range with ancient purifying flames.
+59|Shadow Edge|Pierces one foe with a dark blade rising from the ground.
+60|Delta Ray|Fires three orbs of light simultaneously at one foe.
+61|Splash|Slams a torrent of water into one foe.
+62|Saint Bubble|Bombards foes in range with countless bubbles.
+63|Absolute|Encases one foe in ice, then shatters it.
+64|Divine Saber|Strikes foes in range with bolts of divine judgment.
+65|Angel Feathers|Strikes one foe with rings of light.
+66|Resist|Protects one ally from ailments for 3 turns.
+67|Shining Spear|Rains countless swords blessed by light down on one foe.
+68|Cheering|Raises one ally's P. ATK and A. ATK by 30% of base values for 3 turns.
+69|Booing|Lowers one foe's P. ATK and A. ATK by 30% of base values for 3 turns.
+70|Silence|Seals one foe's spells.
+71|Booing Dance|Foes in range lose 30% of base P. ATK and A. ATK for 3 turns.
+72|Cheer Dance|Allies in range gain 30% of base P. ATK and A. ATK for 3 turns.
+73|Lightning Blaster|Radiates purifying lightning to strike foes in range.
+74|Raging Sun|Drops a huge, sunlike fireball on foes in range.
+75|Power Kraft|Creates a field that raises allies' P. ATK and A. ATK by 30% of base values.
+76|Guard Wasser|Creates a field that raises allies' P. DEF and A. DEF by 30% of base values.
+77|Life Materia|Creates a field that restores 15% of max HP each active turn.
+78|Rise Elixir|Revives allies in range with 30% of max HP.
+79|Reduce Regen|Creates a field that lowers foes' P. ATK and A. ATK by 30% of base values.
+80|Shave Regen|Creates a field that lowers foes' P. DEF and A. DEF by 30% of base values.
+81|Heal Regen|Restores 30% of max HP to all allies in range.
+82|Indignation|Calls down divine lightning on foes in range.
+83|Tetra Spell|
+84|Demon Fang|Sends a flying slash at one foe.
+85|Double Demon Fang|Fires two shock waves at one foe in quick succession.
+86|Demonic Chaos|Slashes repeatedly to send waves of force at one foe.
+87|Tiger Blade|Slashes one foe upward, then strikes again.
+88|Sonic Thrust|Strikes one foe with a swift thrust.
+89|Sword Rain|Unleashes a flurry of thrusts on one foe.
+90|Sword Rain Alpha (6)|Stabs one foe countless times, then follows up.
+91|Sword Rain Alpha (7)|Stabs one foe countless times, then follows up.
+92|Sword Rain Alpha (8)|Stabs one foe countless times, then follows up.
+93|Sword Rain Alpha (9)|Stabs one foe countless times, then follows up.
+94|Beast (1 hit)|Slams fighting spirit into one foe.
+95|Beast (2 hits)|Slams fighting spirit into one foe.
+96|Beast (Area)|Slams fighting spirit into foes in the area ahead.
+97|Demonic Tiger Blade|Hits one foe with Demon Fang and Tiger Blade.
+98|Tiger Rain (7 hits)|Hits one foe with Sword Rain and Tiger Blade.
+99|Tiger Rain (10 hits)|Hits one foe with Sword Rain and Tiger Blade.
+100|Raining Tempest (9)|Hits one foe with Sword Rain and Tempest.
+101|Raining Tempest (10)|Hits one foe with Sword Rain and Tempest.
+102|Severing Wind|Spins up a tornado and slashes upward at nearby foes.
+103|Dragon Swarm|Steps in with a flurry of blows against one foe.
+104|Infernal Torrent|Releases a burst of fire in a sweeping strike at one foe.
+105|Azure Edge|Sends a vacuum wave from a slash at one foe.
+106|Demon Fist (Rng 3)|Sends a fist of energy flying at one foe.
+107|Demon Fist (Rng 4)|Sends a fist of energy flying at one foe.
+108|Palm Blast|Slams a palm into one foe, releasing a burst of energy.
+109|Steel|Raises own P. ATK and A. ATK by 30% of base values for 3 turns.
+110|Beastly Blast|Sweeps one foe aside with a swing full of fighting spirit.
+111|Light Spear (2 hits)|Launches one foe and follows up with a sharp thrust.
+112|Light Spear (4 hits)|Launches a foe and follows up with a sharp thrust.
+113|Lightning Thrust|Thrusts at one foe, then strikes with lightning and wind.
+114|Guardian Field|Strikes nearby foes with orbs of light rising around the user.
+115|Lightning Tiger (2)|Slashes upward, then calls lightning down on the foe.
+116|Lightning Tiger (4)|Slashes upward, then calls lightning down on the foe.
+117|Quake Thrust|Thrusts at one foe, then lands an earthshaking uppercut.
+118|Swallow Rush (4)|Rushes in with a series of rising slashes at one foe.
+119|Swallow Rush (5)|Rushes in with a series of rising slashes at one foe.
+120|Infliction (1 hit)|Slashes one foe in a crescent arc.
+121|Infliction (2 hits)|Slashes one foe in a crescent arc.
+122|Crescent Strike|Slashes one foe in a crescent arc.
+123|Dual Infliction|Traces two crescents with the weapon to slash one foe.
+124|Pow Hammer (Rng 1)|Bops one foe with a toy hammer.
+125|Pow Hammer (Rng 4)|Drops a toy hammer on one foe.
+126|Nocturnal Light|Hurls a dagger at one foe ahead.
+127|Banishing Sorrow|Blasts one foe with fonic power.
+128|Marian|Focuses dark power and thrusts it forward at one foe.
+129|Moonlight Slash|Sends a crescent vacuum wave at one foe with a slash.
+130|Moon Glare|Slashes up and down in a crescent arc at one foe.
+131|Sonic Spear|Strikes one foe with a lightning-fast thrust.
+132|Impaling Heaven|Launches one foe, then thrusts with explosive flames.
+133|Thunder Lance|Launches one foe with a spear and unleashes massive lightning.
+134|Vacuum Slash (Base)|Unleashes a vacuum wave to mow down nearby foes.
+135|Vacuum Slash (Mid)|Unleashes a vacuum wave to mow down nearby foes.
+136|Vacuum Slash (Adv)|Unleashes a vacuum wave to mow down nearby foes.
+137|Rising Phoenix|Soars in a phoenix's aura, striking nearby foes.
+138|White Tiger Fang|Follows Infliction with an upward and downward slash at one foe.
+139|Destruction|Strikes the ground to send rock shards flying into the area ahead.
+140|Dual Devastation|Hits one foe with Destruction and Dual Infliction.
+141|Healer (Self)|Absorbs energy from the air to restore 40% of own max HP.
+142|Glacial Palm|Slams an ice-cold palm into one foe.
+143|Dual Punishment|Swings down and up to blast rock shards forward in a fan.
+144|Axe Spin|Builds momentum and swings the weapon around at nearby foes.
+145|Endless Infliction|Strikes nearby foes with four spinning slashes in a row.
+146|Gale Cleaver|Swings the weapon around with wind power to hit nearby foes.
+147|Frigid Blade|Slashes one foe with concentrated cold.
+148|Frigid Rise|Launches one foe with a frost-covered rising slash.
+149|Shadowless Strike|Steps back once, then sweeps the area ahead.
+150|Frost Fang|Strikes one foe with icy slashes that spread in a V.
+151|Soaring Dragon|Stabs one foe repeatedly, slashes upward and strikes again in midair.
+152|Sky Ripper|Hits one foe with two spinning slashes in a row.
+153|Phantom Cross|Steps away from one foe, then sends out a vacuum cross slash.
+154|Dragon's Shadow|Pierces one foe with nine successive thrusts.
+155|Distortion Blade|Bends space to cleave foes in a line with a space-time sword strike.
+156|Ray Thrust|Hurls a powerful chakram at one foe.
+157|Dual Ray Thrust|Hurls a powerful chakram at one foe twice.
+158|Ring Whirlwind|Spins to strike nearby foes with chakrams.
+159|Whirlwind Rush|Spins repeatedly to strike nearby foes with chakrams.
+160|Grand Chariot|Throws chakrams on crossing paths to call lightning down on one foe.
+161|Poison Hammer|Pummels one foe with hammers that may cause poison.
+162|Cerberus Strike|Hits one foe three times in rapid succession.
+163|Twin Palm Strike|Drives pent-up energy into one foe in a rapid barrage.
+164|Thunder Fang|Strikes one foe with electric power.
+165|Shadow Spear|Pierces one foe's shadow, which is linked to the soul.
+166|Shining Fang|Spins the weapon to slice through one foe.
+167|Lone Wolf Charge|Slams a wolf formed of fighting spirit into one foe.
+168|Final Gale|Rapid cuts create a shock wave that splits the air, hitting foes in a line.
+169|Star Stroke (Bow)|Leaps up and fires several arrows down at one foe.
+170|Star Stroke (Wave)|Sends a flying slash at one foe.
+171|Ray Sting|Launches one foe with a shield bash, then lands a sharp thrust.
+172|Mercy Waltz|Strikes one foe repeatedly to the rhythm of a waltz.
+173|Luna Fang|Leaps up and drops straight down to stomp on one foe.
+174|Luna Rise|Sweeps one foe up in a rising spin, then kicks them down.
+175|New Moon Blade|Closes in quickly and strikes foes in a line with a sharp thrust.
+176|Luna Talon|Leaps up and drops straight down, hitting one foe on impact.
+177|Raging Luna Storm|Cuts one foe with blade and wind, then slams a whirlwind into them.
+178|Luna Ascendent|Launches one foe with a swift rising slash and an upward kick.
+179|Luna Havoc|Leaps up and accelerates into a kick at one foe.
+180|Rising Moon Havoc|Launches one foe, strikes again and knocks them to the ground.
+181|Thunder Moon|Brings a slash down on one foe as fast as lightning.
+182|Rain|Fires an arrow of light at one foe ahead.
+183|Love Shot|Fires an arrow that restores 30% of one ally's max HP.
+184|Punishment|Slashes one foe with a fluid swing of the weapon.
+185|The Wind's Howl|Fires an arrow that pierces foes in a line.
+186|Heaven's Tear|Slashes one foe upward with a short sword, then fires an arrow.
+187|The Wind's Rage|Slashes one foe with a bow.
+188|Talon Strike|Leaps into a powerful kick at one foe.
+189|Tiger Rage|Slashes one foe high into the air, then slashes again with an axe kick.
+190|Swift Blades|Slices through one foe with a rapid series of blows.
+191|Sky Fang|Soars into the air and fires a shock wave at one foe.
+192|Demon Flash Kick|Slashes and thrusts at one foe, then lands an explosive kick.
+193|Heavenly Tempest|Slashes one foe into the air, then delivers a spinning slash.
+194|Flame Wheel|Infuses the weapon with fire and strikes one foe repeatedly.
+195|Earth Shaker|Sends a sweeping shock wave tearing through the ground at foes in range.
+196|Frost Breaker|Carves an icy X into one foe.
+197|Double Impact|Hits one foe with a blow and a shock wave in succession.
+198|Bestial Roar|Blasts one foe with a lion's roar fierce enough to fell a tiger.
+199|Gale Maw|Lunges at one foe with enough speed to pierce anything.
+200|Vacuum Blade|Draws the blade for a flurry of vacuum slashes at foes in range.
+201|Incineration Wave|Fires a massive wave of searing heat at foes in a line ahead.
+202|Demolition Drive|Closes the gap in one quick step and strikes one foe.
+203|Shell Toss|Flings photons like throwing knives in all directions at nearby foes.
+204|Scalar Gunner|Focuses photons into a long-range blast at one foe.
+205|Steel Baptism|Flings three daggers blessed by water at one foe in succession.
+206|Lightning Strike|Throws a charged dagger to call lightning down on one foe.
+207|Infinite Wave|Hits one foe with the boundless power to return sentient objects to normal.
+208|Frozen Rain|Rains freezing daggers all around one foe.
+209|Piercing Line|Fires an arrow that pierces one foe.
+210|Storm Edge|Fires several arrows at one foe in the blink of an eye.
+211|Stroke Quaker|Leaps and fires an arrow whose impact hits foes in range.
+212|Swallow Dance|Hits one foe with spinning kicks and finishes with a sword strike.
+213|Soaring Strike|Leaps into the air and dives sharply at one foe.
+214|Healer (Area)|Restores 25% of max HP to all nearby allies.
+215|Palm Strike|Hits one foe with a palm strike charged with energy.
+216|Talon Storm (5 hits)|Strikes one foe five times in rapid succession.
+217|Soaring Vortex|Hurls one foe into the air.
+218|Sun Spark|Fires an orb of light at one foe ahead. It explodes on contact.
+219|Aqua Sweep|Sweeps the legs out from under foes in the area ahead.
+220|Cyclonic Surge|Spirals high into the air, carrying nearby foes along.
+221|Phoenix Plunge|Leaps up and punches one foe into the ground with full force.
+222|Flower Strike|Unleashes a supposedly elegant flurry of blows on one foe.
+223|White Lotus Dance|The warrior priestess hits one foe with five graceful strikes.
+224|Rock Trine|Raises three stone pillars beneath one foe.
+225|Flare Bomb|Detonates a fireball in front of the user to hit one foe.
+226|Wind Cutter (Spirit)|Slices through one foe with blades of wind.
+227|Negative Holder|Creates a sphere of darkness that draws in one foe.
+228|Assault Dance|Hits one foe with a graceful series of sword strikes.
+229|Round Edge|Spins to form a ring of light, then detonates it to hit foes in range.
+230|Searing Fist|Thrusts a charged fist forward to blast one foe apart on contact.
+231|Blazing Tempest|Catches one foe in a spinning slash wreathed in searing heat.
+232|Final Fury|Unleashes a flurry of strikes backed by hellfire on one foe.
+233|Scarlet Flame|Strikes one foe with fighting spirit wreathed in flame.
+234|Soaring Blast|The force of the blade lifts foes ahead for a midair sweep.
+235|Tiger Rampage|Strikes one foe repeatedly in midair like a ferocious tiger.
+236|Phantom Fist|Steps forward and lashes out at one foe with a swift punch.
+237|Talon Storm (6 hits)|Strikes one foe six times in rapid succession.
+238|Double Demon Fist|Sends successive fists of energy flying at one foe.
+239|Dragon Shot|Closes in instantly and hits one foe with a flurry of blows.
+240|Dragon Fist|Unleashes a huge shock wave that pierces foes in range.
+241|Rising Dragon Fist|Closes in instantly, pummels one foe and launches them.
+242|Needle Sparrow|Fires three arrows at one foe in rapid succession.
+243|Scattering Heron|Fires a special shot that bursts overhead and rains down on foes in range.
+244|Kite's Cold Rain|Rains arrows of wind on foes in a line.
+245|Izuna Drop|Teleports above one foe for a surprise attack.
+246|Spider Lily|Hurls a flaming kunai at one foe.
+247|Leaf Veil|Stirs up a whirlwind to raise own DEX and AGI by 30% of base values for 3 turns.
+248|Thunderbolt|Calls lightning down on a thrown kunai to strike foes in range.
+249|Mirror Image|Summons a double to raise own P. ATK and A. ATK by 30% of base values for 3 turns.
+250|Sickle Wind|Carves up foes in range with a vacuum wave.
+251|Summer Rain|Cuts one foe to ribbons with a flurry of strikes.
+252|Double Strike|Hits one foe twice, throwing in a manly punch.
+253|Double Strike Kick|Follows Double Strike with an upward kick at one foe.
+254|Lightning Flash|Calls down lightning to strike one foe, then zaps them again.
+255|Roaring Blast|Blasts one foe point-blank with raw, unbridled spirit!
+256|Heaven Splitter|Who smashes down from the heavens where the gods dwell? A man. Me!
+257|Crescent Slash|Sweeps across one foe and follows with a rising slash.
+258|Savage Claw|Launches one foe with Crescent Slash, then unleashes Beast.
+259|Petal Shower|Stabs one foe repeatedly, slashes up, then uses Tempest and Demon Fang.
+260|Soaring Fang|Sends one foe flying with Savage Claw, then uses Demon Fang.
+261|Crescent Dance|Slashes one foe as if dancing through the air.
+262|Swallow Waltz|Steps back, then spins into a series of strikes at one foe.
+263|Roaring Phoenix|Hits one foe with a flowing series of slashes and kicks.
+264|Time Disintegration|Lands rapid twin sword strikes, then kicks one foe away.
+265|Rapid Range|Fires the left gun repeatedly at one foe, then fires the right once.
+266|Rolling Thunder|Spins twin blades in midair and drives them into the ground at one foe.
+267|Destrux|Swings a hammer around and drives it into the ground to hit nearby foes.
+268|Bullet Rain|Fires bullets skyward to rain down on foes in range.
+269|Endless Waltz|Hits one foe with a flurry of strikes from shining twin blades.
+270|Fandol Grande|Forces huge blocks of ice up in a line to attack.
+271|Gale Strike|Thrusts twin blades straight ahead at one foe.
+272|Energy Shackles|Forms a paralyzing orb of lightning and hits one foe with twin blades.
+273|Reverse Falling Snow|Slashes one foe at high speed.
+274|Moonlight Assault|Slices through one foe from both sides in an instant.
+275|Sacred Shine|Focuses light around the user, then explodes it from within for heavy damage.
+276|Innocent Shine|Focuses power into a sky sigil that rains light on foes in range for heavy damage.
+277|Divine Judgment|A magic circle on the ground blasts foes in range with light for heavy damage.
+278|Mystic Cage|Traps nearby foes in a cage of darkness, then blows it up for heavy damage.
+279|Holy Judgment|Rains pillars of light from the sky for heavy damage to foes in range.
+280|Princess of Mermaid|Calls meteors and stars from the void to slaughter foes in range.
+281|Sacred Blame|Clasps hands in prayer and unleashes light for heavy damage to nearby foes.
+282|Shadow|Summons the Black One of darkness to deal heavy damage to foes in range.
+283|Originate Blaze|Forms magic circles in midair in succession to blast foes in range for heavy damage.
+284|Ancient Catastrophe|Summons four colored magic orbs that collide and explode, hitting nearby foes.
+285|Innocent Garden|Light appears as if in answer to a prayer and strikes nearby foes.
+286|Radiant Roar|Powers up the weapon, leaps high and forms a circle on the ground to hit nearby foes.
+287|Planerhythm Arc|Warm, gentle starlight links hearts and fully heals nearby allies.
+288|Vernicht Strahl|Unleashes radiant light awakened within darkness at foes in a line.
+289|Falcon's Crest|Joins two swords into one and slashes down from above at nearby foes.
+290|Dark Blade|Puts full weight into a downward slash, then cuts up for heavy damage to one foe.
+291|Radiant Howl|Hidden power launches nearby foes with a shock wave. Energy in the palm slays them.
+292|Demon's Purge|Unleashes darkness and slices one foe faster than the eye can see.
+293|Rising Phoenix (MA)|Leaps into the air cloaked in flames and slashes nearby foes for heavy damage.
+294|Crimson Devastation|An axe shock wave lifts one foe. A slam from above deals heavy damage.
+295|Infernal Blade|Cloaked in fire, slashes nearby foes from above, then thrusts with great force.
+296|Divine Flash|Twists into a twin slash that lifts one foe, then gouges them from below.
+297|Savage Wolf Fury|Dashes at inhuman speed to confuse and slash one foe from all sides.
+298|Radiant Dragon Fang|Raises a sword of light. A spear thrust sends a light dragon at foes in a line.
+299|Radiant Moonlight|Calls lightning to the spear, leaps and sweeps nearby foes for heavy damage.
+300|Blast Heart|Unleashes the user's own life force for heavy damage to nearby foes.
+301|Devil's Inferno|A dark rush that closes in instantly and slashes one foe repeatedly.
+302|Final Fury (Jude)|Kicks one foe into the air and unleashes a rapid barrage of blows.
+303|Stampede Strike|Draws the sword in a flash and twists to slash one foe into the air.
+304|Critical Blade|Unleashes inner power to strike one foe, then lands an axe kick from above.
+305|Astral Rain|Fires a charged shot skyward. Starlit arrows deal heavy damage to foes in range.
+306|Celsius Calibur|Charges the blade with ice and releases the power in a downward slash at one foe.
+307|Supreme Elements|Hits nearby foes with earth, water, fire and wind, then fires all four beams at once.
+308|Final Fury (Kohaku)|Unleashes a rapid barrage of blows on one foe.
+309|Phoenix|Rises in flames from the earth, slashes nearby foes upward and burns them to ash.
+310|Aurora Wall|A mysterious force forms a wall of light, dealing heavy damage to nearby foes.
+311|Wyrm Wrath|Pummels one foe with repeated punches and kicks for heavy damage.
+312|Twin Eagle Gale|Slaughters foes in range with power unleashed from both crossbows.
+313|Jiraiya|Summons a giant frog with magic to deal heavy damage to foes in range.
+314|Final Prayer|Chops at one foe with a long axe, then leaps and fires energy for heavy damage.
+315|Dragon Tiger Blade|Magic circles high and low hit nearby foes hard with beams and blows.
+316|Beast Blow|Transforms into a beast and uses its strength to deal heavy damage to one foe.
+317|Ritual of Destruction|Hits one foe with a hammer, twin blades and twin guns for heavy damage.
+318|Ritual of Devastation|Swings twin blades faster than the eye can see for heavy damage to one foe.
+319|Attack (Weak)|Attacks with little force.
+320|Attack (Medium)|Attacks with normal force.
+321|Attack (Strong)|Attacks with great force.
+322|Attack (Super)|Attacks with immense force.
+323|Final Boss Punch|Strikes with a fist.
+324|Ground Crush|Smashes the ground to send out a shock wave.
+325|Wide Slash|Slashes across a wide area.
+326|Attack (Bat)|Strikes with the wings.
+327|Attack (Roper)|Strikes with tentacles.
+328|Double Blow|Lands two blows in succession.
+329|Attack (Ankyula)|Lands two blows in succession.
+330|Dark Double Blow|Lands two dark blows in succession.
+331|Pollen|Releases pollen produced inside the body.
+332|Core Beam|Fires a beam from the head.
+333|Tail Slash|Slashes with the tail.
+334|Tail Blow (Fire)|Delivers a fiery tail strike.
+335|Tail Blow (Water)|Strikes with a water-infused tail.
+336|Ground Hammer|Smashes the ground to send out a shock wave.
+337|Fire Ground Hammer|Strikes the ground with fire to send out a shock wave.
+338|Smash (Ice)|Slams a hand down for an icy blow.
+339|Smash (Dark)|Slams a hand down for a dark blow.
+340|Ground Hammer (Light)|A normal strike imbued with light hits the ground, sending out a shock wave.
+341|Ground Hammer (Dark)|A normal strike imbued with darkness hits the ground, sending out a shock wave.
+342|Smash (Roper)|Slams down tentacles to strike.
+343|Double Lariat|Spins around to strike with both arms.
+344|Flame Shot|Compresses and fires flames generated inside the body.
+345|Water Shot|Compresses and fires water generated inside the body.
+346|Gale Shot|Compresses and fires wind generated inside the body.
+347|Frost Shot|Compresses and fires ice generated inside the body.
+348|Dark Shot|Compresses and fires darkness generated inside the body.
+349|Ultrasound|Emits ultrasonic waves from the mouth.
+350|Wing Blow|Strikes with the wings.
+351|Fire Wing Blow|Strikes with fiery wings.
+352|Ice Wing Blow|Strikes with icy wings.
+353|Poison Breath|Exhales a poisonous mist.
+354|Poison Sting|Thrusts with a venomous stinger.
+355|Blow|Delivers a blunt strike.
+356|Dark Blow|Delivers a dark strike.
+357|Poison Blow|Delivers a strike that inflicts poison.
+358|Jabberwock Breath|Breathes out light generated inside the body.
+359|Behemoth Breath|Breathes out darkness generated inside the body.
+360|Petrifying Breath|Exhales a breath that lowers AGI and causes petrification.
+361|Ground Hammer (Ice)|Strikes the ground with ice to send out a shock wave.
+362|Dark Ground Hammer|Strikes the ground with darkness to send out a shock wave.
+363|Rapid Thrusts (Basic)|Attacks with a flurry of thrusts.
+364|Laugh|Dummy text.
+365|Bite|Bites the target.
+366|Ice Bite|Delivers an icy bite.
+367|Dark Bite|Delivers a dark bite.
+368|Poison Bite|Delivers a bite that inflicts poison.
+369|Dark Paralysis Smash|Slams a hand down for a dark blow that inflicts paralysis.
+370|Paralyzing Smash|Slams a hand down for a blow that inflicts paralysis.
+371|Liger Discharge|Releases a jolt of electricity.
+372|Decarabias Leap|Leaps up to strike with the force of impact.
+373|Cave Rex Breath|Breathes out fire generated inside the body.
+374|Ankyulapulp Breath|Breathes out water generated inside the body.
+375|Scorpion Fireball|Compresses and fires flames generated inside the body.
+376|Ray (Uniceros)|Fires countless rays of light into the target area.
+377|Fear Bronco Breath|Unleashes a breath attack from above using power built up within.
+378|Poison Mist (Zombie)|Breathes out poison generated inside the body.
+379|Flame Shot|Compresses and fires flames generated inside the body.
+380|Stomp|Stomps with the front feet.
+381|Triple Tail Strike|Strikes repeatedly with the tail.
+382|Tail Slam|Slams the tail into the target.
+383|Tidal Wave (Special)|Dummy text.
+384|Wind Cutter (Rahu)|Slices one foe to ribbons with blades of wind.
+385|Dhaos Laser|Fires a laser that pierces foes in a line.
+386|Dhaos Collider|Slams high-pressure energy into the ground, sending shock waves all around.
+387|Boss Punch (Nacht)|Strikes with a fist.
+388|Boss Slash (Nacht)|Slashes across a wide area.
+389|Knife Hand|Slashes with the edge of the hand.
+390|Shock Wave|Sends a shock wave in all directions.
+391|Rahu Necria Requiem|Seeks to erase all things with the dark, swirling power of evil thoughts.
+392|Super Dhaos Laser|Forms a huge magic circle behind the caster to bombard foes with beams.
+393|Rahu Requiem (Partial)|Though incomplete, this power seeks to erase all things with evil thoughts.
+394|Meteor Storm (All)|Calls meteors from afar to strike all foes.
+395|Apple Gel|A gel that restores 500 HP.
+396|Orange Gel|A gel that restores 10 AP.
+397|Lemon Gel|A gel that restores 1000 HP.
+398|Pineapple Gel|A gel that restores 20 AP.
+399|Treat|Medicine that restores 500 HP to all allies in range.
+400|Specific|Medicine that restores 10 AP to all allies in range.
+401|Elixir|Mystic medicine that revives, fully restores HP and cures all ailments.
+402|Life Bottle|Medicine that revives an ally with 30% of max HP.
+403|Panacea Bottle|Medicine that cures all ailments.
+404|Liqueur Bottle|Medicine that prevents ailments for 3 turns.
+405|Flare Bottle|Raises P. ATK and A. ATK by 30% of base for 3 turns.
+406|Hard Bottle|Raises P. DEF and A. DEF by 30% of base for 3 turns.
+407|Technical Bottle|Raises DEX by 30% of base for 3 turns.
+408|Speed Bottle|Raises AGI by 30% of base for 3 turns.
+409|Mabo Curry|A spicy dish that fully restores AP.
+410|Hourglass|A mysterious hourglass that stops one foe from acting for 3 turns.
+411|Love Gel|A sweet gel. Maxes out affinity with the recipient for the current level.
+412|Skull Gel|A bitter gel. Lowers affinity with the recipient by one level.
+413|Attack (Fists 2)|Strikes with bare fists.
+414|Attack (Hilt)|Strikes with the hilt of the equipped sword.

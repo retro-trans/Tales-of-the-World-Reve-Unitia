@@ -1,0 +1,67 @@
+0/7 @@@...@
+0/9 @What's on your mind, @Flynn@?
+0/10 @I was just thinking about @Guy@ and @Norma@.
+0/11 We appeared near the Rufres, so the @Vules@ never got to us.
+0/12 If all of @Revalia@ outside the Rufres town is already @Vule@ territory@...@
+0/13 @Then chances are the @Vules@ have taken over any other Dreamers out there.
+0/14 You're right. We'd better be on our guard.
+0/16 What an intriguing system! Now I really want to know how this world works!
+0/28 @Man, it's getting really lonely out here.
+0/29 @Thinking about it just makes me feel gloomier.
+0/30 It's the V-@Vules@ at work. If you feel gloomy, they make you feel worse and worse@...@
+0/34 @Sure, but walking through a wasteland like this would get anyone down.
+0/40 Then all we gotta do is think happy thoughts. Problem solved!
+0/41 @That's easier said than done@...@
+0/42 Come on! @Doesn't it cheer you up to think we're on the trail of treasure?
+0/44 @Whaaat?
+0/45 Just picture it! @Okay, @@Ruby@@. Close your eyes. @You too, @Bel-Bel@. C'mon!
+0/48 @M-me too@...?@
+0/55 A huge treasure chest appears before you... You lift the heavy lid@...@
+0/61 @Ta-daaaa!
+0/65 Eek! Don't scare me like that!
+0/66 Haha! That startled me too.
+0/69 ...Wait, over there! A pack of @Vules@!
+0/75 Oh no! There's a girl in the middle of them!
+0/80 @...!@
+0/82 @Wait, @Asbel@! There are too many of them. You can't rush in alone!
+0/84 @What's wrong? Do you know her?
+0/85 ...I don't know. @But@...@
+0/92 @The @Vules@ spotted us!
+0/93 @Like with me and @Norma@, the @Vules@ aren't attacking her. Let's take out the @Vules@ first.
+0/100 Everyone@...@
+0/101 They're going to get hurt... No. I... I have to protect them.
+0/102 That girl...?!
+0/106 I won't let you... I won't let you!
+0/107 @Aaaaaaah!!!!
+1/0 @Ngh! This one's tough!
+1/2 @Leave it to me! I'll finish it with a spell!
+1/4 @Hey, @Ruby@! Lemme help too!
+1/5 Please do! I'll back you up!
+2/2 @@@...@
+2/3 @Well? Do you know her after all?
+2/4 ...No, I can't remember. But I can't stop thinking about her.
+2/5 @Maybe you knew her in the Waking World.
+2/6 @I wonder@...@
+2/7 No, this can wait. @@Tern@, please purify her.
+2/11 R-right.
+2/17 ...I was@...@
+2/24 @There's no need to force yourself to speak. We've all lost our memories.
+2/25 @Yeah... I can't remember. Not a thing@...@
+2/26 I... I thought my friends were going to get hurt. Then I couldn't think at all@...@
+2/29 @Do you remember your name?
+2/30 ......@Sophie@.
+2/31 @@Sophie@, why don't you come with us? You'll be safe from the @Vules@ if you stay with us.
+2/32 ...@Okay. I'll go with you.
+2/33 @Great! We're your friends now, @Sophie@. @Glad to have you, @Sophie@!
+2/35 @Friends...
+2/50 @Sophie@ really cares about her friends, huh? That should be a good thing...
+2/52 Once the @Vules@ take hold, even the urge to protect one's friends can do harm@...@
+2/53 Maybe anything can turn out good or bad.
+2/54 Are we always in danger of that too? If our own hearts created this landscape@...@
+2/58 @Hey, quit saying creepy stuff like that! You'll get me thinking things I'd rather not!
+2/59 My, how surprising that such a thing would trouble you.
+2/60 @Sh-shut up!
+2/66 No point dwelling on it, right? If we get down, the @Vules@ can get to us. @Let's keep our spirits up!
+2/69 @@Lloyd@'s right. Come on, everyone! Let's stay positive!
+3/0 No... I won't let you hurt them...! I'll... protect everyone!
+3/3 What is this feeling...? Whatever it is, I can't just... leave you like this!

@@ -1,0 +1,137 @@
+0/3 @@...@Ready to go, @Tern@?
+0/4 @Yes... I've calmed down a little...
+0/5 @Don't push yourself. If you need a little more time to rest...
+0/6 Um, no, @I'm fine! Really, I'm fine. So, um@...@
+0/7 Okay... Tell us if it's too much.
+0/12 I must say, that form @Nacht@ took gave me quite a shock.
+0/13 Yeah. He looked more like one of us than a Rufres. What was that?
+0/14 ...A Dream Weaver...
+0/15 Dream Weaver? What's that?
+0/16 ...@Nacht@ told me about them. Long ago, some Rufres could turn into people like you. Dream Weavers.
+0/17 It's far harder than becoming a Keeper. It was so long ago, they could be a myth...
+0/18 You mean @Nacht@'s one too?
+0/19 Then @Nacht@ really is an exceptional Rufres. But why would he do such a thing...?
+0/24 Even if he's trying to save the world, I can't make sense of the way he spoke or what he did.
+0/25 @Nacht@ was nothing like that when I spoke with him. Could becoming a Dream Weaver have changed him?
+0/26 ...I don't know if what @Nacht@ turned into was a Dream Weaver.
+0/27 But... but I still want to believe in him. @Nacht@ must've had a reason...
+0/28 @Tern@...
+0/29 ...
+0/32 Anyway, how far does this cave go@...?@
+0/33 @It looked safe enough to duck into, but we don't want to get lost. @Should we turn back?
+0/40 But @Jade@ and the others might still be outside@...@
+0/42 Hmm... Caution is all very well, but we can't waste time here forever.
+0/44 Um... @If we go through here, we should come out near the Rufres town...
+0/45 In that case, @we'd better keep going.
+0/50 Whether we go back to town or not, what do we do after that?
+0/51 At least we know @Nacht@ and his group are based at the @Melancholium@.
+0/52 I don't know if that story about @Rahu@ is true, but @I still think we should head for the @Melancholium@.
+0/57 Our aim was to find out why the @Vules@ were multiplying and put a stop to it, after all.
+0/58 ...@No objections.
+0/70 @Lukey@! @Hey, @Lukey@!
+0/71 ...@Quit calling me weird names.
+0/72 @Wow, you've got an attitude!
+0/73 @You guys decided I was one of you. I never asked to join!
+0/74 @What a way to speak to us! If you hadn't saved @Tern@@...@
+0/76 @Shut up. Like I give a damn.
+0/78 L-@Luke@, I don't think you should talk like that...
+0/79 @Huh? What was that?
+0/85 @...@
+0/86 @Wh-what?
+0/87 @...@...We're all friends. No fighting.
+0/88 @Argh, you're throwing me off! Just leave me alone!
+0/104 @Luke@ doesn't seem to be fitting in too well.
+0/105 Well, given how he joined us... Still, @you seem quite concerned about him, @Guy@.
+0/106 Do I? @Well, maybe I am. For some reason I can't just leave him alone.
+0/108 An idiot like him? No thanks.
+0/109 @Don't be like that. Everyone has their good points. Even you, @Leon@.
+0/110 @...Hmph. Ridiculous.
+0/114 Anyway, @Luke@ was on @Nacht@'s side. I think we should find out what he knows while we can.
+0/115 @Good point. ...@Luke@! How many other Dreamers are left at the @Melancholium@?
+0/124 @Huh? Let's see... Besides @Jade@, @Meredy@ and @Presea@, just two.
+0/125 @Is that stuff about @Nacht@ true? And @Rahu@, that big boss of the @Vules@ or whatever?
+0/126 @Beats me. All I know is what @Jade@ told you. I didn't really care.
+0/127 @Or maybe they wouldn't tell you!
+0/128 @What did you say?!
+0/129 @Ooh, you're getting warm.
+0/134 Who's there?!
+0/138 @@Why tell a kid anything important when he can't even keep a straight face?
+0/142 @@Zelos@, you bastard!
+0/143 More @Vules@ in tow... @You're another Dreamer on @Nacht@'s side, then.
+0/149 @@Close enough. Old @Jade@ filled you in, right? @We need that @Tern@ kid.
+0/150 ...To defeat @Rahu@? @And you think that makes it okay to sacrifice @Tern@?
+0/151 @Well, duh.
+0/152 What?!
+0/154 @One little sacrifice saves every world. Simple math. You don't even need a scale to weigh that up.
+0/155 Besides, yours truly wants out of this crazy world, pronto. @Heh heh!
+0/157 How utterly selfish...! @You should be ashamed of yourself!
+0/158 Well, I don't need you to see things my way. ...@Oh, @Yuri@, sweetie!
+0/167 @...Don't call me that. It makes my skin crawl.
+0/168 @Another one?! They've got us flanked!
+0/172 These guys are too stubborn. Talking's a waste of breath. So, what'll it be?
+0/175 What do you think? If talking won't work, @we fight.
+0/178 @W-wait! How can you be so quick to start a fight?!
+0/182 All that bloodlust. Yeesh. Anyone ever tell you two you're a nasty pair?
+0/185 @Hahaha! I'm not taking personality tips from a shady old guy like you!
+0/189 Neither @Zelos@ nor I have anything against you. It's just how things are. ...@Feel free to hate us.
+0/192 @Here they come!
+1/0 @Why?! What are you doing this for?!
+1/3 If neither side will back down, this is the only way to settle things.
+1/6 Yep, yep! Take your eyes off me and it might cost you your life!
+1/11 @Ngh!
+1/13 @You okay, @Flynn@?! Damn it, do you guys really think it's okay to sacrifice @Tern@?!
+1/17 Such passion! Sorry, but we don't need any of that right now.
+1/21 @You...!
+1/22 Nothing will change your minds...? @Then we'll protect @Tern@ with everything we've got!
+1/26 That's more like it. ...@Come on!
+2/1 @@@Whoa... You're pretty good.
+2/2 @No kidding. That got a little hairy.
+2/6 ...Still want to fight? @You can't have @Tern@.
+2/10 @I quit!
+2/14 What?
+2/18 That's enough for today. @Let's go home, @Yuri@.
+2/19 Good fight. We'll meet again. @See ya.
+2/27 They ran? But they still had plenty of fight left. Why?
+2/28 ...They were holding back. @Damn it, they're making fools of us!
+2/29 Perhaps I failed to satisfy them. @What a pity.
+2/30 They weren't serious? If they work for @Nacht@, what's their game?
+2/36 ...Do you think they want something else?
+2/37 Maybe. I don't know.
+2/48 Hm? Hmmmmmm?
+2/49 @What is it, @Norma@?
+2/50 @I smell treasure@...@
+2/51 Treasure? But everything in this world is an illusion@...@
+2/53 @Found it!
+2/61 ...@What's this? A piece of a stone tablet or something? Did @Zelos@ and his pal drop it?
+2/62 @How strange. There's a drawing of three orbs around some sort of monster.
+2/63 @...With the light of threefold feeling, repel the pit of great calamity-- ...What's this?
+2/65 @J-@Judith@?
+2/66 How odd. Those words came to me the moment I touched the stone. It seems to cut off there.
+2/67 @We don't feel anything when we touch it... Why only you, @Judith@?
+2/68 @I wonder. I really couldn't say.
+2/69 There's something mysterious about @Judith@. Maybe she was born with that gift.
+2/70 @My, am I really that strange?
+2/71 Whoa! N-no, that's not what I meant... @Ha, hahaha@...@
+2/72 There's writing beside the drawing. @Can anyone read it?
+2/73 @Um, it's the script of @Revalia@. The center says "Darkness Within." The orbs... "Love," "Hope," "Joy."
+2/74 That fits the threefold feeling @Judith@ mentioned. @What does it mean?
+2/83 If @Rahu@ is the boss of the @Vules@, @maybe this is a way to deal with it?
+2/84 @But there's no mention of @Tern@ here. Is this another way?
+2/85 Or maybe they just left that part out... @@Tern@, does this mean anything to you?
+2/86 ...I-I don't know. Oh, but some places have been @Vule@ territory since before I was born.
+2/87 Their names each have one of those words... "Hatred," "Despair" and "Grief"@...@
+2/89 @The exact opposites. Surely that's no coincidence.
+2/93 If @Yuri@ and @Zelos@ dropped this on purpose, @it could be a trap@...@
+2/96 @We can't rule it out, but it seems awfully roundabout.
+2/97 ...Now we know @Nacht@ is against us, I think it's dangerous to head straight for the @Melancholium@.
+2/98 Before we go, @why don't we look into this stone a little?
+2/99 @Yeah. If it means we might find a way to save @Tern@, a little trouble's nothing.
+2/100 ...@Nacht@@...@
+3/0 You're okay with this?! You really think it's right to save a world by sacrificing someone?!
+3/3 Whoa, I can feel the heat from here!
+3/4 ...We don't need a hotheaded hero of justice like you. Give it up.
+4/0 Just hand over @Tern@ and save us both the trouble.
+4/3 Even as a joke, that's not funny. We'll never give you @Tern@. ...I swear it on my sword!
+5/0 Why? Why do we have to hurt each other? We're all human. If we just talked a little more...
+5/3 Sorry, we're past that. Neither side will budge, so we'll never agree. Time to face it.
+

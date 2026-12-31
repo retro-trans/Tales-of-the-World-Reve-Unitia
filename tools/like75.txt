@@ -1,0 +1,40 @@
+0/2 Have you been staring at me? Is there something on my face?
+0/3 @Oh, I'm sorry...! I didn't need anything. I was just thinking how wonderful you are, @Harold@.
+0/4 Well, there's something I didn't expect to hear.
+0/5 A bit odd, but always cheery, with a good head on your shoulders. You lift everyone's spirits.
+0/6 @Well, sure! I'm a genius, remember?
+0/7 I admire how true you are to yourself. You have so many qualities I don't.
+0/8 @I'm a little jealous.
+0/9 Oh? @Is that what they call a wistful look? Then the great @Harold@ will solve your problem!
+0/10 @Hmm, if you want to be like me... @Got it! Give me a little time! @Heh, heh heh heh...
+0/11 @Hey, w-wait a minute! I don't have a problem!
+1/2 @Thanks for waiting! A gift for poor troubled @Cheria@! Now, @put this on your head!
+1/4 @What?! I told you I wasn't troubled! Wh-What's this machine? It looks like a helmet...
+1/5 @Never mind that. @Relax. Here goes... @Power on!
+1/7 Eek! Wait, don't...@@@ AAAAAAAAAH!! What is this?! My hair!
+1/8 @Just as I imagined! It suits you! @Remember how you said I've got a good head on my shoulders?
+1/9 @Our hair's the same color, but yours lacks a little wave compared to mine. So I thought I'd add some.
+1/10 @@That's not what I meant! Wait, that's beside the point! @Stop it! @Stop it right now!
+1/11 @Humidity gets to you, right? @I know, I know. A little tweak and you'll look just like me. @All done!
+1/12 Nooo! @I can't go around like this! @Change it baaaack!
+1/13 Geez. So demanding... @After all the work I put into this. All right, click!
+1/14 Ugh... I can't BELIEVE you!!@
+1/16 Oh dear. Did I make her angry?
+2/2 @@Harold@! Please don't tell anyone how my hair explodes! @I don't want anyone to see it!
+2/3 @Hmm. But don't you think you might've worn your hair that way back home?
+2/4 @No way! I'm sure I worked hard to hide it! @I can't let anyone see it. It took forever to fix!
+2/5 Ooh, great reaction! @Just as I thought. @You and I should get along just fine!
+2/6 @H-@Harold@...? What are you talking about?
+2/7 @Hm? Intuition. I had a feeling we'd get along.
+2/8 @You know what they say. "A woman's intuition transcends even chaos theory."
+2/9 So I built this machine to see how you'd react. @The data matched my prediction. All clear!
+2/10 @Wh-What?! You did all that on purpose from the start?!
+2/11 @Yep, that's right. Oh, I do have another machine I haven't tested yet. Care to try it?@
+2/13 @Are you going to make my hair explode again?!
+2/14 No, no! In fact, I'll make your hair silky and shiny!@
+2/15 @S-Silky and shiny...?!
+2/16 @A-All right. I'll be your guinea pig. But on one condition.
+2/17 @What's that?
+2/18 ...Can you keep the exploding hair a secret?
+2/19 @Of course! Come on, this way! @Just trust me this once! Heh heh heh!
+2/20 ...No more tricking me, okay?

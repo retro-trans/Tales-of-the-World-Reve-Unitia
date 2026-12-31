@@ -1,0 +1,47 @@
+0/2 Everyone fights so hard every day. I want to do... whatever I can to help...
+0/4 @Annie@?
+0/5 @Eek! S-@Stahn@! Please don't startle me like that.
+0/6 @S-sorry. You were writing so intently, I got curious. What were you doing?
+0/7 @W-writing... in my diary.
+0/8 @Oh, a diary! You're so diligent, @Annie@.
+0/9 @Y-you think so...?
+0/10 A diary really is a good idea. It's not every day you get to visit a dream world.
+0/11 If you write down what happened, I bet you'll have great memories to look back on.
+0/12 @Y-yes! That's just what I thought... so I started one.
+0/13 I see! All right, I've decided! I'll try keeping a diary too!
+0/14 @You too, @Stahn@?
+0/15 @Yeah! Let's trade when I'm done!
+0/16 @What?! @Stahn@, a diary is basically a private record of your thoughts,
+0/18 not something to show people or trade...
+0/20 @H-he's gone...!
+1/2 @Stahn@, how's your diary coming along?
+1/3 @Oh, um, well... Ha ha ha!
+1/4 @...You haven't written anything, have you? Oh, @Stahn@, I rewrote mine so we could trade...
+1/5 @You rewrote the whole thing?! I-I'm sorry...
+1/6 It's not that I haven't tried... It's just, when I try to write, there's nothing to say...
+1/7 @Hee hee! I know the feeling. I don't think you can force yourself to write a diary.
+1/8 I think your hand just writes down your honest feelings as they come to you.
+1/9 @Um, so basically I shouldn't think too hard about it?
+1/10 @Yes. You don't have to think about what you truly feel.
+1/11 @Got it. Sorry. I'll give it another shot!
+1/12 @Okay. I'll look forward to it, @Stahn@.
+1/13 @Yeah!
+2/2 @@Annie@! Here, my diary!
+2/3 Hee hee! It's like we're sharing a diary. Well, let's take a look.
+2/4 You were right, @Annie@! Trying to write was the problem!
+2/5 ...Um...
+2/6 There's a single line snaking across the page... Is it a drawing?
+2/7 @Yeah! Maybe it is!
+2/8 I did what you said, @Annie@. I opened my diary, emptied my mind and my hand just wrote!
+2/9 @Stahn@, you just fell asleep with the pen in your hand, didn't you...?
+2/10 I thought maybe it meant something. That's a memory too, right?
+2/11 @...I... I suppose...
+2/12 Um, there seems to be a lake on the next page... Is that a landscape of a place you visited?
+2/13 No, that's drool.
+2/14 Pardon?
+2/15 I drooled in my sleep.
+2/16 ...@Stahn@, let's think. Let's think about what to write! I'll think with you!
+2/17 @Huh? Isn't that the opposite of what you told me before?
+2/18 @It is, but it isn't! @Stahn@, I'm going to make sure you finish your diary of memories!
+2/19 Let's make wonderful memories of @Revalia@ together!
+2/21 @O-okay. Thanks, @Annie@!

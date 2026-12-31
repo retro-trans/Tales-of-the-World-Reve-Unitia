@@ -1,0 +1,50 @@
+0/2 @@Presea@, you're remarkably strong. Isn't that axe heavy?
+0/3 Heavy...? @I've never really given it much thought. It's fine.
+0/4 @I see.
+0/5 ...@@Jade@, was there something else?
+0/6 @Indeed.
+0/7 @It occurred to me that a study of the source of your strength might give us an edge in future battles.
+0/8 ...A "study"?
+0/9 @Yes. I'd be most grateful for your cooperation. What do you say?
+0/10 ...@I must decline.
+0/11 @Well, that's only natural.
+0/12 @No, it's just... If it might help someone, I thought I wouldn't mind@...@
+0/13 I don't understand it myself, but @that word, "study"@...@
+0/14 @What about it?
+0/15 It's nothing. ...@Excuse me.
+0/17 ...@Well, there seems to be something there.
+1/0 @...@
+1/3 Study... nine swords@...@
+1/5 @...!!@
+1/6 ...@@Jade@, I can't take part in your study@...@
+1/7 No, I said, "Sturdy, all nine swords." @Is something the matter?
+1/8 @......@@Nothing@...@
+1/9 @I see.
+1/10 @Ah, @Presea@. That splendid "study dodge" of yours the other day@...@
+1/11 @...!!@
+1/12 @Steady dodge, @Presea@. A deft escape from danger.
+1/13 @I-I see@...@
+1/14 @Just as I suspected.
+1/15 "Study"... You seem to react quite strongly to that word. @A bad experience in your past, perhaps?
+1/16 ...@I have no memories, so I don't know.
+1/17 @But you're right, @Jade@. The word "study" seems to fill me with fear.
+1/18 @Fear... you say?
+1/19 @...?@@@Jade@, is something wrong?
+1/20 ...@No, it's nothing.
+2/2 @Presea@. @About that "study" I mentioned the other day...
+2/3 @@...!!@ ...@What is it now?
+2/4 @Oh, I wanted to apologize.
+2/5 @...?...@@Why?
+2/6 @I've been rather inclined to chastise myself for seeing you as a subject for study.
+2/7 @I see... I'm not angry with you.
+2/8 ...@But what made you feel that way?
+2/9 @Well, rather conveniently, I have no memories either, so I honestly couldn't say.
+2/10 ...Perhaps I'm a researcher in my own world.
+2/11 And perhaps I see others as nothing more than subjects for study@...
+2/12 @...@
+2/13 In other words, I wonder if the real me has any desire at all to form personal connections.
+2/14 Well... @It's all conjecture, of course.
+2/16 ...I'm surprised. @@Jade@, I thought you were the sort of person who'd never talk about himself.
+2/17 ...@Really? I like to think I'm always an open book, and a model of courtesy besides.
+2/18 @Hehehe... I see. So that's the sort of person you are, @Jade@.
+2/19 @Hahaha. You're quite welcome to think of me that way.

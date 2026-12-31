@@ -1,0 +1,41 @@
+0/2 Let's see... And then the prince...
+0/3 ...went deep into a cave in search of ore to forge the legendary sword...
+0/5 @...@
+0/6 ...to mow the grass?
+0/7 That's one heck of a prince.
+0/8 @Eek?! H-How long have you been there?
+0/9 From the start. @You didn't answer when I called. I came closer and found you daydreaming out loud.
+0/11 @I-I wasn't talking to myself! I was making up a story...
+0/12 I don't know why, but it soothes me to do this.
+0/13 Oh, so you like making up stories, @Estelle@. About princes who mow the grass to forge swords.
+0/14 @Please don't tease me! @I'm still thinking it over.
+0/15 @Yeah, yeah, sorry. Think all you want, but don't space out in battle. It's dangerous.
+0/16 Y-@Yes. I'm sorry.
+1/2 Hey, @Estelle@.
+1/3 @Oh, @Yuri@! My story's almost finished! The prince is fighting an evil dragon now!
+1/4 Oh, so he finished making that legendary sword you mentioned?
+1/5 @Yes! Thanks to you!
+1/6 @I didn't make the sword, did I? Isn't "thanks to you" a little odd?
+1/7 Is it?
+1/8 Well, whatever. Hope you finish your story.
+1/9 @Yes! Um, I'd like you to hear it when it's done, @Yuri@! See you later!
+1/11 ...That's not really my thing.
+2/1 ...Um...
+2/2 Hm? What is it, @Estelle@?
+2/3 That story I was making up... @Well... it won't end.
+2/4 Won't end?
+2/5 @Yes. The prince made the legendary sword and slew the evil dragon.
+2/6 So he lives happily ever after, right?
+2/7 But the prince isn't happy. How can the prince bring the story to an end?
+2/8 ...Beats me.
+2/9 @...@
+2/10 But you're the only one who can end that story, right? You're the one who started it and wrote it.
+2/11 ...Yes.
+2/12 Why not think it over till you're satisfied? That'll be the ending you and the prince wrote together.
+2/13 ...@Yes!
+2/14 Make sure to give him a proper ending.
+2/15 @Yuri@?
+2/16 Hm?
+2/17 @Thank you.
+2/18 I didn't do anything. @Look, if you space out, a @Vule@'ll get you. Eyes front.
+2/19 @Yes!

@@ -1,0 +1,48 @@
+0/1 @...@
+0/3 Oh, @Milla@. Reading again today?
+0/4 You're always reading something. Such admirable dedication to your studies.
+0/5 What's today's book, by the way?
+0/6 "Saving Lives: Emergency First Aid." It mainly covers treatment with artes.
+0/7 @Oh? That's an obscure one. Where did you find it?
+0/8 It had found its way into someone's luggage. I decided to borrow it for a while.
+0/9 @I'm not sure I approve of taking it without asking, but an interest in healing artes? Admirable.
+0/10 @Yes. Though healing artes seem to be beyond my abilities.
+0/11 @......@What do you intend to do with the knowledge, then?
+0/12 @Hmm. I was just wondering that myself.
+0/13 Ha ha ha! You're a most interesting person.
+1/1 @...@
+1/3 @Oh, @Milla@. Reading again?
+1/4 ...I have an awful feeling about this, but what are you reading now?
+1/5 ...It's called "Saving Children from Choking."
+1/6 Choking? Hardly a subject I'd associate with you. Who on earth had a book like that?
+1/7 @If I find out, I'll be sure to thank them.
+1/8 ...Is that really the point?
+1/9 @Oh, well. Never mind.
+1/10 Good luck with your studies, then.
+1/12 @Yes.
+2/1 A @Vule@ ambush! Stay on guard, everyone!
+2/2 ...@Gah! @*cough* @*cough*...!
+2/3 ...@Jade@!
+2/7 Well, thank you for protecting me, @Milla@!
+2/8 No thanks needed. On your feet. I'm moving on to the next one. @...Hah!!
+2/14 @Jade@.
+2/15 Yes?
+2/16 You were coughing during that last battle. Do you have some sort of illness?
+2/17 No. Why?
+2/18 @Hmm. Why were you coughing, then?
+2/19 @It's very handy. Earnest young people like you do all the hard work of fighting for me, you see.
+2/20 @It's called malingering.
+2/21 @I know of no illness called malingering, but you were certainly coughing. You're sick, correct?
+2/22 A patient coughing so violently they can't stand... The book said to suspect choking in such cases.
+2/23 @...Pardon? No, I said I was malingering.
+2/24 @Fear not! I'll save you with what I learned from "Saving Children from Choking" and "Saving Lives"!
+2/25 @Come again?
+2/26 Don't worry. Leave it to me! It's my mission to protect humanity!
+2/27 @You really should listen when people talk, @Milla@.
+2/31 If you're unfamiliar with malingering, might I start by explaining what it means?
+2/32 If I recall, the book said to support the patient like this...
+2/33 Malingering is feigning illness. In other words, one pretends to be--
+2/34 Then strike the back with all your might!
+2/40 @Whew. You should be fine now.
+2/41 Feel free to call on me anytime, @Jade@!
+2/42 @Jade@. Why aren't you answering? ...@Jade@?

@@ -1,0 +1,352 @@
+0/3 Is it up ahead, @Tern@?
+0/4 Yes, I sense a powerful presence. It's almost inhuman... @Huh...?
+0/5 It might... It might've been here for some time.
+0/6 Hm? A powerful @Vule@ that's been slowly gathering strength?
+0/7 No... They're Awakened Dreamers! I can sense several of them! Further in!
+0/17 ...From a distance I thought it was just a floating island. Turns out the whole island's a cave.
+0/18 @Yeah. Think there are Awakened Dreamers deep inside this cave?
+0/19 The @Vules@ may have attacked them already, forcing them to take shelter in here.
+0/28 @H-hey, doesn't it feel... cold in here?
+0/29 ...Indeed. It seems to be growing steadily colder the further in we go.
+0/30 ...@Ah-choo!
+0/31 Pfft, @ha ha ha! @@Luke@, I didn't expect you to have such a cute little sneeze!
+0/32 @Wh-who're you calling cute?! @And what do you mean you didn't expect it?!
+0/38 @Shh. ...Everyone. I think someone's here.
+0/48 @@...!@
+0/49 Who's there?!
+0/50 ...@Milla@, @Estelle@! I found people! Over here!
+0/51 Hey, that's our line.
+0/64 Well done, @Cheria@. Just as he said.
+0/66 @Whoa, beauties spotted! @And three of 'em, too! Woo-hoo! @Today's my lucky day!
+0/68 ...You're the Awakened Dreamers, aren't you?
+0/74 Huh? @Yeah, we are...
+0/75 I see... So you really do exist... @@Milla@, what shall we do?
+0/78 Isn't it obvious? ...I'll put you out of your misery!
+0/81 Our misery?
+0/84 @W-wait! Why are you drawing your weapons? You're Awakened Dreamers too, just like us!
+0/85 Nonsense. We are no Awakened Dreamers.
+0/86 A certain individual informed us that the Awakened Dreamers have lost their minds.
+0/87 We'll restore you to normal. Then I'll return to my world and fulfill my mission!
+0/91 Lost minds? @No way! @Meredy@ and friends all normal!
+0/95 You talk as if you remember things. Do you still have your memories?
+0/96 ...No. All we know is that we've come to another world called @Revalia@.
+0/97 To get home, we have to work with these creatures, the @Vules@, to defeat you Awakened Dreamers
+0/98 and capture @Tern@, who has the power to cloud people's minds.
+0/101 W-what?! I-I can cloud... everyone's minds?!
+0/102 ...We were told the only way to save you was to knock you unconscious,
+0/103 then capture @Tern@ and separate him from you.
+0/104 Then "he" would "restore you to normal."
+0/114 "He"? Who's that?
+0/115 It couldn't be... @Nacht@...?
+0/120 Me...? Could I have done this to them when @Rahu@ controlled me...?
+0/125 That would seem a reasonable assumption.
+0/129 N-no... It can't be...!
+0/135 The root of all evil, the one who plunged @Revalia@ into chaos...
+0/136 Awakened Dreamers, duped into serving that fiend @Tern@... Prepare yourselves!
+0/142 @Wait! What you've been told is wrong! Hear us out!
+0/145 @Enough talk!
+0/152 ...Even if I was in @Rahu@'s thrall, to think I could say such things...
+0/153 Please, everyone, listen! The one you met... was me!
+0/156 ...Huh?
+0/162 These Awakened Dreamers are in their right minds! There's no reason to fight...
+0/165 You can't fool us. Why would we believe someone we've never even met?
+0/171 ...Never met? Huh? Isn't that weird? Didn't they just say @Nacht@ told them all that?
+0/172 You're right, that is odd. ...Wait! @Nacht@, did you meet them in your Dream Weaver form?
+0/173 It's... possible. Let's try it.
+0/181 How about now? Wasn't I the one you met?
+0/187 ...Yes. You do look like him.
+0/190 Then...!
+0/194 No. I'm more suspicious than ever.
+0/198 Why?!
+0/201 So you can use magic to change your appearance. Naturally we'd think you did it to fool us.
+0/204 Oh, no...
+0/207 You may think that was clever, but you've dug your own grave.
+0/208 ...You impostor wearing @Nacht@'s face. The real @Nacht@ warned us about someone who looked like him.
+0/212 Ha ha ha! We're in a fix now. No matter what we do, we just make them more suspicious.
+0/213 Honestly! This isn't funny, @Guy@!
+0/217 Enough chatter. Now, hold still. We'll return you to normal!
+1/5 @Damn it! What the hell is going on?!
+1/6 We came to save them from the @Vules@. Never thought they'd be the ones attacking us.
+1/7 Looks like we can't reason with them.
+1/9 @Hey, @Tern@, didn't they sound strange? Could the @Vules@ be affecting them?
+1/10 ...
+1/11 Oh, @Tern@, quit spacing out!
+1/16 ...Three women, come to think of it. This should be a particularly trying battle for you, @Guy@.
+1/17 ...Please stop. I was trying not to think about that.
+1/18 We can't just sit here and take it... I don't like it, but we have to fight! Everyone, @let's go!
+2/4 ...@Ugh, reinforcements?!
+2/5 Just our luck. Another huge one.
+2/6 Oh, why not? This could be fun.
+2/7 We could split up our forces, but picking them off one at a time might work too.
+2/14 Who cares how we do it?! @However many show up, we just beat 'em all!
+2/16 Hey, wait! Oh, @Luke@! Wait up!
+3/9 I'm sorry, everyone. I'll try not to hurt you too much...
+3/10 Even now you're concerned for others. Perhaps you don't really want to fight us?
+3/11 @...!!@ @Th-that's not true!
+3/12 You seem awfully shaken...
+3/13 @It's not true! ...Please. Don't talk to me!
+3/14 @Why? Why go that far...?
+3/15 Because I'll be deceived. If I talk to you, you'll deceive me. That's what he said...
+3/16 @So I won't talk to you anymore.
+3/21 Well, you're quite the stubborn young lady.
+3/23 ...Here I come!
+4/3 ...Once you're back to your senses, I'll heal your wounds... Just bear with it a little.
+4/4 @Cheria@... That was your name, right? Won't you hear us out?
+4/5 I have nothing to say to you. It's just...
+4/6 Just what?
+4/7 I just don't want to be alone again.
+4/8 Alone? @Have you been alone all this time?
+4/9 Oh... N-no, it's nothing. Just talking to myself.
+4/10 ...Just as he said. You Awakened Dreamers try to deceive us with words.
+4/11 You've got us wrong. That's not our intention.
+4/12 ...@Now, take up your weapons. I won't lose to you, and I WILL bring you back to normal.
+4/13 ...I promise. So please don't fight back too hard.
+5/3 Don't resist. I'm afraid I can't hold back. It's in your own best interest to surrender.
+5/4 @Like hell we can do that!
+5/5 Hmm. So be it. I'll remove any obstacle that stands in the way of my mission!
+5/6 @Wait a minute. What's this mission of yours, anyway?
+5/7 I thought you didn't have your memories. What do you think your mission is? @Beating us?
+5/8 ...I have no reason to tell you.
+5/10 ...You've forgotten, haven't you?
+5/11 @...!@
+5/12 @...?@
+5/13 ...There's something I must do. That much I know.
+5/14 To remember what it is, I have to leave this world that robbed me of my memories.
+5/15 Defeating you will also open a way for me to return to my world and regain my memories.
+5/16 ...Enough idle talk. Resist and I'll show no mercy.
+5/17 ...@Hey, @Lloyd@.
+5/18 Hm?
+5/19 While she was talking, just for a second, she looked so sad.
+5/20 ...It looked like forgetting her mission really hurt her.
+5/21 Is that mission of hers really that important?
+5/22 Maybe... She was so desperate. We've got to make her understand who we really are.
+5/23 ...@@Lloyd@, we can't afford to lose!
+5/24 @Yeah!
+6/5 Ngh...! This wasn't supposed to happen...
+6/6 It's over, then.
+6/10 @What the hell?! You guys were trying to hurt us! We came here to @help you, damn it!
+6/13 Calm down. It looks like they've got their reasons. Let's hear them out. @Okay?
+6/14 ...I thought we told you we wouldn't talk.
+6/15 @Cheria@... I want to talk to these people.
+6/16 @Estelle@?!
+6/17 @Cheria@, @Milla@. I'm sorry. But try as I might, I just can't see them as... bad people.
+6/18 ...Let's hear your reasons.
+6/19 Yes. As they fought, they kept shielding their friends and healing them.
+6/20 Would they really do that if something evil controlled them...? It struck me as odd.
+6/21 So I'd like to hear what they have to say and decide if they're really bad people. Please.
+6/24 W-what a relief... Now we might finally get to talk...
+7/4 This world, the @Vules@, and all of you...
+7/5 I understand what you've told us. So the @Vules@ were dangerous all along...
+7/6 I'm glad the @Vules@ didn't cloud your minds.
+7/7 One wrong move and we might have been the ones under their sway...
+7/8 And you've told us how @Vules@ affect people. I doubt you could make all that up on the spot.
+7/19 Ri@ght? You should've seen what folks under the @Vules@' spell were like! Right, @@Soph@?
+7/20 Yes, it's true. Right, @Veigue@? @Luke@?
+7/21 ...Yes. That's right. The @Vules@ got to me and I turned my blade on everyone.
+7/22 @H-hey, the @Vules@ didn't @get ME!
+7/29 To think they're that terrifying... And we had no idea. We...
+7/30 I'm sorry...
+7/39 @...@
+7/40 ...@Tern@...
+7/41 ...We can't stay here indefinitely. Let's return to the Rufres town for now.
+7/50 ...I'm sorry... I did such awful things to all of you...
+7/51 You've got nothing to apologize for, @Cheria@.
+7/52 @...@
+7/59 I'm truly sorry. Even out of my mind, to think I'd put you through all this...
+7/60 Oh, it couldn't be helped! We understand each other now! You worry too much too, @Nacht@!
+7/61 You arrive here with no memories and hear people are being controlled. Who wouldn't believe it?
+7/62 Yeah. If @Asbel@ and I hadn't met @Tern@ and heard his story, we might've attacked someone too.
+7/68 I too attacked without checking whether what I'd heard was true. I'm sorry.
+7/71 Yeah... Anyway, let's head back before more @Vules@ show up.
+7/77 Still, I wonder why none of the three were taken over by the @Vules@.
+7/78 I don't know... But maybe there wasn't much of a @Vule@ presence here at first...
+7/79 So they got lucky. But we had to fight them even in their right minds. Hard to say which is better.
+7/91 ...So what are you three going to do?
+7/92 Hmm. The Rufres can use their power to send us home from this town, correct?
+7/93 But @Revalia@ will still be in danger, right?
+7/94 If you can't save this world, our world will perish too...
+7/97 @That's it! So @what's the plan? I'm not going home till I've found some amazing treasure here.
+7/98 I have a mission to fulfill in my own world.
+7/102 So you're going home?
+7/103 No, I'll stay.
+7/104 Huh?
+7/105 I may have lost my memories, but I can't very well let my world disappear.
+7/106 ...I'll do what I must here to prevent my world from perishing.
+7/107 @I'll stay too. I want to go home, but knowing it might be destroyed, I can't just go back and do nothing.
+7/108 Besides, I've caused you all so much trouble... Let me do what I can.
+7/109 ...As for me...
+7/110 @Estelle@. It's your decision. Do as you please.
+7/111 @...@I'll stay here too.
+7/112 Going home all by myself when everyone's in trouble... @I couldn't do that!
+7/116 Settled, then. For now, stay here in town. You're safe from the @Vules@' influence here.
+7/118 @...@
+7/121 Oh...
+7/126 ...Whose stomach was that? @Tern@? Oh, so that's why you looked so down. You're hungry!
+7/127 N-no! I-it wasn't me!
+7/128 Huh? ...Was it you, then?
+7/140 @You suspect ME?! @Wasn't me! @It definitely wasn't me!
+7/141 @Luke@... Are you hungry?
+7/142 @Hey, listen to me! @I said it wasn't me!
+7/146 Oh, what's this? What do you wanna eat?
+7/147 @Ha ha! @@Lukey@'s got a rumbly tummy!
+7/148 @I keep telling you, it wasn't me!
+7/160 @It was me.
+7/161 Huh?
+7/162 Oh my!
+7/163 But mine wasn't the only stomach that growled.
+7/168 @...?@
+7/169 I wonder who else it was.
+7/182 @Cheria@? Why are you looking down?
+7/183 I see. It was your stomach.
+7/184 @@!!@
+7/187 Whoa!@
+7/188 Y-@you could've kept that to yourself! ...Unbe@lievable!
+7/189 @Pfft...!
+7/190 @Ha ha ha ha ha!
+7/201 Hey, @Cheria@, @Milla@. Want to make something to eat together?
+7/202 Y-@yes, let's! Let me cook. I can't remember, but I think I was pretty good at it.
+7/203 Oh! I look forward to that.
+7/212 Sure, but what're we gonna do for ingredients?
+7/213 Why don't we ask the Rufres?
+7/214 Good idea. Let's ask.
+7/224 @...@
+7/237 @Estelle@... Hm?
+7/238 Huh? No... Miss @Estelle@... maybe?
+7/240 @Flynn@, what're you mumbling to yourself about?
+7/242 @...?@ Can she not hear us?
+7/254 @Hey, @Estelle@!
+7/255 ...Oh, yes! @What is it?
+7/256 You seem miles away. Are you feeling unwell?
+7/257 C-could the @Vules@' influence from when you fought us be showing up now... maybe?
+7/258 N-no! @I'm fine! There's nothing wrong with me. I'm sorry I worried everyone.
+7/259 What were you doing, then? @Standing there like a space cadet.
+7/260 ...@Luke@. Can't you do something about that way you speak?
+7/261 @Huh? What the hell's your problem @with how I talk?! @You're the one who's all stiff and stuffy!
+7/262 @Why, the nerve! Now, listen here. Good manners are an essential part of being a--
+7/263 @Gaaah! Shut up already, woman!@
+7/264 @What did you say?!@
+7/273 ...Um, well, @Estelle@, so you're feeling all right?
+7/274 Yes, I'm fine.
+7/275 @I'm glad!
+7/276 ...Um, may I ask you something?
+7/277 Oh, yes. If it's something I can answer...
+7/278 I can't remember, but is it strange being with humans when we look so different from you?
+7/279 N-not at all! Without you, we wouldn't even have been able to fight the @Vules@.
+7/280 So having all of you here, fighting for @Revalia@... It makes me very... happy.
+7/281 Humans come from another world to save this one... To save the world...
+7/282 An unknown world so different from ours... It sounds just like a @dream!
+7/283 Huh? Um...
+7/284 ...This is a dream world, @Estelle@.
+7/286 Well, you're right in a way.
+7/291 Agh, she's so damn loud! What's her problem?!
+7/292 Every time she sees me it's, "What vulgar language!" @What a pain.
+7/293 ...Was that an impression of @Natalia@?
+7/294 @N-no, it wasn't!
+7/295 Hee hee! You're such good friends. I'm jealous.
+7/296 Y-you think so...?
+7/297 ...Um, everyone. I have a favor to ask.
+7/298 Please take me with you. I want to see what's outside this town... @I want to see the world.
+7/299 I don't have my memories, but there are so many things I want to learn.
+7/300 So please be friends with me, just like @Luke@ and @Natalia@.
+7/301 @W-we're not even friends!
+7/302 Well, fighting's fine too.
+7/303 I-I don't think that's a very good idea.
+7/304 Like I need one more person to argue with!
+7/305 ...If you wanna come, come. Nobody's gonna stop you. @Right, @Flynn@?
+7/306 Yes, by all means. But please avoid doing anything dangerous. Understood?
+7/307 @Hm? ...@Hey, why are you so formal with @Estelle@?
+7/308 Oh, @am I?
+7/309 @...!!@@You're being formal with me because you and I aren't friends yet, right, @Flynn@?
+7/310 @All right, @Flynn@. Let's fight like @Luke@ and @Natalia@! @You too, @Luke@. All right?
+7/311 @What?!
+7/312 @H-how'd you get THAT out of it?!
+7/313 Um... How exactly does one go about having a fight?
+7/314 It's not the kind of thing you ask how to do...
+7/315 ...A-anyway, h-here I come! @Thank you in advance!
+7/317 Oh, @@Yuri@, you too! @Thank you in advance for fighting with me!
+7/318 Yeah, a fight's not something you ask for as a favor...
+7/331 Oh, you're back! Welcome home, everyone. Any injuries?
+7/332 No, I'm fine.
+7/333 I'm all right.
+7/334 Yeah, we're okay.
+7/335 Lies, all of it. @Veigue@, @Asbel@, you've both got scrapes. You need to have those treated.
+7/336 Oh... You're right.
+7/337 S-sorry...
+7/338 Hee hee! How careless of you two.
+7/339 @You too, @Judith@. You've got a little cut on your elbow.
+7/340 ...Oh, so I do. I hadn't noticed.
+7/341 @Honestly, you all need to take better care of yourselves. Even little cuts can get infected.
+7/342 Thanks as always, @Cheria@. It's a relief knowing you're here when we get back.
+7/343 ...If you didn't come back... I don't know what I'd do.
+7/344 True. If we fall, @Revalia@ and our own world will be destroyed.
+7/345 We can't afford to fail.
+7/346 Right. In that sense, it helps that you're staying here, @Cheria@.
+7/347 Even if we lose someone, if just one of us makes it back here with @Tern@, there's still hope.
+7/348 Lose someone...? @No! That would mean someone dying, wouldn't it?!
+7/349 ...@Cheria@?
+7/350 I'm not about to let anyone disappear right before my eyes.
+7/351 ...I'm going too, @Asbel@. You don't mind, do you?
+7/352 Remember what we just talked about, @Cheria@?
+7/353 Wouldn't it be better for us and @Revalia@ if you stayed in town to heal us when we get back?
+7/354 Yes. That's true. But I have the power to heal. That's precisely why I want to help people.
+7/355 If someone gets hurt, I'll heal them right there on the spot. So no one dies...
+7/356 I can't stand just... waiting anymore. And I don't want to be... left behind either.
+7/357 ...I think we should respect @Cheria@'s wishes.
+7/358 Hee hee. No changing your mind. Maybe an experience you've forgotten made you feel that way.
+7/359 Something I went through...? Maybe so. ...Anyway, I've made up my mind.
+7/360 You heard her, @Asbel@.
+7/361 @Huh? Why me?
+7/362 You're the first Awakened Dreamer @Tern@ met.
+7/363 You must know the others far better than we do.
+7/364 I don't think there's that much of a difference...
+7/365 @Cheria@, things will get very dangerous from here. Will you still come with us and protect everyone?
+7/366 Of course.
+7/367 @All right. Look after everyone. But keep yourself safe first. Can you promise me that?
+7/368 Yes. If you go down, none of us may make it.
+7/369 ...Yes, I understand.
+7/370 It's a promise.
+7/371 Yeah... I promise.
+7/372 ...All right, let's go.
+7/382 So it's impossible to remember, no matter what I do...
+7/383 @Milla@, what's wrong?
+7/384 I know I had a mission to fulfill. My memories won't return, and it's troubling me.
+7/385 I don't remember either. We're all the same, @Milla@.
+7/386 I see...
+7/387 @Geez, @Big Sis Milla@, loosen up! @You're overthinking it! Why not @live a little?
+7/388 ...Enjoy myself? When the world is in danger? I can hardly agree to that.
+7/389 @D-don't get mad! @Sheesh, @Big Sis Milla@, you're so stubborn!
+7/390 @Hey, let's say fate brought us together in this world. @Wanna hunt treasure with me?
+7/391 We'll split the loot! @Eighty percent for me, @twenty for @Big Sis Milla@! @Fair, right?
+7/392 Leaving aside the treasure hunt, an eighty-twenty split hardly seems fair.
+7/393 @Hey, @Norma@. Does something good happen when you find treasure?
+7/394 Oh, yeah! @It makes you feel soooo happy!
+7/395 Happy... Hey, @Milla@. I want to hunt treasure too. Will you help, @Milla@?
+7/396 But...
+7/397 Right now, @there's nothing you can do about it. So let's hurry and bring peace to @Revalia@!
+7/398 ...Then my world will be spared. That's right.
+7/399 @Exactly! And while we save the world, we'll finish my treasure hunt! Everybody wins. @Sweet deal, huh?
+7/400 Whether I'll help with your goal is another matter, but it is a "sweet deal."
+7/401 Thank you, @Norma@. Saving this world means saving mine as well, and regaining my memories.
+7/402 Staying here is a waste of time. I'll go with you. @And I'll forge my own path!
+7/403 @Aww, c'mon, you could at least help me fulfill my dream! @Cheapskate!
+7/404 Call me what you like. ...But I'll help as long as it doesn't hinder my own goal.
+7/405 @Really?! @Yes! @@Big Sis Milla@, you're so nice! @Love ya! @You're the coolest!
+7/406 That's great, @Norma@. I'll help too. I hope you find happiness.
+7/407 @Yeah! Just having @Soph@ and @Big Sis Milla@ helping out makes me happy!
+7/408 Happy... So you already found the treasure. Too bad...
+7/411 @Aww, that's not what I meant!
+7/412 @W-wait, @Soph@! I'll split it with you, fair and square! Um... @Twenty percent!
+7/415 ...What a noisy one. Though I suppose most of the humans gathered here are noisy.
+7/416 Heh. Still... it's not bad.
+7/417 I'll save this world, and my own. Then I'll get my memories back and fulfill my mission.
+7/418 ...Without fail.
+8/0 Um, well... I'll try not to hurt you too much, so please let me defeat you.
+8/3 Why don't YOU listen to US?!
+8/4 Who the hell hears "let me beat you up" and goes "sure, go ahead"?! Geez!
+9/0 Hey, wait! You've got it all wrong! We're not your enemies!
+9/1 Look, we're having a conversation. Do I really look like I've lost my mind?
+9/4 ...Just as @Nacht@ said. That's your trick, isn't it? You won't fool me.
+9/5 ...I'll make sure you all get healed afterward. ...So for now, I'm sorry.
+10/0 I'll return you to normal.
+10/1 I'm told I must knock you out first. It'll hurt, but restoring your sanity takes priority.
+10/4 W-wait a second! We're perfectly sane and we don't want to fight you! Listen to us!

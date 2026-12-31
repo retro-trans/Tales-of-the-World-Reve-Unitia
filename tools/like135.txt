@@ -1,0 +1,50 @@
+0/3 @Ludger@, you're my... big brother, right?
+0/4 @What?! Me?!
+0/5 @Y-yes!
+0/6 @Huh? Wait! Do you have your memories, @Luca@?
+0/7 No, I... don't, but...
+0/8 You startled me... Um, then why do you think I'm your brother?
+0/9 @Ludger@, our eyes are the same color, right?
+0/10 You're right. Green.
+0/11 And our hair's silver, isn't it?
+0/12 ...Yeah. We've both got silver hair, @Luca@. Mine's got some black in it, so maybe it's a bit different.
+0/13 Plus, we both wear mostly blue with a touch of yellow around the neck... Don't you think?
+0/14 @What's clothing got to do with being brothers?!
+0/15 @I-I don't know! But with so much in common, I just can't believe we're strangers...!
+0/16 @Y-you think...?
+0/17 I'm sure... I think! Glad to meet you properly, big brother @Ludger@!
+0/18 @W-whaaaat?!
+1/3 @@Ludger@, that soup the other day was... so good.
+1/4 ...Sniff.
+1/5 @Wh-what's wrong?! Why are you crying all of a sudden?!
+1/6 S-sorry. Um... The secret ingredient in that tomato soup was cheese, wasn't it...?
+1/7 @Good catch. I did put some in.
+1/8 @That cheese... It really... took me back...! Ugh, sniff...
+1/9 @Whoa! Please don't cry!
+1/10 I-if you liked it that much, I'll make it again. If you liked the cheese, I'll make cheese soup next time.
+1/11 I really do think... you're my big brother, @Ludger@.
+1/12 Because you can make soup that makes me feel so nostalgic.
+1/13 ...I don't think I'm used to being called "big brother."
+1/14 If anything, I think I used to call someone else that...
+1/15 But it does make me happy to know my cooking brings back memories for someone.
+1/16 I know! I'm on cooking duty today. How about I make cheese soup when we get back?
+1/17 @Yes! I'll help!
+2/3 ...
+2/4 @What's wrong, @Luca@? Feeling sick?
+2/5 Ever since you made me that cheese soup, @Ludger@... I've been thinking.
+2/6 @..."Something wasn't quite right," huh?
+2/7 @Huh...?
+2/8 It wasn't the cheese soup you had in mind, was it?
+2/9 @...! How did you...?!
+2/10 I could tell by your face when you ate it.
+2/11 You definitely love cheese soup, @Luca@. And I bet there's a reason it takes you back.
+2/12 But the cheese soup you love, @Luca@, the one tied to your memories, isn't mine.
+2/13 Even with the same dish, I think it turns out a bit different for every cook.
+2/15 So I don't think I'm your brother, @Luca@...
+2/16 ...You're right. I'm sorry, @Ludger@. I got the wrong idea and made such a fuss...
+2/17 It's fine. But someday I'd like to learn to make the cheese soup you remember, @Luca@.
+2/18 You're so kind, @Ludger@. I wish you really were my brother.
+2/19 After all that, if we get home and I really am your brother, @Luca@, you'll probably be mad.
+2/20 @Hee hee... Yes. If that happens, may I be mad at you?
+2/21 @Ha ha ha! If you ask permission to get mad, I doubt we'd fight even if we were brothers.
+2/22 @Ha ha! Maybe you're right.

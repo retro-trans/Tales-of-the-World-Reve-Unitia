@@ -1,0 +1,87 @@
+0/22 @Hey, sorry to bother you, but~could you tell me where we are?
+0/23 Well, the thing is...
+0/24 @What's wrong?
+0/25 I don't know either.~I just woke up here.
+0/26 @You too?~What's going on...? Wait, that's odd.
+0/27 Hey, @can you remember~where you were before this?
+0/28 @...@No, I can't.~@What's going on?~I can't remember a thing!
+0/29 Wait... @Whew, I remember my name.~I'm @Lloyd@. @Lloyd Irving@.~@What about you?
+0/30 I'm... @Yeah, I know my name too.~It's @Asbel Lhant@.~...Have we met before?
+0/31 @Hard to say. Why don't we~worry about that later and~take a look around?
+0/32 @Huh? But wait...
+0/33 If we can't remember, @what's the~point of worrying about it now?
+0/34 We remembered our names.~@The rest'll come back to us too.
+0/35 @You might be right...~Wait a second.
+0/36 What is it?
+0/37 I thought I heard something.
+0/38 Really? I don't hear...
+0/39 @...he...lp...
+0/40 @There it is again!~I'm sure of it!
+0/41 @Yeah, I heard it too!~Sounds like trouble!
+0/42 @This way!
+1/1 @H-help! Somebody! Anybody!
+1/3 There! That's who's calling!
+1/4 Monsters are attacking!~Let's help!
+1/5 Right!
+2/1 @...@
+2/2 @What's wrong?
+2/3 Well, we rushed right in, but...~do we even know how to fight?
+2/4 @Uh... Now that you mention it,~I'm not so sure.
+2/5 But I bet @we'll be fine!
+2/6 @Huh?
+2/7 @Look, we've got swords, right?~We must've fought before.~Let's do this!
+2/8 @That's a bit of a leap...~@But you're right. There's no~time to hesitate. Let's go!
+3/1 Looks like we can do it after all.
+3/2 @See? Told you!
+4/1 Wait, @whoa! More of them!
+4/2 @@!!@
+4/3 You know, I think I'm getting~the hang of this.~@Let's wipe 'em out!
+4/5 @H-hey, @Lloyd@!
+5/1 @All right!
+5/2 @@Lloyd@, look out!
+6/1 @Damn it! There's more?!
+6/2 @I think these are the last ones.~Let's finish them off in one go!
+7/1 @Whew! Looks like we made it.
+7/2 ...What's this feeling?~I feel like I could've done better.~It's really bugging me.
+7/3 I think you're right, @Lloyd@.~We probably have fought before.
+7/4 Our bodies remember, but our~minds have forgotten. Maybe~that's why it feels so strange.
+7/5 Man, that's frustrating.
+7/6 @Oh well. If we keep at it,~it'll come back to us!
+7/7 ...@I hope so.
+8/3 @Are you all right?
+8/4 @Hah... hah... hah...~Um, uh... @Th-thank you so much...
+8/5 You don't seem hurt.~I'm @Asbel@, @and this is @Lloyd@.
+8/6 Nice to meet you!~@What's your name?
+8/7 @Y-yes! Um, I'm @Tern@!~@Tern@ of the Rufres.~Oh, the Rufres are my people...
+8/8 @Oh, right! I've been looking~for you!
+8/10 For us?
+8/11 @Yes! You're the Awakened~Dreamers, aren't you?
+8/12 The... Awakened...
+8/13 Dreamers...?
+8/14 @Huh? Um, a-aren't you?
+8/15 Well, how would we even know?
+8/16 @Right?
+8/17 @B-but you look just like humans!
+8/18 The thing is, for some reason~we can't remember anything~except our names.
+8/19 @@!!@
+8/20 We weren't even sure we knew~how to use our swords at first.~We managed once we tried, though.
+8/21 We both woke up in this forest.~We don't even know where we are.~@If you know, could you tell us?
+8/22 You don't... remember@...?!~@Oh no...
+8/23 Did the ritual go wrong?~Or was it the @Vules@...?
+8/24 @@Tern@?
+8/25 @Huh?! Oh, s-sorry!~Um, well, @this is @Revalia@.
+8/26 @To put it simply,~it's a dream world!
+8/27 @A dream world? With monsters~like the ones we just fought?
+8/28 Oh, um, I didn't mean it like~that. I meant the dreams you~have when you're asleep...
+8/30 @...@
+8/31 @U-um...
+8/33 @...@
+8/34 @W-why don't we go somewhere~safer first?
+8/35 @Our Rufres town is just ahead.~I'll tell you more there...
+8/36 @Good point. If we stay here,~we might get attacked again.
+8/37 @This way!
+8/40 @Hey, wait!
+8/41 ...He's sure in a hurry.~@Uh, @Asbel@?
+8/42 ...Is this a dream? Could that~have something to do with our~missing memories?
+8/43 We can ask when we get to town,~right? @Let's follow him for now.
+8/44 @Yeah... You're right.

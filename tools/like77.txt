@@ -1,0 +1,33 @@
+0/0 @Jude@, @how's it going over there?
+0/2 @All done! I've treated everyone on this side. They should be fine now.
+0/3 @Thank goodness... Everyone's so reckless, I can't keep up with the healing on my own...
+0/4 I know. I'm glad nobody was seriously hurt, though.
+0/5 You're amazing. You're a skilled martial artist and you can heal, too... It's good to have you here.
+0/6 @Th-Thank you... Don't push yourself too hard, either, Miss @Cheria@.
+0/7 @Do I seem that reckless to you?
+0/8 Huh? @N-No! @I didn't mean...
+0/9 @I'm kidding. And just @Cheria@ is fine. No need to be formal.
+0/10 Oh, @yes, ma'am... I mean... yeah. @Glad we're in this together, @Cheria@.
+0/11 @Me too!
+1/1 @Cheria@, where did you study medicine?
+1/2 I can't remember a thing about it...
+1/3 I think it happened suddenly, though. Like I knew it before I realized it... @How about you?
+1/4 Actually, I'm not sure, either... I think there was a reason for it...
+1/5 I see... I hope you remember what that reason was.
+1/6 Even if I can't remember why, I can still use this power to help everyone... That's enough for now.
+1/7 You're already a big help. Let's both stay on our toes. @I'm counting on you.
+1/8 @...!@ @Yes, ma'am! I'll do my best!
+1/9 ...Come on. What did I say?
+1/10 Huh? Oh, right...
+1/11 @Yeah, I'll do my best... Is that better?
+1/12 @Very good!
+2/1 That was a close call the other day... I'm glad it wasn't a serious injury...
+2/2 Yes... The @Vules@ keep getting stronger. We may see more injuries from now on...
+2/3 You were incredible, @Jude@. You kept your cool and treated the wound in all that chaos...
+2/4 One moment's hesitation and the @Vules@ could've gotten you, too... What concentration!
+2/5 Not really. I was at my limit, too... All I could think was that I had to do something...
+2/6 It's no easy feat to keep moving to protect everyone while treating a wound in circumstances like that.
+2/7 You're going to make a fine doctor, @Jude@.
+2/8 ...A doctor, huh? @@@Could I really be one...?
+2/9 @Of course. You, @Jude@? @Without a doubt.
+2/10 ...@Yeah! Thanks, @Cheria@!

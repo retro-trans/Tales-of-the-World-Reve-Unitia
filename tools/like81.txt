@@ -1,0 +1,43 @@
+0/1 @...@
+0/2 ...What is it, @Lloyd@? Did you need something?
+0/3 @Don't you get cold in that outfit with your stomach hanging out?
+0/4 @This? I'm quite fond of it.
+0/5 I don't remember who, but someone had it made for me.
+0/6 @I'm not talking about your clothes! ...Well, they're part of it, but your stomach! It's all bare...
+0/7 Hmm... So you're interested in my appearance.
+0/8 @N-No, I'm not!
+0/9 @...?@
+1/1 @...@
+1/2 ...What is it, @Lloyd@? Are you really that interested in my appearance?
+1/3 @I-I told you, no!
+1/4 @...Look, you can mess up your stomach if you leave it bare, right?
+1/5 ...Mess up... my stomach?
+1/6 @Yeah. If you leave it bare when you sleep--
+1/7 @You can break a stomach?! Is yours made of porcelain?!
+1/8 @Huh?! N-No, I mean... It's a figure of speech!
+1/9 ...Jeez, you really throw me off.
+1/10 Throw you off? ...I see. You're feeling so off that your stomach is messed up.
+1/11 @I KEEP TELLING YOU!!
+1/12 Am I wrong? Your body's quite complicated...
+2/2 @Hey, @Milla@! ...@Here, this is for you.
+2/5 What's this? ...Cloth?
+2/6 I had some fabric left over.
+2/7 Thought you could wrap it around your stomach if you get cold.
+2/8 @Lloyd@...!
+2/9 @Hehe... No need to thank me.
+2/10 @Lloyd@... Is this what they call a loincloth?
+2/11 @Huh?!
+2/12 @I've read about it! Among the types of thin cloth humans wear, there's one called a loincloth.
+2/13 @N-No, that's...
+2/14 @So this is one, @Lloyd@! But... if I recall, you wrap a loincloth around your gro--
+2/15 @Hold it! No, no! Absolutely not!
+2/16 @That's a belly warmer, not a loincloth!
+2/17 Belly warmer...? Hmm, I believe the entry on belly warmers was next to the one on loincloths.
+2/18 It seems I was mistaken. @I apologize.
+2/19 @What the heck kind of books do you read?!
+2/21 Argh, just give it back! @What kind of guy gives you a loincloth as a present?!
+2/22 Really? I've never worn a loincloth or a belly warmer.
+2/23 I was curious about them...
+2/24 ...Jeez, why's this so complicated?
+2/25 But once you can tell a loincloth from a belly warmer, I'll give you one for real.
+2/26 @Oh, really? Very well, I'll look forward to it.

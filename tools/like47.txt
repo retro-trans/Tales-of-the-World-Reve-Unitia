@@ -1,0 +1,53 @@
+0/2 @...@
+0/3 Hmm?
+0/4 What? You've been staring for a while now... Want something from me?
+0/5 Oh... N-No. It's nothing.
+0/6 Nothing...? @Hehe! You're ten million years too early @to hide anything from me!
+0/7 @I've been keeping a close eye on where you're looking! ...@It's my clothes, right?
+0/8 @...!@
+0/9 @What, what? Caught your eye, did it? The great @Harold@'s @fabulous outfit!
+0/10 Y-Yes... It's all frilly and fluffy and... cute.
+0/11 @Right? Your outfit's got a real no-nonsense look, too. @It suits you.
+0/13 @But I think you'd look even better in something a little... brighter. Flashier, even!
+0/14 @F-Flashy clothes...?! @I-I couldn't wear something like that...!
+0/15 @Don't be shy! Leave it to the great @Harold@!
+1/2 @@Teeear@! I brought you some new clothes!
+1/3 @H-@Harold@! I told you the other day, I-I have no intention of wearing your clothes...!
+1/4 Hehehe! Running away 'cause you're embarrassed? You're nothing like you look!
+1/5 @I-I'm not embarrassed...! Anyway, I'm not wearing them.
+1/6 Oh, too bad. @But today's different! Actually, I'm done trying to dress you up.
+1/7 @Instead, I want you to bring out more of that flashy side yourself!
+1/8 Flashy...?
+1/9 @Yep! Time for vocal exercises! Repeat after me!
+1/10 @What?! H-How did we get to vocal exercises?
+1/11 I told you! What you're missing is @flair! In other words, @you need to assert yourself!
+1/12 So sing! Now! ...@Ready, @@@@go!
+1/13 ...Huh? ...@Whaaat?!
+1/14 @Fly, @fly, @little rocket! Spray that fuel and @light those flames!
+1/15 @F-Fly, fly... little rocket... Light those flames...
+1/16 @Too quiet! From the top! @Ready, @go!!
+1/17 @(P-Please, make it stop...!)@
+2/2 @Tear@, what'll we do today? @How about some vocal exercises?
+2/3 No, thank you.
+2/4 @Oh, really? Too bad.
+2/5 Oh, well. Can't be helped. I'll do you a favor @and @give @up!
+2/6 After all that pestering, why the sudden change? ...What are you plotting?
+2/7 @Well, I thought it'd be fun if you went all flashy. I figured the guys, especially, @would love it!
+2/8 The guys...?
+2/9 But in the end, you're you.
+2/10 @I simulated a flashy you yesterday, and that "you" turned out to be someone else entirely!
+2/11 You ran a simulation? Of me? How?!
+2/12 Hmm? Wanna know? ...Hehe, @it's a secret! Oh, right, there's more. Listen.
+2/13 ...@So I thought about it the other way around.
+2/14 The other way?
+2/15 Say I became all cool and collected like you. Obviously, I wouldn't be me anymore, right?
+2/16 A @Harold@ like me... You're right. I can't picture it.
+2/17 A "you" who isn't you would be boring. So I did you the favor of giving up.
+2/18 I see. That's just like you.
+2/19 Oh, but if you really, REALLY want to change, I'd be happy to help!
+2/20 @By any means necessary!
+2/21 I'll pass. I never asked you to in the first place.
+2/22 @Hehe, I knew you'd say that!
+2/23 Don't ever change, @Tear@.
+2/24 Hehe... You either, @Harold@.
+2/25 @Obviously!

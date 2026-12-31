@@ -1,0 +1,1766 @@
+{
+ "ActionMenuInfo": {
+  "candidates": 6,
+  "inserted": 6,
+  "remaining": 0,
+  "next": null
+ },
+ "AIType": {
+  "candidates": 21,
+  "inserted": 21,
+  "remaining": 0,
+  "next": null
+ },
+ "ArenaMenuInfo": {
+  "candidates": 1,
+  "inserted": 1,
+  "remaining": 0,
+  "next": null
+ },
+ "ArenaMissionInfo": {
+  "candidates": 165,
+  "inserted": 165,
+  "remaining": 0,
+  "next": null
+ },
+ "ArenaPlacement": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "ArenaRewardData": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "ArtsData": {
+  "candidates": 829,
+  "inserted": 829,
+  "remaining": 0,
+  "next": null
+ },
+ "BaseMapInfo": {
+  "candidates": 24,
+  "inserted": 24,
+  "remaining": 0,
+  "next": null
+ },
+ "BattleBookData": {
+  "candidates": 60,
+  "inserted": 60,
+  "remaining": 0,
+  "next": null
+ },
+ "BattleEvent": {
+  "candidates": 555,
+  "inserted": 0,
+  "remaining": 555,
+  "next": "BattleEvent/1/0/0"
+ },
+ "BattleItem": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "BattleWinLose": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "Battle_Debug": {
+  "candidates": 7,
+  "inserted": 7,
+  "remaining": 0,
+  "next": null
+ },
+ "BossArtsData": {
+  "candidates": 63,
+  "inserted": 63,
+  "remaining": 0,
+  "next": null
+ },
+ "BossData": {
+  "candidates": 63,
+  "inserted": 63,
+  "remaining": 0,
+  "next": null
+ },
+ "BustupParam_Boss": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "BustupParam_Enemy": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "BustupParam_Player": {
+  "candidates": 48,
+  "inserted": 48,
+  "remaining": 0,
+  "next": null
+ },
+ "CharaArtsData": {
+  "candidates": 45,
+  "inserted": 45,
+  "remaining": 0,
+  "next": null
+ },
+ "CharacterData": {
+  "candidates": 45,
+  "inserted": 45,
+  "remaining": 0,
+  "next": null
+ },
+ "CharacterPlacement": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "CharaFirstPlacement": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "CharaSkillInitData": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "CharaSkillMasterData": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "CharaVoice": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "CharaVoiceCall": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "DLCBuyInfo": {
+  "candidates": 9,
+  "inserted": 9,
+  "remaining": 0,
+  "next": null
+ },
+ "DLCContent": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "DLCLoadInfo": {
+  "candidates": 1,
+  "inserted": 1,
+  "remaining": 0,
+  "next": null
+ },
+ "DLCMenuInfo": {
+  "candidates": 7,
+  "inserted": 7,
+  "remaining": 0,
+  "next": null
+ },
+ "DLCNonInfo": {
+  "candidates": 1,
+  "inserted": 1,
+  "remaining": 0,
+  "next": null
+ },
+ "DLCSystemInfo": {
+  "candidates": 7,
+  "inserted": 7,
+  "remaining": 0,
+  "next": null
+ },
+ "Effect": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "EffectSpecialArts": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "EffectSystem": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "EnemyArtsData": {
+  "candidates": 144,
+  "inserted": 144,
+  "remaining": 0,
+  "next": null
+ },
+ "EnemyData": {
+  "candidates": 144,
+  "inserted": 144,
+  "remaining": 0,
+  "next": null
+ },
+ "EnemyFreePlacement": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "EnemyPlacement": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "EnemyReinforce": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "EntryConfirmInfo": {
+  "candidates": 2,
+  "inserted": 2,
+  "remaining": 0,
+  "next": null
+ },
+ "EntryMenuInfo": {
+  "candidates": 3,
+  "inserted": 3,
+  "remaining": 0,
+  "next": null
+ },
+ "EquipData": {
+  "candidates": 63,
+  "inserted": 63,
+  "remaining": 0,
+  "next": null
+ },
+ "EquipMenuInfo": {
+  "candidates": 2,
+  "inserted": 2,
+  "remaining": 0,
+  "next": null
+ },
+ "ExMessage": {
+  "candidates": 2,
+  "inserted": 2,
+  "remaining": 0,
+  "next": null
+ },
+ "FixedColor": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "GaldClearArena": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "GaldClearFree": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "GaldClearStory": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "GameOverInfo": {
+  "candidates": 1,
+  "inserted": 1,
+  "remaining": 0,
+  "next": null
+ },
+ "GradeItem": {
+  "candidates": 36,
+  "inserted": 36,
+  "remaining": 0,
+  "next": null
+ },
+ "GradeItemContent": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "GradeShopInfo": {
+  "candidates": 1,
+  "inserted": 1,
+  "remaining": 0,
+  "next": null
+ },
+ "HelpBarInfo": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "HelpBarMessage": {
+  "candidates": 6,
+  "inserted": 6,
+  "remaining": 0,
+  "next": null
+ },
+ "InnInfo": {
+  "candidates": 12,
+  "inserted": 12,
+  "remaining": 0,
+  "next": null
+ },
+ "ItemData": {
+  "candidates": 254,
+  "inserted": 254,
+  "remaining": 0,
+  "next": null
+ },
+ "ItemMenuInfo": {
+  "candidates": 2,
+  "inserted": 2,
+  "remaining": 0,
+  "next": null
+ },
+ "LikeLvParam": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "LikeTextTable": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "LikeUp": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "MapData": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "MapFreeInfo": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "MemoryHouseInfo": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "MenuTutorialWindow": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "OptionInfo": {
+  "candidates": 13,
+  "inserted": 13,
+  "remaining": 0,
+  "next": null
+ },
+ "RecordInfo": {
+  "candidates": 11,
+  "inserted": 11,
+  "remaining": 0,
+  "next": null
+ },
+ "ResultInfo": {
+  "candidates": 1,
+  "inserted": 1,
+  "remaining": 0,
+  "next": null
+ },
+ "Sample": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "SaveID": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_ExText0101": {
+  "candidates": 140,
+  "inserted": 133,
+  "remaining": 8,
+  "next": "sc_ExText0101/0/39/1"
+ },
+ "sc_ExText0102": {
+  "candidates": 288,
+  "inserted": 282,
+  "remaining": 10,
+  "next": "sc_ExText0102/0/7/1"
+ },
+ "sc_ExText0103": {
+  "candidates": 334,
+  "inserted": 320,
+  "remaining": 21,
+  "next": "sc_ExText0103/0/90/1"
+ },
+ "sc_ExText0104": {
+  "candidates": 307,
+  "inserted": 295,
+  "remaining": 18,
+  "next": "sc_ExText0104/0/17/1"
+ },
+ "sc_ExText0105": {
+  "candidates": 372,
+  "inserted": 352,
+  "remaining": 29,
+  "next": "sc_ExText0105/0/16/1"
+ },
+ "sc_ExText0106": {
+  "candidates": 422,
+  "inserted": 390,
+  "remaining": 36,
+  "next": "sc_ExText0106/0/5/1"
+ },
+ "sc_ExText0107": {
+  "candidates": 152,
+  "inserted": 139,
+  "remaining": 15,
+  "next": "sc_ExText0107/0/0/1"
+ },
+ "sc_ExText0108": {
+  "candidates": 146,
+  "inserted": 92,
+  "remaining": 54,
+  "next": "sc_ExText0108/0/0/1"
+ },
+ "sc_ExText0109": {
+  "candidates": 126,
+  "inserted": 110,
+  "remaining": 19,
+  "next": "sc_ExText0109/0/0/1"
+ },
+ "sc_LikeText_1": {
+  "candidates": 47,
+  "inserted": 49,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_10": {
+  "candidates": 34,
+  "inserted": 35,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_101": {
+  "candidates": 68,
+  "inserted": 69,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_102": {
+  "candidates": 35,
+  "inserted": 36,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_103": {
+  "candidates": 40,
+  "inserted": 40,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_104": {
+  "candidates": 42,
+  "inserted": 40,
+  "remaining": 2,
+  "next": "sc_LikeText_104/0/19/1"
+ },
+ "sc_LikeText_105": {
+  "candidates": 31,
+  "inserted": 31,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_106": {
+  "candidates": 37,
+  "inserted": 37,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_107": {
+  "candidates": 46,
+  "inserted": 46,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_108": {
+  "candidates": 38,
+  "inserted": 41,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_109": {
+  "candidates": 40,
+  "inserted": 40,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_11": {
+  "candidates": 46,
+  "inserted": 50,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_110": {
+  "candidates": 35,
+  "inserted": 35,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_111": {
+  "candidates": 47,
+  "inserted": 47,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_112": {
+  "candidates": 41,
+  "inserted": 42,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_113": {
+  "candidates": 33,
+  "inserted": 33,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_114": {
+  "candidates": 45,
+  "inserted": 45,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_115": {
+  "candidates": 32,
+  "inserted": 32,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_116": {
+  "candidates": 45,
+  "inserted": 50,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_117": {
+  "candidates": 53,
+  "inserted": 53,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_118": {
+  "candidates": 38,
+  "inserted": 38,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_119": {
+  "candidates": 43,
+  "inserted": 43,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_12": {
+  "candidates": 39,
+  "inserted": 39,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_120": {
+  "candidates": 44,
+  "inserted": 45,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_121": {
+  "candidates": 58,
+  "inserted": 59,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_122": {
+  "candidates": 46,
+  "inserted": 48,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_123": {
+  "candidates": 52,
+  "inserted": 52,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_124": {
+  "candidates": 43,
+  "inserted": 47,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_125": {
+  "candidates": 47,
+  "inserted": 47,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_126": {
+  "candidates": 35,
+  "inserted": 35,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_127": {
+  "candidates": 38,
+  "inserted": 38,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_128": {
+  "candidates": 51,
+  "inserted": 51,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_129": {
+  "candidates": 36,
+  "inserted": 36,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_13": {
+  "candidates": 45,
+  "inserted": 47,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_130": {
+  "candidates": 34,
+  "inserted": 34,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_131": {
+  "candidates": 34,
+  "inserted": 34,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_132": {
+  "candidates": 62,
+  "inserted": 63,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_133": {
+  "candidates": 49,
+  "inserted": 51,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_134": {
+  "candidates": 35,
+  "inserted": 36,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_135": {
+  "candidates": 49,
+  "inserted": 50,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_136": {
+  "candidates": 29,
+  "inserted": 29,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_137": {
+  "candidates": 28,
+  "inserted": 28,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_138": {
+  "candidates": 45,
+  "inserted": 46,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_139": {
+  "candidates": 32,
+  "inserted": 32,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_14": {
+  "candidates": 41,
+  "inserted": 43,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_140": {
+  "candidates": 35,
+  "inserted": 35,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_141": {
+  "candidates": 47,
+  "inserted": 47,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_142": {
+  "candidates": 49,
+  "inserted": 50,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_143": {
+  "candidates": 44,
+  "inserted": 45,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_144": {
+  "candidates": 54,
+  "inserted": 54,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_145": {
+  "candidates": 31,
+  "inserted": 31,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_146": {
+  "candidates": 41,
+  "inserted": 42,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_147": {
+  "candidates": 38,
+  "inserted": 38,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_148": {
+  "candidates": 29,
+  "inserted": 29,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_149": {
+  "candidates": 41,
+  "inserted": 41,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_15": {
+  "candidates": 51,
+  "inserted": 51,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_150": {
+  "candidates": 42,
+  "inserted": 43,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_151": {
+  "candidates": 47,
+  "inserted": 52,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_152": {
+  "candidates": 51,
+  "inserted": 51,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_16": {
+  "candidates": 34,
+  "inserted": 52,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_17": {
+  "candidates": 47,
+  "inserted": 47,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_18": {
+  "candidates": 45,
+  "inserted": 45,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_19": {
+  "candidates": 37,
+  "inserted": 38,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_2": {
+  "candidates": 50,
+  "inserted": 52,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_20": {
+  "candidates": 51,
+  "inserted": 54,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_21": {
+  "candidates": 42,
+  "inserted": 45,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_22": {
+  "candidates": 27,
+  "inserted": 27,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_23": {
+  "candidates": 52,
+  "inserted": 54,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_24": {
+  "candidates": 35,
+  "inserted": 37,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_25": {
+  "candidates": 49,
+  "inserted": 51,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_26": {
+  "candidates": 36,
+  "inserted": 38,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_27": {
+  "candidates": 40,
+  "inserted": 40,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_28": {
+  "candidates": 45,
+  "inserted": 45,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_29": {
+  "candidates": 37,
+  "inserted": 40,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_3": {
+  "candidates": 36,
+  "inserted": 37,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_30": {
+  "candidates": 37,
+  "inserted": 37,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_31": {
+  "candidates": 43,
+  "inserted": 43,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_32": {
+  "candidates": 38,
+  "inserted": 38,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_33": {
+  "candidates": 38,
+  "inserted": 39,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_34": {
+  "candidates": 48,
+  "inserted": 55,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_35": {
+  "candidates": 50,
+  "inserted": 51,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_36": {
+  "candidates": 49,
+  "inserted": 52,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_37": {
+  "candidates": 65,
+  "inserted": 65,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_38": {
+  "candidates": 42,
+  "inserted": 46,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_39": {
+  "candidates": 45,
+  "inserted": 45,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_4": {
+  "candidates": 42,
+  "inserted": 43,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_40": {
+  "candidates": 44,
+  "inserted": 46,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_41": {
+  "candidates": 54,
+  "inserted": 61,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_42": {
+  "candidates": 37,
+  "inserted": 38,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_43": {
+  "candidates": 42,
+  "inserted": 42,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_44": {
+  "candidates": 41,
+  "inserted": 41,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_45": {
+  "candidates": 41,
+  "inserted": 43,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_46": {
+  "candidates": 47,
+  "inserted": 50,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_47": {
+  "candidates": 52,
+  "inserted": 53,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_48": {
+  "candidates": 52,
+  "inserted": 58,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_49": {
+  "candidates": 48,
+  "inserted": 50,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_5": {
+  "candidates": 53,
+  "inserted": 58,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_50": {
+  "candidates": 33,
+  "inserted": 35,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_51": {
+  "candidates": 41,
+  "inserted": 46,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_52": {
+  "candidates": 44,
+  "inserted": 44,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_53": {
+  "candidates": 45,
+  "inserted": 53,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_54": {
+  "candidates": 52,
+  "inserted": 52,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_55": {
+  "candidates": 34,
+  "inserted": 45,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_56": {
+  "candidates": 38,
+  "inserted": 42,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_57": {
+  "candidates": 51,
+  "inserted": 56,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_58": {
+  "candidates": 40,
+  "inserted": 41,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_59": {
+  "candidates": 59,
+  "inserted": 56,
+  "remaining": 3,
+  "next": "sc_LikeText_59/0/0/0"
+ },
+ "sc_LikeText_6": {
+  "candidates": 43,
+  "inserted": 43,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_60": {
+  "candidates": 48,
+  "inserted": 45,
+  "remaining": 3,
+  "next": "sc_LikeText_60/0/0/0"
+ },
+ "sc_LikeText_61": {
+  "candidates": 35,
+  "inserted": 32,
+  "remaining": 3,
+  "next": "sc_LikeText_61/0/0/0"
+ },
+ "sc_LikeText_62": {
+  "candidates": 50,
+  "inserted": 48,
+  "remaining": 3,
+  "next": "sc_LikeText_62/0/0/0"
+ },
+ "sc_LikeText_63": {
+  "candidates": 58,
+  "inserted": 58,
+  "remaining": 3,
+  "next": "sc_LikeText_63/0/0/0"
+ },
+ "sc_LikeText_64": {
+  "candidates": 41,
+  "inserted": 41,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_65": {
+  "candidates": 51,
+  "inserted": 51,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_66": {
+  "candidates": 43,
+  "inserted": 44,
+  "remaining": 3,
+  "next": "sc_LikeText_66/0/0/0"
+ },
+ "sc_LikeText_67": {
+  "candidates": 70,
+  "inserted": 79,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_68": {
+  "candidates": 42,
+  "inserted": 43,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_69": {
+  "candidates": 57,
+  "inserted": 58,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_7": {
+  "candidates": 51,
+  "inserted": 57,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_70": {
+  "candidates": 48,
+  "inserted": 50,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_71": {
+  "candidates": 46,
+  "inserted": 49,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_72": {
+  "candidates": 39,
+  "inserted": 42,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_73": {
+  "candidates": 47,
+  "inserted": 50,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_74": {
+  "candidates": 41,
+  "inserted": 44,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_75": {
+  "candidates": 40,
+  "inserted": 40,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_76": {
+  "candidates": 36,
+  "inserted": 38,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_77": {
+  "candidates": 33,
+  "inserted": 33,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_78": {
+  "candidates": 35,
+  "inserted": 35,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_79": {
+  "candidates": 57,
+  "inserted": 60,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_8": {
+  "candidates": 53,
+  "inserted": 55,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_80": {
+  "candidates": 47,
+  "inserted": 48,
+  "remaining": 1,
+  "next": "sc_LikeText_80/2/36/2"
+ },
+ "sc_LikeText_81": {
+  "candidates": 40,
+  "inserted": 43,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_82": {
+  "candidates": 39,
+  "inserted": 41,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_83": {
+  "candidates": 41,
+  "inserted": 44,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_84": {
+  "candidates": 65,
+  "inserted": 66,
+  "remaining": 2,
+  "next": "sc_LikeText_84/1/0/0"
+ },
+ "sc_LikeText_85": {
+  "candidates": 37,
+  "inserted": 37,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_86": {
+  "candidates": 37,
+  "inserted": 40,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_87": {
+  "candidates": 51,
+  "inserted": 53,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_88": {
+  "candidates": 40,
+  "inserted": 41,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_89": {
+  "candidates": 51,
+  "inserted": 53,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_9": {
+  "candidates": 36,
+  "inserted": 45,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_90": {
+  "candidates": 43,
+  "inserted": 45,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_91": {
+  "candidates": 48,
+  "inserted": 48,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_92": {
+  "candidates": 38,
+  "inserted": 44,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_93": {
+  "candidates": 49,
+  "inserted": 53,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_94": {
+  "candidates": 54,
+  "inserted": 54,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_LikeText_95": {
+  "candidates": 46,
+  "inserted": 52,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_MainText0101": {
+  "candidates": 95,
+  "inserted": 87,
+  "remaining": 13,
+  "next": "sc_MainText0101/0/0/1"
+ },
+ "sc_MainText0102": {
+  "candidates": 80,
+  "inserted": 84,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_MainText0103": {
+  "candidates": 112,
+  "inserted": 114,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_MainText0104": {
+  "candidates": 112,
+  "inserted": 114,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_MainText0201": {
+  "candidates": 92,
+  "inserted": 94,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_MainText0202": {
+  "candidates": 92,
+  "inserted": 90,
+  "remaining": 4,
+  "next": "sc_MainText0202/0/46/1"
+ },
+ "sc_MainText0203": {
+  "candidates": 70,
+  "inserted": 67,
+  "remaining": 6,
+  "next": "sc_MainText0203/0/2/1"
+ },
+ "sc_MainText0204": {
+  "candidates": 126,
+  "inserted": 124,
+  "remaining": 6,
+  "next": "sc_MainText0204/0/21/1"
+ },
+ "sc_MainText0301": {
+  "candidates": 116,
+  "inserted": 113,
+  "remaining": 5,
+  "next": "sc_MainText0301/0/70/1"
+ },
+ "sc_MainText0302": {
+  "candidates": 71,
+  "inserted": 69,
+  "remaining": 5,
+  "next": "sc_MainText0302/0/39/1"
+ },
+ "sc_MainText0303": {
+  "candidates": 135,
+  "inserted": 131,
+  "remaining": 6,
+  "next": "sc_MainText0303/0/150/1"
+ },
+ "sc_MainText0304": {
+  "candidates": 142,
+  "inserted": 136,
+  "remaining": 8,
+  "next": "sc_MainText0304/0/36/1"
+ },
+ "sc_MainText0305": {
+  "candidates": 87,
+  "inserted": 81,
+  "remaining": 12,
+  "next": "sc_MainText0305/0/54/1"
+ },
+ "sc_MainText0306": {
+  "candidates": 64,
+  "inserted": 57,
+  "remaining": 8,
+  "next": "sc_MainText0306/0/11/1"
+ },
+ "sc_MainText0401": {
+  "candidates": 156,
+  "inserted": 147,
+  "remaining": 15,
+  "next": "sc_MainText0401/0/61/1"
+ },
+ "sc_MainText0402": {
+  "candidates": 105,
+  "inserted": 100,
+  "remaining": 8,
+  "next": "sc_MainText0402/0/6/1"
+ },
+ "sc_MainText0403": {
+  "candidates": 113,
+  "inserted": 105,
+  "remaining": 9,
+  "next": "sc_MainText0403/0/12/1"
+ },
+ "sc_MainText0404": {
+  "candidates": 135,
+  "inserted": 130,
+  "remaining": 9,
+  "next": "sc_MainText0404/0/17/1"
+ },
+ "sc_MainText0405": {
+  "candidates": 145,
+  "inserted": 142,
+  "remaining": 7,
+  "next": "sc_MainText0405/0/60/1"
+ },
+ "sc_MainText0406": {
+  "candidates": 152,
+  "inserted": 154,
+  "remaining": 0,
+  "next": null
+ },
+ "sc_MainText0407": {
+  "candidates": 206,
+  "inserted": 154,
+  "remaining": 53,
+  "next": "sc_MainText0407/0/0/1"
+ },
+ "sc_MainText0500": {
+  "candidates": 26,
+  "inserted": 20,
+  "remaining": 8,
+  "next": "sc_MainText0500/0/12/1"
+ },
+ "sc_MainText0501": {
+  "candidates": 60,
+  "inserted": 46,
+  "remaining": 20,
+  "next": "sc_MainText0501/0/0/1"
+ },
+ "sc_MainText0502": {
+  "candidates": 150,
+  "inserted": 121,
+  "remaining": 31,
+  "next": "sc_MainText0502/0/0/1"
+ },
+ "sc_MainText0503": {
+  "candidates": 118,
+  "inserted": 89,
+  "remaining": 29,
+  "next": "sc_MainText0503/0/0/1"
+ },
+ "sc_MainText0504": {
+  "candidates": 135,
+  "inserted": 113,
+  "remaining": 23,
+  "next": "sc_MainText0504/0/0/1"
+ },
+ "sc_MainText0505": {
+  "candidates": 212,
+  "inserted": 194,
+  "remaining": 21,
+  "next": "sc_MainText0505/0/0/1"
+ },
+ "sc_MainText0506": {
+  "candidates": 211,
+  "inserted": 178,
+  "remaining": 47,
+  "next": "sc_MainText0506/0/0/1"
+ },
+ "sc_MainText0507": {
+  "candidates": 111,
+  "inserted": 81,
+  "remaining": 32,
+  "next": "sc_MainText0507/0/0/1"
+ },
+ "sc_MainText0508": {
+  "candidates": 99,
+  "inserted": 78,
+  "remaining": 21,
+  "next": "sc_MainText0508/0/0/1"
+ },
+ "sc_MainText0509": {
+  "candidates": 121,
+  "inserted": 95,
+  "remaining": 31,
+  "next": "sc_MainText0509/0/0/1"
+ },
+ "sc_MainText0510": {
+  "candidates": 185,
+  "inserted": 158,
+  "remaining": 32,
+  "next": "sc_MainText0510/0/20/1"
+ },
+ "sc_MainText0511": {
+  "candidates": 169,
+  "inserted": 137,
+  "remaining": 33,
+  "next": "sc_MainText0511/0/1/0"
+ },
+ "sc_MainText0512": {
+  "candidates": 197,
+  "inserted": 161,
+  "remaining": 39,
+  "next": "sc_MainText0512/0/0/1"
+ },
+ "ShopBuild": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "ShopMessage": {
+  "candidates": 9,
+  "inserted": 9,
+  "remaining": 0,
+  "next": null
+ },
+ "SkillData": {
+  "candidates": 143,
+  "inserted": 143,
+  "remaining": 0,
+  "next": null
+ },
+ "SkillEffect": {
+  "candidates": 70,
+  "inserted": 70,
+  "remaining": 0,
+  "next": null
+ },
+ "SkillLearn": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "SkillMenuInfo": {
+  "candidates": 2,
+  "inserted": 2,
+  "remaining": 0,
+  "next": null
+ },
+ "SoundDef_00": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "SoundDef_01": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "SoundTestM": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "SoundTestV": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "SpecialArtsTiming": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "StaffRoll_ContentsConfig": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "StaffRoll_ContentsLayout": {
+  "candidates": 208,
+  "inserted": 208,
+  "remaining": 0,
+  "next": null
+ },
+ "StaffRoll_StillGraphic_Nacht": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "StaffRoll_StillGraphic_Tern": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "StatusMenuArea": {
+  "candidates": 7,
+  "inserted": 7,
+  "remaining": 0,
+  "next": null
+ },
+ "StatusMenuArts": {
+  "candidates": 4,
+  "inserted": 4,
+  "remaining": 0,
+  "next": null
+ },
+ "StatusMenuParam": {
+  "candidates": 1,
+  "inserted": 1,
+  "remaining": 0,
+  "next": null
+ },
+ "StatusMenuRank": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "StatusParam": {
+  "candidates": 177,
+  "inserted": 177,
+  "remaining": 0,
+  "next": null
+ },
+ "StatusProfile": {
+  "candidates": 352,
+  "inserted": 352,
+  "remaining": 0,
+  "next": null
+ },
+ "StoryMap": {
+  "candidates": 42,
+  "inserted": 42,
+  "remaining": 0,
+  "next": null
+ },
+ "StoryRoadmap": {
+  "candidates": 33,
+  "inserted": 33,
+  "remaining": 0,
+  "next": null
+ },
+ "StorySelectInfo": {
+  "candidates": 6,
+  "inserted": 6,
+  "remaining": 0,
+  "next": null
+ },
+ "SystemMenuInfo": {
+  "candidates": 5,
+  "inserted": 5,
+  "remaining": 0,
+  "next": null
+ },
+ "TalkBG": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "TalkCommand": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "TalkEnv": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "TalkEvent": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "TutorialHelp": {
+  "candidates": 11,
+  "inserted": 11,
+  "remaining": 0,
+  "next": null
+ },
+ "TutorialWindow": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ },
+ "UseItem": {
+  "candidates": 8,
+  "inserted": 8,
+  "remaining": 0,
+  "next": null
+ },
+ "WorldMapInfo": {
+  "candidates": 126,
+  "inserted": 126,
+  "remaining": 0,
+  "next": null
+ },
+ "ZOCType": {
+  "candidates": 0,
+  "inserted": 0,
+  "remaining": 0,
+  "next": null
+ }
+}

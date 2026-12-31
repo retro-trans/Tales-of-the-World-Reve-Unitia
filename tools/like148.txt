@@ -1,0 +1,29 @@
+0/3 @That's done and dusted. Next enemy...
+0/4 @Over here, @Reid@! Let's do this together!
+0/5 @Leave it to me, @Senel@!
+0/7 @Yes! Nice work as always, @Reid@!
+0/8 @You too, @Senel@. Man, we work pretty well together, huh?
+0/9 Yeah. Maybe our lives were surprisingly similar back home.
+0/10 @Maybe...
+0/11 What's wrong? Something bothering you?
+0/12 I dunno... Maybe you'd understand. Doesn't it feel like... something's missing?
+0/13 Missing? You want to fight tougher enemies?
+0/14 Nah, it's not that... Hmm... Even you don't get it, huh...?
+1/3 @Hey, @Senel@! @Senel@, I figured it out!
+1/4 @What's up, @Reid@? Calm down first.
+1/5 @I know what it is! That feeling something's missing!
+1/6 Oh, good for you.
+1/7 @They disappear!
+1/8 @...Huh?
+1/9 @Vules@ disappear when you beat 'em, right? All that work, and no meat, no hides, nothing useful!
+1/10 @I-I see...
+1/11 You get how frustrating that is, right?! I mean, you wanna eat meat, don't you?
+1/12 @E-eat... @Vules@...?
+2/3 @Damn it, gone again! That wolf-like @Vule@ would've made great jerky!
+2/4 @Reid@, are you so hung up on @Vule@ meat because you're hungry, by any chance?
+2/5 Not really... But I'm always up for a meal!
+2/6 @Okay, if you're that hungry, I'll do something about it.
+2/7 @Really?!
+2/8 Doesn't have to be @Vule@ meat, does it? If bread's okay, I'll bake you some.
+2/9 @Bread! Seriously?! Hurry up! Right now!
+2/10 Okay, okay. ...Though I can't say I'm not curious about your jerky too, @Reid@.

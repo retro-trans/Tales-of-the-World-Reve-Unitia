@@ -1,0 +1,56 @@
+0/2 Hey! You there!
+0/3 Huh? M-Me...? @(Oh no, he looks like a thug... I don't like this.)@
+0/4 @Jump for me a sec.
+0/5 ...Huh? J-Jump?
+0/6 Just jump right there, will ya?!
+0/7 @Y-Yes, sir...!
+0/10 @...
+0/11 ...@Hey, you can jump pretty high.
+0/12 @(Oh... My candy fell out of my jacket when I jumped...)@
+0/13 ...Hmm. You've got some good stuff there.
+0/14 @(@Oh no, already...? I was saving that for my snack today...)@
+0/15 U-Um... This is all I've got on me... You can have it, so please let me go...
+0/16 ...Pfft! @Hahahahaha!
+0/17 @Idiot! That's not what I meant! I don't want that stuff!
+0/18 ...Huh?
+0/19 Well, it was a fun way to kill some time. Let's play again! ...Hahahaha!
+0/21 Huh?@...???@
+1/2 Yo! @I saw that last fight! You use fire spells, huh?
+1/3 Y-Yeah...
+1/4 Must be nice to make fire. I'm more of a lightning guy myself.
+1/5 I see...
+1/6 Fire and lightning... Maybe if we combined our powers, we could make a whole new spell...
+1/7 New spell? How do you mean?
+1/8 ...You know how lightning generates heat where it hits?
+1/9 If I cast a fire spell just as you cast a lightning spell, wouldn't that make it even stronger?
+1/10 Huh... You're pretty smart.
+1/11 Hehe... Not really.
+1/12 Well, let's try it. Aim for that @Vule@. I'll go first.
+1/13 @Okay, got it. I'll time it to match yours.
+1/14 Lightning!
+1/16 Now! Fireball!
+1/18 ...Huh?
+1/19 Well, that's no fun. Nothing happened. ...Huh? Something's off...
+1/21 @...Wh-Whoaaa!@
+1/22 ...Hahaha! Awesome! @It blew up!
+1/23 ...Actually, that's not a pretty sight.
+1/24 U-Ugh... I'm starting to feel sick...
+1/28 H-Hey@... @You okay?
+1/29 @...@
+1/30 Well, I guess it did hit harder. But it's dangerous, so let's scrap that idea.
+1/31 Y-Yeah... Sorry...
+1/33 Hey, I'm not blaming you@... @Aw, man. There he goes.
+2/2 H-Hey...
+2/3 @...@
+2/4 Don't glare at me like that. I was just gonna tease you a little...
+2/5 @...@
+2/6 I never thought it'd turn out like that... I'm really sorry, okay?!
+2/7 @...@
+2/8 ...Come on, forgive me already. We're pals, right?
+2/9 @...@"Pals"? You mean friends?
+2/10 Yeah! You and me, @Luca@, we've been pals for ages, right?
+2/11 @(Friends, huh...? And that's the first time @Spada@'s called me by my name.)@
+2/12 ...So friends are people who do awful things to you. Is that really what you think?
+2/13 @Hey, I'm saying I'm sorry! @I won't do it again!
+2/14 @Okay! Next time, I'll really get mad, you know? ...Let's stay friends, @Spada@.
+2/15 @Yeah! You got it, @Luca@!

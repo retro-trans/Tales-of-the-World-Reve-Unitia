@@ -1,0 +1,43 @@
+0/2 @......@
+0/3 Oh, what's the matter? Am I really that fascinating?
+0/4 @Wh-No! It's not like I was thinking @how big they are or anything!
+0/5 ...I won't ask what's big, but you're very honest with yourself, aren't you?
+0/6 I said @that's not it!
+0/7 I'm curious about @that blue thing hanging off the back of your head. Is it a hair ornament?
+0/8 You think it's an ornament? Hehe, so you are interested in me. ...Do you want to know that badly?
+0/9 @I-I told you I didn't mean it like that! @Aargh! Forget it!@
+0/10 Oh, dear. Did I upset him?
+1/2 ...@Uh, @Judith@. Tell me about that thing on your head after all. It's keeping me up at night...
+1/3 You've been agonizing over it that much? How cute.
+1/4 @Sh-Shut up... So what is @that thing? Comes off, right? @Got any other colors?
+1/5 Sorry to disappoint you, but it doesn't come off, and I don't have any other colors.
+1/6 Huh? Then what is it?
+1/7 Well, let's see. I think it's been there since I was born.
+1/8 Huh... Bet washing your hair's a real pain.
+1/9 Oh, not really. It's very supple, just like hair.
+1/10 @Huh. Weird. Well, I get that it's not an ornament, at least.
+1/11 Are you interested in accessories?
+1/12 @Sure am! I mean, I'm pretty stylish, right? Better taste than the rest of these guys, anyway.
+1/13 Yes, that's true. They suit you very well.
+1/14 @Right? Right?
+1/15 Those ears of yours without points.
+1/16 @You bet!
+1/17 <LIPSTOP>...@Hm? Ears? @What?! My ears?!
+2/2 @Spada@, that hat of yours suits you very well.
+2/3 @Oh, you noticed?! @Looks good, right? It's a favorite of mine.
+2/4 A flat hat's rather unusual. I've hardly ever seen one.
+2/5 The trick with a hat like this is to tilt it a little @and wear it high, like so.
+2/6 @Hey, I know! If you're that interested, wanna try it on?
+2/7 I think... I'll pass. I don't think it would suit me.
+2/9 C'mon, it's fine. Just try it on for a sec! Please?
+2/10 @...@
+2/13 @@Pfft, bwahaha! Ahahahahaha!!
+2/14 @Th-The flat hat's all puffed up! Looks like something else entirely!!
+2/15 Well, with hair like yours, what else could happen?! @Ahahaha!!
+2/17 I'm glad you enjoyed it. Now, if I could have a word with you?
+2/21 Huh? Oh, sorr-- @Yow! Ow, ow, ow! @F-Forgive me! Gyaaaaaah!
+2/24 @Judith@, I swear I'll never do it again!
+2/25 Hehe. I like a quick learner. But isn't there something you should say first?
+2/26 Yes, ma'am... @I-I'm sorry...
+2/27 Then for your punishment, you can go fight some @Vules@, all right?
+2/28 ...R-@Right!!

@@ -1,0 +1,58 @@
+0/0 @......@
+0/2 @@Yuri@, what's wrong? You've had that frozen look on your face for some time.
+0/3 ...Who made lunch today?
+0/4 @Oh! That was me. Well? I'm especially proud of today's effort!
+0/5 @Come over here a sec. We need to talk.
+0/6 @Yes? What is it?
+0/7 ...@How do you get a sandwich to look like this?
+0/8 @Whatever do you mean?
+0/9 @I'm just kinda curious what you did to end up with this.
+0/10 @Hehe... Very well! If you insist, I'll share my secret recipe @in every last detail!
+0/15 @--@@And that's what I did at the very end.
+0/16 ...@I see. Guess there's one in every world.
+0/17 @Hm? What are you talking about?
+0/18 @Oh, nothing.
+0/19 Okay. @@Natalia@, right? Next time, we're making sandwiches again.
+0/20 @My! You'd like to eat my cooking again?!
+0/21 @I didn't say eat. I said make.
+0/22 M-Make@...?@
+0/23 @Yeah. Make.
+1/0 @Hey, that pot's boiling over.
+1/1 @Y-Yes! First I'll turn off the heat... Now to peel the egg... @Eek, hot! This egg is far too hot!
+1/2 Well, yeah. You just boiled it.
+1/3 @Oh! I must slice the tomato, too!
+1/4 @...Really! It simply won't cut! Oh!
+1/5 ...What good's squashing it gonna do?
+1/6 @Oh, my! @The b-bread... It's as dry as a bone!
+1/7 Yeah, it's been sitting out a good long while.
+1/8 @Now, what other vegetable goes in the sandwich@...?@
+1/9 @Was it daikon?
+1/10 @(...Why daikon?)@
+1/15 --@It's ready, @Yuri@! How does it taste?
+1/16 @......
+1/17 @......@
+1/18 ...@Well. Better luck next time.
+1/19 @I-It wasn't any good, was it@...?@
+2/1 @Today I'll make it delicious! Just you watch, @@Yuri@!
+2/2 @Yeah, yeah.
+2/3 @Oh, come to think of it, the water should be boiling by now!
+2/5 @First I'll turn off the heat... Then I'll let the boiled egg cool.
+2/6 @Hey, good catch.
+2/7 @And to slice the tomato@...@
+2/8 @Like so!
+2/9 Little uneven, @but pretty good.
+2/10 @The bread dried out last time, so I covered it with a cloth!
+2/11 @Huh. Smart thinking.
+2/12 And the other vegetable is@...@
+2/13 @Daikon, of course!
+2/14 @(Sorry, wrong answer.)@
+2/19 --At last, it's ready...! @@Yuri@, how does it taste@...?!@
+2/20 @......
+2/21 @@......@
+2/22 ...@Hmm, let's see. Way better than last time. Compared to your first try, it's pretty darn good.
+2/23 @R-Really?! I did it! I've finally managed to make a sandwich!
+2/24 @Thank you, @Yuri@!
+2/25 @I didn't do anything. You're the one who put in all that work.
+2/26 ...@Now, if you'd just leave out the daikon, it'd be a whole lot better.
+2/27 @My! Isn't daikon the vegetable of choice for sandwiches?
+2/28 @Hahaha! Looks like you've still got a lot to learn.

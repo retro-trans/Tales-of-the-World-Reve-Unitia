@@ -1,0 +1,295 @@
+0/5 U-um... Everyone...! I can sense people!
+0/6 People... More Awakened Dreamers, then?
+0/7 Y-@yes! I-I think so...
+0/8 The @Vules@ may get to them. We must go at once.
+0/9 @Right! So where are they, @Tern@?
+0/10 O-over there!
+0/13 Huh? Where? Aren't they nearby?
+0/14 No, um, it's coming from that big tree way over there...
+0/15 ...That tree is quite some distance away.
+0/16 You sensed people from that far away?
+0/20 ...It IS far...
+0/22 I-I'm sorry...
+0/23 Oh, that's not what I meant. Don't apologize, @Tern@.
+0/24 @Yeah, you've got nothing to apologize for. ...@All right, guys, let's go!
+0/39 @Hah, hah... Okay, we're at the foot of the tree!
+0/40 ...So where are they, @@Tern@? Nobody's here.
+0/42 Indeed. I can't sense anyone nearby.
+0/44 Um...
+0/45 Let's see...
+0/50 ...Could you have been mistaken?
+0/51 Huh? Oh, n-no, I couldn't have been... I don't think.
+0/56 @Easy there. Don't rush him. Have a little faith in @Tern@.
+0/57 @Guy@...
+0/58 @Oh...!
+0/59 Up there! I can sense them above us!
+0/64 Above us...? You don't mean up in the tree?
+0/65 Y-yes... I'm sorry.
+0/66 @I told you, no need to apologize.
+0/67 Well, in that case, let's climb, everyone! @I'll go first!
+0/78 This is fun. Something about it takes me back...
+0/79 Yeah. ...@Whoa, you okay, @Flynn@? Climbing a tree in that armor can't be easy.
+0/80 It's not as though I can take it off. I'll manage.
+0/86 I'd rather sit this climb out. Maybe it's my age, but my back's been acting up lately.
+0/87 Fine, but the @Vules@ will get you. Go on, up you go.
+0/88 Ah. Of course.
+0/97 Will you two be all right? It looks like quite a climb.
+0/98 @Yes! We'll be fine! ...Let's do our best, @Natalia@!
+0/99 Oh my. @You'll be left behind, @Rubia@.
+0/100 @Y-you're climbing already?! @H-hey, wait for me!
+0/106 @Heave... ho! ...@Whoa! We're way up here! Is this the top?
+0/109 Looks like it. Wow, what a view.
+0/120 ...Phew. That breeze feels great.
+0/121 @Ugh... My hands hurt...
+0/126 That reminds me of a saying, @Lloyd@. Only fools and smoke like to climb so high.
+0/127 @Who're you calling a fool?!
+0/128 @Hey! @I didn't even say anything yet!
+0/136 ...@Shh! Two people up ahead!
+0/137 @Whoa, they're surrounded by @Vules@.
+0/138 In that case, the @Vules@ may have gotten to both of them already...
+0/149 So we'll have to fight again...
+0/150 Hey, isn't something odd?
+0/151 ...@Yeah, it looks like... they're talking.
+0/157 T-talking? Is that even possible...?
+0/158 Quiet. ...Let's see what happens, @Tern@.
+0/159 Y-@yes...
+0/169 ...And then I thought, so many people want this. I have to do my best.
+0/170 ...Yeah.
+0/171 It makes me happy to see everyone happy. So I can't let myself fail.
+0/172 I don't remember what it is, but I know it's something really important.
+0/173 ...I see. You're... amazing.
+0/183 Don't those two seem okay to you?
+0/184 Surrounded by all those @Vules@, yet unaffected...?
+0/191 @...@
+0/192 @What's wrong, @Lloyd@?
+0/193 ...Oh, no, nothing.
+0/194 @Hey, no point sitting around here. And it's rude to eavesdrop. Let's talk to them.
+0/196 ! Don't be rash, @Lloyd@!
+0/208 Hey, you two! It's dangerous there! Come over...
+0/210 @...?!@
+0/211 Ah... No... No, please...! ...Stay away!
+0/218 @!!@
+0/221 No! @Get back, @Lloyd@!
+0/233 O-oh... I knew it... The @Vules@ got to these people too...
+0/234 They seemed to be talking quite normally, but the @Vules@ had them all along...
+0/240 Strange. They didn't seem to be showing any negative emotions.
+0/241 So they're different from the other people we've seen under the @Vules@' influence?
+0/242 @Yeah, maybe. Most people panic, right?
+0/252 ...@Colette@, what's wrong all of a sudden?
+0/253 No! I can't die here! I can't let them kill me!
+0/254 ...@I have to do my best, right to the very end!
+0/255 Huh...? You mean that guy's here to... kill you?
+0/256 @...@
+0/257 No...
+0/259 ...un.
+0/260 What?
+0/261 Run!
+0/262 ...Why? It's dangerous. You have to run too, @Jude@.
+0/263 ...Yeah. Maybe I should. But leave this to me.
+0/264 But...!
+0/265 ...Sorry. I can't just stand by. I get the feeling I'll regret it if I don't let you escape.
+0/266 You've got something you have to do. But... I don't think I've got anything like that.
+0/267 So run. For the sake of whatever it is you have to do.
+0/268 @No! Unless everyone's... Unless everyone's happy, I...
+0/269 ...I'll fight too, @Jude@.
+0/270 @Colette@...
+0/271 It's okay. I can fight too. ...Thanks, @Jude@.
+0/272 Okay. Don't push yourself. If it gets too hard, run.
+0/273 ...Okay.
+0/274 ...Come out! I won't let you kill @Colette@!
+1/4 ...In her eyes, we're assassins, huh?
+1/5 Has this @Colette@ girl spent her life fleeing attempts on it...? How dreadful...
+1/6 Yes. And aside from her, even under the influence of the @Vules@,
+1/7 that boy @Jude@ still puts others first. I think that's amazing.
+1/15 Look! Those @Vules@ around them are on the move!
+1/16 The @Vules@ might be in tune with those two...!
+1/17 ...@Damn it!
+1/18 The @Vules@ had them from the start, @Lloyd@. Let's at least get them back to normal quickly.
+1/19 They both seem so sweet. I feel a little... funny about fighting them.
+1/20 ...Yes, I know...
+1/23 ...Let's go.
+2/4 ...@Ugh! Seriously?!
+2/5 More @Vules@...?!
+2/6 It's cramped up here. If they catch us on both sides we're in trouble. Don't get cut off!
+2/7 @C-cut off...? @Don't say scary stuff like that!
+3/4 @...@
+3/5 Hey, why go to such lengths to protect that girl? Didn't you only just meet her?
+3/6 ...I don't know.
+3/7 Huh?
+3/8 @I don't know! @I don't know anything!
+3/9 What I was trying to do, why I'm even here!
+3/10 That's because you've lost your memories...
+3/11 Maybe I have!
+3/12 But even so, I don't have a goal like @Colette@ does!
+3/13 So I... I at least want to help the people in trouble right in front of me!
+3/14 ...I don't want to lose my way again!
+3/17 ...You're a kind person. Most people under the @Vules@' spell seem to lose sight of who they are.
+3/18 What are you... talking about?
+3/19 ...I don't think I can understand what you're saying. ...Please, just... go home.
+4/3 I have to do it, no matter what. I'm the only one who can, so I have to try my best.
+4/4 Please... Stop.
+4/5 Calm yourself! We didn't come here to harm you!
+4/6 ...I have to be the one to do it. It absolutely has to be me.
+4/7 Because everyone has to be happy. Because I can't afford to fail...!
+4/8 You...
+4/9 But you know, I've forgotten why I had to do it.
+4/10 ...Still, I absolutely can't let anyone kill me.
+4/11 @Of course not! We're not gonna kill you! We're all human, aren't we?!
+4/12 ...Even when we're all human, the fighting just went on and on... It never stopped.
+4/13 ...@Colette@...?
+4/14 So I'm going to end it. @I have to.
+4/15 I don't want to hurt anyone either. So... @please move.
+5/4 @...@
+5/5 We won... huh?
+5/12 ...I'm... sorry, @Colette@. I... lost...
+5/13 ...No, it's okay. Thank you, @Jude@.
+5/23 My heart aches for them... What powerful convictions...
+5/24 @Yeah, just fighting them hurt. I can't watch anymore...! @@Tern@, bring them back to normal!
+5/25 Y... @Yes!
+6/4 Ugh... Huh?
+6/5 ...@Are you okay? Does it hurt anywhere?
+6/6 Um, I think I'm okay. What about you, @Jude@?
+6/7 I'm fine too. Um, what were we doing here?
+6/11 You don't remember?
+6/12 Well, I was here before I knew it. And then I noticed @Jude@ next to me,
+6/13 and we were wondering where we were. After a while, all these monsters showed up around us...
+6/14 Yeah, and I can't remember anything after... Wait a second.
+6/15 ...I can't seem to remember anything before that either.
+6/16 @Oh! You're right!
+6/22 You two certainly take things in stride. I expected more of a reaction.
+6/23 R-@really? Am I weird?
+6/24 Not at all. I think it's quite charming. Adorable, really.
+6/26 Um... I'm afraid I have no idea what's going on.
+6/33 @Yeah. That happens to everyone who comes to this world.
+6/34 ...This world?
+6/35 We'll explain later.
+6/36 Oh... @Okay, thank you.
+6/37 I'm so glad we met people who seem nice, @aren't you, @Jude@?
+6/38 Yeah, I am.
+6/39 And the monsters are gone too. I guess you saved us.
+6/40 I hope we didn't cause you any trouble...
+6/42 Not at all. ...The two of you were really strong.
+6/43 @Huh? Did we fight?
+6/48 @Yes. You were remarkably strong.
+6/49 I'm sorry! We didn't hurt anyone, did we...?
+6/50 @No. That's not what we meant.
+6/55 You two are what I'd call truly strong.
+6/56 @Huh? What do you mean?
+6/57 ...I mean you were kind.
+6/58 @Really? Even though we fought you?
+6/59 @Yeah.
+6/60 ...Let's get back to the Rufres town! @Jude@, @Colette@! You're in the race to the bottom too!
+6/61 @Huh? What? A race? @Why all of a sudden? What about the explanation?
+6/62 That can wait till @later! @Let's go!
+6/67 Well, I shan't lose!
+6/68 @Me neither!
+6/69 @Then I guess I'll be first!
+6/73 Oh yeah, you can fly, huh? You had wings when we fought.
+6/74 @Yeah! I don't really get it, but I can bring them out and put them away whenever I want.
+6/78 I-I have wings too! I can't put mine away, though...
+6/79 @@But we both have wings! Then I'll race this little one. Ready, set, go!
+6/81 Huh? Oh, whoa! Please don't pull me!
+6/86 @Oh, wait! @Meredy@ come too!
+6/94 ...They're good kids. I'm glad we could help.
+6/95 Yeah, so am I.
+6/104 Phew! There... All done.
+6/105 @Jude@, what are you doing?
+6/106 Um... Helping out, I guess. Helping the Rufres here in town.
+6/107 They're so small, and they're carrying all these supplies for the shops. So I thought I'd help.
+6/108 ...Maybe I'm sticking my nose in, but I couldn't just stand by.
+6/109 @Hee hee! I knew it. You know, @Jude@, you really are a nice guy.
+6/110 You think so?
+6/111 @It's like, "Oh no! I just can't leave them like this!"
+6/112 I bet you were a kind person back in your world too.
+6/113 ...I don't know. I can't remember. But... maybe. Something tells me I heard that a lot...
+6/114 I knew it.
+6/115 But it might not be true, you know?
+6/116 @Oh, it's definitely true. It shines right through you.
+6/117 Shines right through me...?
+6/118 Hey, @Jude@. Are you having any trouble here?
+6/119 Huh? No, nothing in particular.
+6/120 All the Rufres are so nice, and I'm...
+6/121 ...@Jude@?
+6/122 What's wrong?
+6/123 I was...
+6/124 I was wondering... Could I come with you too?
+6/125 I don't think I'm used to being the one to ask for things like this, so I'm a little nervous...
+6/126 You're all doing so much for @Revalia@. I don't think I should just wait here.
+6/127 @Oh, I don't mean I don't like helping the Rufres!
+6/128 ...It's hard to explain. Maybe there's something I can do too. Something I ought to do...
+6/129 ...Is that okay?
+6/132 ...Of course it's okay!
+6/133 Really?
+6/134 Did you think we'd turn you down?
+6/135 ...A little.
+6/136 @Oh, come on! Aren't you being a little too considerate?
+6/137 You really are too nice for your own good!
+6/138 @Pfft... @Ha ha! Maybe I am.
+6/139 @Jude@, if you're joining us, all that worrying about what we think is @banned!
+6/140 @Wh-what?!
+6/141 @Rubia@, don't force him. Yes, he does seem to go out of his way for others,
+6/142 but I think that's one of his good points too.
+6/143 I wouldn't force him, of course. I just want us to be close.
+6/144 @Yeah, that's what it means to be teammates and friends.
+6/145 ...Yeah. You're... right. I'll try! ...Thanks, Mr. @Asbel@, Mr. @Flynn@, Miss @Rubia@.
+6/146 @Hold it right there! @No more "Mr." and "Miss"!
+6/147 Ha ha ha! Okay! @Thanks, @Asbel@, @Flynn@, @Rubia@!
+6/155 @Eek!
+6/163 D-didn't that sound like an explosion?!
+6/164 Have @Vules@ broken into the Rufres town again?!
+6/165 ...It came from over there!
+6/166 Let's go!
+6/177 All Rufres, please evacuate! @@Tern@, lead the way!
+6/178 Y... @Yes!
+6/179 Where are the @Vules@?!
+6/180 Isn't that it? There's a cloud of dust coming from that house!
+6/181 @Damn it! ...Please be okay!
+6/194 Oh, hey! It's @Lloyd@!
+6/195 ...Huh?
+6/196 @What're you doing?! Were you fighting @Vules@ all by yourself?! That's dangerous!
+6/197 Huh? @Vules@? There aren't any here.
+6/198 What? But we heard an awful crash. Was that you?
+6/199 Oh, @yeah. Hee hee! I went and did it.
+6/200 Y-you did it...? Do you mean to say you fought and took them down single-handed?!
+6/201 @Yeah, I took them down all by myself.
+6/202 Wow, no sign of @Vules@! I didn't know there was another Rufres here who could purify them...
+6/203 Hm? Purify?
+6/204 ...You're strong.
+6/205 You think so? Am I strong?
+6/206 @Yeah, you're amazing! You must be strong to take down @Vules@ like that.
+6/207 @Vules@? What I took down was a wall.
+6/208 Huh?
+6/209 A wall?
+6/210 Yeah, a wall. ...Oh, and that one too. And the one over there.
+6/211 ...What utter devastation. Confined entirely to the walls of the houses.
+6/212 See, I was walking along talking to the Rufres, and in the middle of our chat I tripped.
+6/213 You tripped and broke a wall?! Th-that's impressive in its own way...
+6/214 ...Rather than broken, it looks as though someone used a cookie cutter.
+6/215 A cookie cutter? What do you mean?
+6/216 Take a good look at the wall. See the hole? The shape of it...
+6/217 ...It's @Colette@.
+6/218 @Yeah, no doubt about it... That kind of precision is impressive in a whole different way...
+6/219 ...All the Rufres I was talking to went away somewhere.
+6/220 I-I think the noise scared them...
+6/221 ...@Colette@.
+6/222 Hm?
+6/223 No more holes in the walls. Come with us.
+6/224 @Okay!
+6/225 My, that was quick.
+6/226 @Yeah! It's fun talking to the Rufres, but I'm so happy I get to go with all of you!
+6/227 ...First, let's fix those walls. I'll help.
+6/228 Sorry, @Lloyd@.
+6/229 It's okay. I seem to be pretty good at this stuff.
+6/230 I'll help too. Fixing things really gets me fired up!
+6/231 My goodness, you'll catch fire?
+6/232 Huh? You're gonna set fire to the walls? Why?
+6/233 ...We've got another one like @Natalia@ now.
+6/234 ...Looks that way.
+6/235 @Hee hee! Glad to be with you, everyone!
+7/0 Stay away! If I die here... everyone will... everyone will...!
+7/3 Why do you always push yourself so hard on your own?! Why won't you lean on someone?!
+7/4 ...Huh? That's weird. I don't think we've ever met...
+8/0 Sorry. I don't know what to do.
+8/1 So right now, helping @Colette@ is the only thing... the only thing I can think of to do.
+8/4 Hmm. You're calmer than I expected. Even so, I must bring you back to your senses.
+8/5 I'll try to hold back, but brace yourself.

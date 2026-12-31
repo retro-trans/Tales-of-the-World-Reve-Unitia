@@ -1,0 +1,59 @@
+0/3 @@Presea@, are you hurt?
+0/4 @No.
+0/5 ...Um, are you hungry?
+0/6 @Not particularly.
+0/7 ...@Ludger@, do you need something from me?
+0/8 Oh, no, it's nothing like that...
+0/9 When I see a little kid like you fighting so close to the front, @Presea@,
+0/10 ...I don't really know why, but I worry.
+0/11 @So please don't push yourself.
+0/12 ...
+0/13 @Destruction!
+0/17 @Whoa!
+0/18 There's no need to worry. I can... protect myself.
+0/20 @But...@
+0/21 @Axe Spin!
+0/25 Wh-@whoa!
+0/26 @Ludger@. Are you still... worried about me?
+0/27 @...Sorry, my mistake.
+1/3 @@Ludger@, are you hurt?
+1/4 @Huh? Oh, no. I'm fine.
+1/5 @Are you hungry?
+1/6 @Uh, no, I'm not. ...Huh? Isn't this what I asked you the other day?
+1/7 @Yes. I was worried watching you, @Ludger@, so I decided to follow your example.
+1/8 Me? I'm older than you, @Presea@. I don't think you need to worry that much...
+1/9 @Ludger@. Why assume I'm younger? What makes you think so, @Ludger@?
+1/10 @Huh? Well, you're small, and you've still got the face of a child.
+1/11 This is a dream world. Just as everyone lost their memories,
+1/12 isn't it possible some people's bodies weren't reproduced accurately when they arrived?
+1/13 @Hmm... Your strength with that axe and the power of your artes don't match your looks...
+1/14 It's only a theory, but appearances may not reflect age here. I may be older than you, @Ludger@.
+1/15 @I see. Which means I could be much older than I look,
+1/16 and actually be an old man.
+1/17 @That's... also possible.
+1/18 Then this is what I should have asked you, @Ludger@.
+1/19 "How's your back, Grandpa?"
+1/20 @...I was kind of hoping you'd say no to that...
+2/3 @@Ludger@. We may both have younger siblings in our own world.
+2/4 @Huh?
+2/5 @Ludger@, you saw how "little" I was and worried about me, correct?
+2/6 @Yeah.
+2/7 When I looked at you, @Ludger@, I worried about your future, even though you're not little.
+2/8 Oh... So that's what you thought of me...
+2/9 @Yes. The other day, @Ludger@, I called you "Grandpa,"
+2/10 but when we met, @Ludger@, my first thought was... "@Ludger@ seems younger than me."
+2/11 ...That's what made me wonder.
+2/12 @But...
+2/13 There's no point in speculating when we're in a dream world without our memories.
+2/14 @I'm sorry.
+2/15 @No need to apologize. Even without our memories, we can still think.
+2/16 It's fun to imagine all the possibilities precisely because we don't remember.
+2/17 It's not pointless, @Presea@. In fact, I enjoy talking to you.
+2/18 @You... enjoy talking to me?
+2/19 At first you barely spoke to me. Now, even if we're just imagining things, we talk a lot, right?
+2/20 @I enjoy our talks, @Presea@.
+2/21 I see... I don't think I've heard anyone say that to me very often, so... I'm glad.
+2/22 @...Thank you, Grandpa @Ludger@.
+2/23 @You're welcome, Big Sis @Presea@.
+2/24 @I'm your big sister? Hee hee...
+2/25 @Oh, @Presea@ smiled!

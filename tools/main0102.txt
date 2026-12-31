@@ -1,0 +1,84 @@
+0/4 @Hey, is that it?
+0/5 @Yes! That's our town, where~the Rufres live. We're nearly~there!
+0/6 It looks tiny from here, but~it's actually pretty big.
+0/7 Wow. @Say, are there a lot more~of you in town?
+0/8 @Oh, um... Well, yes, there are,~but...
+0/10 @Hey, @Tern@.
+0/11 @Y-y-yes!~What is it, Sir @Asbel@?!
+0/12 @Just @Asbel@ is fine.~It's just... I still find it hard~to believe this is a dream.
+0/13 @Could you tell us a little more~about what's going on?~We can talk as we walk.
+0/14 ...@Y-yes, of course.~The thing is, right now @Revalia@--
+0/15 @@!!@
+0/17 @@@Tern@! Look out!!
+0/21 @Huh? W-waaah?!
+0/24 @Asbel@!!
+1/3 @@Asbel@! Are you okay?!
+1/4 I let my guard down...~They caught me by surprise.
+2/2 @This is bad. There's a lot of 'em.
+2/3 @Ugh... Is this poison@...?!@
+2/4 Ah... ah... ah...
+2/5 @@Tern@, get back!
+2/6 B-b-but...!
+2/7 @Don't risk it! Get back!
+2/8 @Y-yes! I'm s-s-so sorry!@
+2/10 @What the...?!~Are they after @Tern@?!
+2/14 @Aah!
+4/0 @An arrow?! Who shot that?!
+5/1 @Allow me to assist you.
+5/5 Wh-who are you?
+5/9 We can talk later. First, let's~deal with these monsters.
+5/10 @Oh! You there, haven't you~been poisoned? I'll cure you~at once!
+5/14 There are other people here?~I dunno what's going on, but~we sure could use the help!
+6/1 @Purge all impurities! Recover!
+6/3 The poison's wearing off...!~@Thank you. You saved me!
+6/5 It's only natural to help~someone who's hurt.
+6/6 Do you remember?~@I mean, your spells...~your past?
+6/7 @Oh my! You too?~The truth is, I can't quite...
+6/11 @Hey, you two!~Now's no time to chat!
+6/12 @Goodness, you're right.~We must deal with those~monsters first.
+6/13 @Right. Let's finish this!
+7/2 @Stand back. I'll handle this.
+7/3 @Huh?
+7/4 That creature is venomous,~is it not? With my bow, I can~attack from a safe distance.
+7/5 @Y-yeah, but it's embarrassing~to have you keep protecting me.
+7/6 @Is this really the time to~worry about appearances?
+7/7 Well, you've got a point, but...
+7/8 @Here I come!
+8/2 @We managed to win after all.
+8/3 @Thanks. You really saved us.
+8/4 @Yeah, that would've been tough~with just our swords.
+8/5 @You're quite welcome. I was so~pleased to see other people~that I got a bit carried away.
+8/6 I'm @Natalia L.K. Lanvaldear@.~@You may call me @Natalia@.
+8/7 Got it. I'm @Lloyd@.~@Nice to meet you, @Natalia@!
+8/8 @Asbel Lhant@.~@Pleased to meet you.
+9/2 @@So you've really lost your~memories too?
+9/3 @Yeah. We woke up in these woods~and forgot almost everything~but our names. Just like you.
+9/4 I walked and walked, but all~I saw were monsters. Not a soul~in sight. Where on earth are we?
+9/5 Apparently this is a dream~world called @Revalia@.
+9/6 A dream... world?
+9/7 And we're... @Uh, what was it?
+9/8 ...Awakened Dreamers, I think.
+9/10 @Yeah! That's what he called us.
+9/11 @Whatever does that mean?~And how do you know all this?
+9/12 Oh, right!~@@Tern@! @Tern@?!
+9/16 @U-um...
+9/17 Why, you're the one they nearly~attacked! So your name is @Tern@.~@I'm @Natalia@. How do you do?
+9/18 @Oh, um, I... I'm T-@Tern@.~H-h-hello!
+9/19 Are you all right? Are you hurt?
+9/20 I knew it'd be scary out here,~but not this scary! I-I just~want to go home...
+9/21 To think they'd attack us~this close to town...
+9/24 @Those were monsters, right?~Dream or no dream, I guess~there are monsters everywhere.
+9/25 ...Those weren't monsters.
+9/26 @They were V-@Vules@!
+9/27 @V-v-@Vules@? What are @Vules@?~How are they different~from monsters?
+9/28 @...@
+9/29 @Hey, @Tern@?
+9/30 @That's enough.~You're scaring him.
+9/31 @Oh! Yeah, my bad.~@Sorry, @Tern@.
+9/32 @...@
+9/37 That's @Tern@'s town over there.~Maybe once we get there,~we can talk in peace.
+9/38 @Yeah. Let's go before more~monsters... I mean, @Vules@,~was it? Before they show up.
+9/39 @Very well.
+9/40 @...@
+10/2 What?! The monsters are~going after her now?!
+10/3 Was it the spell she cast?~...There's no telling what'll~draw their attention. Be careful!

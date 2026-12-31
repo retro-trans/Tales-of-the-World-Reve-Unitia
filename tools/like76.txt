@@ -1,0 +1,38 @@
+0/2 @Cheria@, did you get hurt?
+0/3 @Huh? Oh, n-no! @I'm fine.
+0/4 Good. I'm glad. @Hey, @Cheria@, you can use healing artes, right?
+0/5 @Y-Yes... That's right.
+0/6 @That's amazing! I'm jealous. I can't use healing artes at all.
+0/7 R-Really? Thank you.
+0/8 @?@
+0/9 @(*sigh* What's wrong with me...? I get so nervous whenever I talk to @Asbel@.)@
+0/10 @(But we only just met... Could it have something to do with our missing memories?)@
+0/11 @(Wait! Maybe I knew him back home?! D-Don't tell me @Asbel@ and I were...!)@
+0/12 ...No, that's impossible, right?
+0/14 @Cheria@? You've been staring at my face for a while... Is there something on it?
+0/15 @@!!@
+0/16 @N-N-N-N-No! I was just... I-It's nothing! Never mind!!
+0/19 @Oh, hey, @Cheria@@! ...?@ ...What's wrong?
+1/2 @Oh, @Asbel@... Um, if you need healing, tell me anytime.
+1/3 @Okay, I will. I'll come to you if I get hurt, @Cheria@.
+1/4 @Asbel@, um... If you get a status ailment, let me know right away, too.
+1/5 @...?@ @Okay, got it. Thanks, @Cheria@.
+1/6 W-Well, I'll be going. I just remembered I have something to do over there...
+1/8 @Uh, okay@...?@
+1/10 @(What's up with @Cheria@?)@
+1/11 @(She won't look me in the eye, and it seems like she's forcing herself to make conversation.)@
+1/12 ...Did I do something to upset @Cheria@?
+2/2 @@Cheria@. Got a minute?
+2/3 @Y-Yes, of course. What is it?
+2/4 @Hey, @Cheria@, did I do something to upset you? If I did, @I'm sorry. I apologize.
+2/5 @What? Why?
+2/6 You always act a little strange when you talk to me, @Cheria@. Only me. I thought it was my fault.
+2/7 @N-No! I'm sorry, you've got it wrong! @It's not your fault, @Asbel@.
+2/8 It's not?
+2/9 @Well, I got it into my head that maybe you and I knew each other back home, so...
+2/10 @Pfft... @Ahahahaha! @Oh, so that's why you've been acting that way.
+2/11 @D-Don't laugh! We've lost our memories. @It'd be nice to know there's a familiar face around!
+2/12 That's true. But we're already friends here in this world, right?
+2/13 @Asbel@...!
+2/14 So let's keep looking out for each other, @@Cheria@.
+2/15 ...@Yes! I'd like that, @Asbel@!

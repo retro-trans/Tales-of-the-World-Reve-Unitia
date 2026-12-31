@@ -1,0 +1,65 @@
+0/1 Ahh! You!!
+0/2 Huh...?
+0/3 Haaaaah!@
+0/4 @Huff, puff...!
+0/5 ...?! @Wh-What...?
+0/6 @...Y-You're the one everyone's talking about!
+0/7 M-Me?
+0/8 @Yeah! The one whose personality changes depending on whether his eyes are green or red!
+0/9 Oh, yeah... That's... me.
+0/10 @Huh? Come to think of it, what's your name again?
+0/11 (She doesn't remember my name...) ...@Emil Castagnier@.
+0/12 @Okay, @Mil-Mil@! I'm @Norma@! @Nice to meetcha!!
+0/13 @...M-@Mil-Mil@?
+0/14 @Hm? That's you. I mean, who else is here?
+0/15 You mean a nickname? Like... um, what you call someone you're close to...?
+0/16 @Yeah, that's right... Don't like it? Then how about @Emmy@? @Emster@? @@Emikins@?
+0/17 M-@Mil-Mil@ is good... It's the first one you gave me...
+0/18 Yeah? @Then see you around, @Mil-Mil@!
+0/20 (We've barely even talked... I didn't know some people could be so friendly right away.)
+0/21 (@Mil-Mil@, huh... Nobody else has ever called me that...)
+0/22 (Hehe... I think I'm... kinda happy...)
+1/1 U-Um, @Norma@!
+1/2 @Oh, @Mil-Mil@! You're the green one now, huh? Where's Red?
+1/3 Oh... Am I not good enough?
+1/4 @Of course you are! So, need me for something?
+1/5 @W-Well, I thought I'd give you a nickname, too, so I came up with a few!
+1/6 @Ooh! Now that's a first! I like it, I like it! Let's hear 'em!
+1/7 N... N... @Norms@! ...And @Ma-Ma@! @Manor@! Um... Wh-What do you think?
+1/8 Hmmmm... All rejected!
+1/9 @Whaaaat?!
+1/10 @Hehe, @Mil-Mil@, your nickname level's still way too low.
+1/11 @What's a nickname level?!
+1/12 @...Listen up! Don't think! @You get a flash the second you meet 'em! @That's the secret to nicknames!
+1/13 @(I-Is that really a level? Sounds more like instinct...)@
+1/14 @Got it, @Mil-Mil@?
+1/15 Huh...? @Y-Yeah, got it...!
+1/16 @Great!! Follow my example and keep working at it, @Mil-Mil@!
+2/1 @@Gah!
+2/2 @Uh-oh, @Mil-Mil@'s in trouble! Here you go! Cheering!
+2/4 @Th-Thanks...!
+2/5 No need to be so formal. @@Mil-Mil@, we're teammates, right? @Friends, you might say!
+2/6 @(F... Friends...!)@
+2/7 @Norma@... I-Is it okay if I... think of you as a friend, too...?
+2/8 @Of course it is! @Now get out there and give that @Vule@ all you've got!
+2/9 @Y-Yeah!! I'll do my best!
+2/16 Huff, puff... @Norma@, I... did my best...
+2/17 @Noooooooo!!
+2/18 @Wh-What's wrong?!
+2/19 @Nothing! @Nothing! ...@NOTHING!!!
+2/20 @What? What's wrong, @Norma@? Did you drop something?
+2/21 @Nope, the opposite.
+2/22 ...I wanted the item that @Vule@ drops! @Grrr! So close!!
+2/23 @Whaaat?! ...Y-You mean you were using me...?
+2/24 @Eww, you make it sound so bad! Say I was counting on you!
+2/25 C-Counting on me...? @O-Oh, okay... What a relief...
+2/26 @Okay, @Mil-Mil@, let's try the next one!
+2/27 @Huh?!
+2/28 Next time, @Mil-Mil@ and I are gonna take down a @Vule@ and get that treasure!
+2/29 @Okay? I'll do my best, too!
+2/30 I-Isn't that... still what you'd call using me...?
+2/31 @No, no, no! It's called counting on you!
+2/32 @(I'm still not quite convinced, but...)@
+2/33 @Okay, I understand. I've never had anyone count on me before, so...
+2/34 ...I'll do my best!
+2/35 @All right, that's the spirit, @Mil-Mil@! Let's go!!

@@ -1,0 +1,320 @@
+0/4 @Hah, hah... We've come a long way up...
+0/5 This mountain sure is tall.
+0/10 @Yeah. And this land's in awful shape. ...What are all those scorch marks everywhere?
+0/11 Are there fire-breathing @Vules@ out here? I don't like this.
+0/19 I-I'm sorry I brought you all to a place like this...
+0/20 You sensed Awakened Dreamers around here, right? You don't have to apologize.
+0/21 B-but what if I only imagined it...?
+0/22 @It's okay. We believe in you, @Tern@.
+0/23 O-okay...
+0/29 Everyone, @look over there!
+0/42 @Ghh, ugh...! @Damn it! Damn it...! I'm not some tool! @You've got it all wrong...!
+0/43 ...I'm... gone... I'm not here. @That's not me. @Stop it! Don't call me! @STOOOOP!
+0/44 @Spada@! @Raven@! @Please, pull yourselves together!
+0/45 What's happened to you?! You were fine a moment ago...!
+0/53 Those are the people we're looking for, right? But something's...
+0/54 U-um, it looks like the @Vules@ have already gotten to them...!
+0/58 Damn, we're too late!
+0/62 No, wait. Something's different this time.
+0/63 @Yeah. The two men are affected, but the woman seems all right so far!
+0/68 Then we must get her to safety first! @Hurry, let's help her!
+0/69 Right!
+0/77 @Aaaaaah! I... I...!
+0/78 Stop! @Please, stop it!
+0/79 @@Spada@! @Raven@! ...It's no use. It's like they can't even hear me. What do I do?
+0/82 !! Who's there?!
+0/85 Are you all right?!
+0/86 Don't come any closer.
+0/87 @Wait! We're not your enemies. Hear us out. Just come over here!
+0/88 What reason do I have to believe you're on my side?
+0/89 Those two were fine a moment ago. What guarantee do I have you won't go mad too?
+0/93 We're telling you 'cause you're in danger! Show some gratitude! Just shut up and get over here!
+0/94 How crude. ...I can't trust you people. Especially you.
+0/95 Wha...! @Gah! What's your problem?! @You really piss me off!
+0/117 ...She doesn't trust us.
+0/118 Can't blame her, given the circumstances...
+0/124 It'll be dangerous if she stays there...
+0/125 @No, we can't let that happen...! She's made it this far...!
+0/127 @Please! You're in danger if you stay there! Trust us! Come over here!
+0/139 @U-ugaaaaah!
+0/140 @Graaaaaah!
+0/141 Ngh...!
+0/142 You're...
+0/143 Miss...
+0/144 @?!@
+0/145 @What a babe!
+0/146 @Ain't you a beauty!
+0/147 ...What?
+0/156 @Huh?
+0/157 ...@What?
+0/158 A-aren't people under the @Vules@' spell usually different...? @They switched gears so fast...
+0/170 ...D-don't come near me!@
+0/174 Ah, n-no! Not that way...!
+0/179 Ugh...!
+0/183 Wh-what's wrong?
+0/184 The @Vules@' presence is strong over there...!
+0/185 Ah... Ah...
+0/186 H-hey, are you okay?!
+0/187 I...! I have to stop him...! Whatever his reasons...! @Aaaaaaaah!
+0/188 N-n-no... Her too...!
+0/203 @Damn it, I never thought I'd see the @Vules@ take someone over right before my eyes...
+0/205 @Ugh, was I like that too? Gives me the creeps.
+0/207 Urrrgh... @Graaaah!
+0/212 Now that the @Vules@ have all three, they don't seem to see each other as enemies anymore.
+0/217 They're all coming this way.
+0/222 It's even harder than usual to fight them...
+0/223 We have no choice. All we can do is bring them back to their senses as quickly as possible.
+0/226 And to do that we have to fight them first, huh? @Okay, let's do it!
+1/2 No, I'm not here. I'm nowhere. I... @I've been gone for so long...!
+1/3 I am... @ME! This time I'm gonna...!
+1/11 @They're delirious... Did I hear them wrong earlier?
+1/12 ...I hope so. But they definitely had these big grins and told that woman how pretty she was, right?
+1/13 Yes, I heard it too. That was the @Vules@' influence... wasn't it?
+1/20 @Beats me... What do you think, @Tern@?
+1/21 I... I don't know...
+1/22 I've heard there can be more than one dark feeling deep inside a person's heart...
+1/23 @No point thinking about it. Let's hurry and get 'em back to normal!
+2/3 ...Why?! Why did you change? @Why couldn't things stay the way they were?!
+2/7 @Whoa...!
+2/10 @@Guy@, are you okay?
+2/11 @Aah!
+2/12 ...@You don't have to dodge ME too.
+2/13 S-@sorry. My body moves on its own.
+2/14 ...Still, that woman...
+2/15 @Yeah. She looks like she's in agony... She must be carrying something really painful inside.
+2/16 @We've got to help her, quick!
+2/17 Exactly. I can't bear to see a girl like her suffer.
+3/3 ...I'm gonna get stronger. I'll get stronger! @I won't lose to anyone!
+3/4 I'll choose my own damn path, and nothing's gonna hold me back!
+3/8 Guh...! You use two swords too...!
+3/11 His language is rough, but I sense fierce determination in him...! @@Lloyd@, be careful!
+3/12 @Yeah! If I go at him halfheartedly, I'm done for... I know!
+3/15 I'll... I'll do it with my own hands this time...! @Nobody's getting in my way!
+4/4 @Aw, it hurts my heart to do this.
+4/5 ...Hm? What's that? A heart? Me, a heart...? @Heh, heh heh heh... @Ha ha ha ha!
+4/10 I-is he sane? Is he acting? He's rather frightening...
+4/11 ...Are you really under the @Vules@' influence?
+4/15 Me? @Not a thing in here! @Empty as can be!
+4/20 I'm not sure if that was an answer or not...
+4/21 It does seem as if he isn't listening to us at all.
+4/22 That man's weapon...
+4/23 What about it, @Flynn@?
+4/24 I just saw it change from a bow into a sword. I wonder how it works.
+4/25 So it's dangerous to get in close and let your guard down thinking it's a bow.
+4/26 @Got it. Let's be careful.
+5/5 @Eeeeek! Lightning!
+5/6 @H-hey, now! Lightning's no laughing matter!
+5/11 ...I see. So those scorch marks were from lightning.
+5/12 @Is this really the time for calm analysis?!
+5/21 @Aaaah! Another flash! @Geez! Why does it only ever strike near US?!
+5/22 @Could be our equipment. Especially big hunks of metal...
+5/23 @?!
+5/24 ...Is something wrong with my armor?
+5/36 No sign of it hitting the enemy... Perhaps that's connected to the @Vules@' presence too.
+5/37 Whatever it is, we'd better wrap this up before lightning strikes again.
+6/5 I-is everyone all right?!
+6/6 @Yeah, we're fine. More importantly, would you purify these people?
+6/17 @Hah, hah...!
+6/18 @...Ugh... Gah...
+6/19 @...!@
+6/30 I'll cast a healing spell as soon as the purification is complete.
+6/31 I'll help too.
+6/32 @We're counting on you, @Tern@. Hurry and bring 'em back.
+6/37 @Y... Yes!
+7/3 @Whooooo! The great @Raven@ is @BACK! ...So, what's this place? @Where are we?
+7/4 @Oww... Who the hell slugged me for real?
+7/5 I'd like to know that myself...
+7/6 @Oh! It wasn't a dream! Or was it? @@Either way, what a cool beauty!
+7/7 @Whoa! You're real?! @Any dream with a babe like you is a good dream! @So why do I hurt?
+7/15 Me too, me too! I knew the moment I saw you... Fate brought us together...
+7/16 @@Zelos@, why don't you be quiet for a bit? Though I agree she's beautiful.
+7/26 D... Don't come near me!
+7/28 ...@Ahem!
+7/29 @How old are ya, miss? You look mature, but you're young, huh? @Can't fool this old man!
+7/30 Really? @Hey, who are you, old man? @My dream doesn't need old guys. Beat it!
+7/31 Ouch, harsh. @How 'bout you leave? With a beauty like her, this has gotta be MY dream.
+7/33 ...@Ahem, AHEM!
+7/34 @What d'you want? I'm here to talk to her, not some kid like you...
+7/35 @That much we agree on. Give it five years or so, little lady, and...
+7/36 @Hmph!
+7/38 @OW! ...Huh? It still hurts, even in a dream!
+7/39 ...It does hurt. Huh? I thought you didn't feel pain in dreams. @So this is real?
+7/40 ...Mind if I hit you with a Fireball too?
+7/41 @Whoa, hold it, little lady! That's a sore spot for this old man! Huh? @A sore spot?
+7/42 Wait, why's it a sore spot? ...Huh. Can't remember a thing... What's goin' on?
+7/43 Huh? Hey, me neither! @What the hell?! @What's going on?!
+7/44 ...Oh, for the love of...! @Will you two SHUT UP?!
+7/48 @Gyaaaaaah!
+7/49 @Gwaaaaaah!
+7/50 ...Sigh.
+7/60 So they're womanizers with or without the @Vules@' help...
+7/61 How deplorable...
+7/62 Ha ha...
+7/73 ...Ahem!
+7/74 ...@Sorry.
+7/75 ...@Sorry.
+7/81 C'mon, @Rubia@, cut 'em some slack.
+7/82 Yeah. They were both confused. They're sorry, @right? Both of you?
+7/87 @Real sorry.
+7/88 @Seriously, real sorry.
+7/97 ...So, do you understand the situation now?
+7/98 Sounds like a crazy dream, but I get it. This is real too.
+7/99 ...Yes. It's hard to believe at first, but it does make sense.
+7/103 @...@
+7/104 Is there something on my face, Mr. @Raven@?
+7/105 Nah. Thought something rang a bell, but I can't quite place it.
+7/111 Huh? @Flynn@, why're you being so polite to this guy?
+7/112 Oh? Um... I wonder why.
+7/115 Isn't it just because he's older than you?
+7/116 You think so? ...Yes, maybe you're right.
+7/123 ...What is it about this old guy that makes anyone wanna be polite to him?
+7/125 What's this? Am I the only one getting the old man treatment?
+7/137 Hey, @Rubia@'s storming off on her own!
+7/138 Oh dear! It's dangerous to be alone! Come, everyone. Let's head back to the Rufres town.
+7/139 Those monsters... I mean, @Vules@, may appear again.
+7/140 And if they do, we'll lose our senses again. Is that right?
+7/141 I'm glad you're such a quick study.
+7/144 Besides, there's no telling when lightning will strike again.
+7/149 ...Go apologize to that @Rubia@ chick.
+7/150 ...Why's it gotta be me?
+7/154 ...Save the fighting for later, okay?
+7/157 @R-@Rubia@, please wait for me!
+7/159 That little one flying there... So cute...
+7/166 @...@
+7/167 @Tear@.
+7/168 @...@
+7/169 @Hey, @Tear@!
+7/170 @Eek! Wh-what? @Don't sneak up on me like that!
+7/171 Uh, I did call you. Twice, actually.
+7/172 ...I'm sorry. Did you need something?
+7/173 Nah, not me. @This guy says he wants to talk to you.
+7/174 You do...?
+7/176 @Y-yes! ...Um!
+7/177 @?@
+7/178 Um, @Tear@, are you settling in okay? Um, is there a-anything you need?
+7/179 No, thank you. Why do you ask?
+7/180 You kept looking at the sky, so I thought you might be lonely... What were you looking at?
+7/181 ...Huh? @Well... um... You...
+7/183 Hm? ...What's wrong?
+7/184 @...Um... Well, you see... You...
+7/186 @Tear@...?
+7/187 Um... I've decided to go too. With @Tern@... I mean, with all of you.
+7/188 Huh?
+7/189 What?
+7/190 ...Is that a problem?
+7/191 No, but what's with you all of a sudden?
+7/192 ...Because he's so cute.
+7/193 I can't hear you when you mumble...
+7/194 @Oh, um, @Tear@, I'd be really happy if you came!
+7/195 Well, sure... Ah, whatever. You're one of us now. Welcome aboard, @Tear@.
+7/196 ...@Tern@'s so cute...
+7/197 Hey, you listening to me? I said I can't hear you when you mumble.
+7/198 ...Sorry. It's nothing.
+7/199 Yeah? Well, fine. I'm gonna go tell the others. Don't be late, @Tear@!
+7/201 Um, T-@Tear@...
+7/202 What is it?
+7/203 Um, @Tear@, was it us Rufres you've been watching all this time in town?
+7/204 Hm? ...Well, yes.
+7/205 Was there something you wanted to know?
+7/206 N-no, it's nothing important. Don't worry about it.
+7/207 ...?? Um, @Tear@, you're kind of a mystery, aren't you?
+7/208 Am I...?
+7/209 Yes. Oh, um, I should go too. I'll be waiting for you, @Tear@!
+7/211 I knew it... The Rufres are just... so cute...
+7/218 @Gaaah! If you want something from me, spit it out!
+7/221 Wh-what's going on?!
+7/222 It's @Spada@, right? What's wrong?
+7/223 Oh, you guys. @The hell's with the Rufres?! They want something but won't come near me!
+7/224 Could have something to do with your attitude.
+7/225 Huh? If you've got a problem with me, say it to my face! @HUH?!
+7/226 ...And there go all the Rufres.
+7/227 Don't scare them like that. They haven't done anything to you, have they?
+7/228 @Nothing pisses me off more than beating around the bush!
+7/229 Got something to say? Say it! Got a problem with me? Let's duke it out!
+7/230 ...Isn't that what pals do?
+7/231 You...
+7/232 @What? If you're gonna lecture me, save it.
+7/233 No, I'm just glad to know how much your friends mean to you.
+7/234 Huh?
+7/235 Yeah. So you do wanna be friends with 'em. And you don't seem to mind you're different species.
+7/236 Why the hell would I?! Species, human, object, who cares?
+7/237 Even if you're none of those, I've got... Huh...?
+7/238 @Gah! I can't put it into words! @Hell, I don't even know! I'm forgetting something huge!
+7/239 That happens to everyone who comes to @Revalia@. It can't be helped.
+7/242 U-um, @Spada@!
+7/243 Huh? What is it?
+7/244 You look bored, @Spada@, and strong too. So maybe you should go with the other Awakened Dreamers...
+7/245 That's what everyone in town says...
+7/246 ...Heh. They really hate me, huh?
+7/247 @Spada@...
+7/248 Um, b-but wait!
+7/249 They said your smile when you got here made them happy, so thank you! And please come back safe!
+7/250 Oh...
+7/251 ...@Geez, why didn't they come right out and say that?
+7/252 What'll you do, @Spada@?
+7/253 Well, I've got nothing against the Rufres, but I think I'll feel more at home with you guys.
+7/254 @I'm coming with you.
+7/255 All right, then. @Glad to have you, @Spada@.
+7/256 Yeah, I'll be the sword that cuts a path for you guys!
+7/257 You're the sword, huh? That sounds just like you.
+7/258 Yeah? I thought so too, once I said it.
+7/259 @Ha ha ha! Once you said it, huh?
+7/260 @Yep! Let's go!
+7/261 @See ya, Rufres! You'd better talk to me next time! I'm heading out!
+7/262 W-whoa! You'll scare everyone shouting like that!
+7/263 ...Oh. Okay. I'll watch it next time. You're a Rufres too, right?
+7/264 Tell me straight what scared you about me. Otherwise I won't get to talk to 'em.
+7/265 ...I will!
+7/266 He really is a good guy. Cares about his friends.
+7/267 ...Yeah. Things are gonna get even livelier with @Spada@ around. Shall we, @Asbel@?
+7/268 @Yeah!
+7/277 @You guys, WAAAAAAIT!
+7/278 @Whoa! Y-you don't have to sprint. We'll wait... What is it?
+7/279 @Flynn@, right? @Listen, biggest favor I'll ever ask! @Get me outta here!
+7/280 @Y-you'd waste a once-in-a-lifetime favor on that?
+7/281 @For this old man, this place is a living hell!
+7/282 A living hell?
+7/283 I'd say it's safer than anywhere else...
+7/284 Ladies and gentlemen! @Listen closely! ...@No flowers! @This place has no lovely flowers!
+7/285 Flowers...?
+7/286 Why, there are flowers all over town.
+7/287 @Spare me the old routine! Look, without ladies around, this old man's gonna die of loneliness!
+7/288 Oh my... How dreadful for you.
+7/289 @It IS dreadful! Those little guys, the Rufres? I got so lonely I taught 'em to pour me a drink.
+7/290 ...Pour you a drink?
+7/291 @Yep! Nothing comforts a lonely old man like a lady pouring him a drink! @But no ladies here!
+7/292 So you put the Rufres to work...?
+7/293 @Yep! And bless their hearts, they did it just right! @How 'bout that?!
+7/294 Made me feel even lonelier! Tears down my cheeks, snot down my chin, the works!
+7/295 ...I think it was a bit much to ask the Rufres to pour your drinks to begin with...
+7/296 @So I got to thinkin'. You've got quite a few ladies in your group, right?
+7/297 And outside town, we might meet more of those Awakened Dreamers, right?
+7/298 Well, yes, though I can't promise anything...
+7/299 @What if I meet the most beautiful woman in the world out there?!
+7/300 I-I'm not sure how likely that is...
+7/301 @Say no more! @I'll take those odds!
+7/302 I-I see... W-well, then, welcome aboard, Mr. @Raven@.
+7/303 @Kid! Drop the formalities and the "Mr. @Raven@" stuff! Too stiff for this old man!
+7/304 @Y-yes, sir!
+7/305 You're doing it again already, @Flynn@.
+7/306 @Wh-why do I keep doing that...?
+7/307 Respecting your elders is great, kid, but it makes me itch. ...@No more. @Banned!
+7/308 ...I-I'll do my best, sir...
+7/309 @See? Did it again!
+7/310 Hee hee! So he did.
+7/311 So where's this old man supposed to go?
+7/312 We're meeting at the entrance to town.
+7/313 @Okay. Well, @Flynn@, @Natalia@, you can count on ol' @Raven@! See ya!
+7/316 @...@
+7/317 Is something wrong?
+7/318 Yeah... Talking to him throws me off. I can't tell what he's really thinking...
+7/319 He's quite a character. Perhaps you knew him back in your world.
+7/320 I can't picture it. How would we know each other? Well, let's focus on the task at hand.
+7/321 Yes, of course.
+7/322 @All right, let's go. @No formalities with Mr. @Raven@. No formalities...
+7/324 Hee hee. At this rate, I fear he's in for a struggle.
+8/0 I have to stop him, no matter what... I have to...! Aaaaah!
+8/3 What a pain. If you'd come over here when I said, the @Vules@ wouldn't have gotten you!
+8/4 Just hold still and let yourself be purified already!
+9/0 ...Get the hell out of my way! I... I...!
+9/3 He's in such pain... I'm sorry. I promise I'll save you, so hang on... just a little longer.

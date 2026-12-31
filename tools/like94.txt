@@ -1,0 +1,54 @@
+0/1 @Damn it! If I hadn't screwed up, I could've taken that @Vule@ out in one hit without getting hit myself!
+0/2 When you fight this much, that's bound to happen sometimes.
+0/3 @I know that, but... @Argh, I'm still mad as hell!
+0/4 You do seem pretty worked up...
+0/5 @How about we work off that frustration with some calming exercises and breathing techniques?
+0/6 @E-Exercises and breathing techniques? Wh-@What's that about?
+0/7 Take a deep breath in... and move your body like this...
+0/8 @Uh, okay...
+0/9 ...Now breathe out... and move this way.
+0/10 ...@L-Like this?
+0/11 Next, stretch your arms out in front of you...
+0/14 ...@Whew. Moving nice and slow like that isn't half bad.
+0/15 You seem a lot calmer, too.
+0/16 @Yeah, thanks. ...@You know, you kinda remind me of someone.
+0/17 Huh?
+0/18 Well, how do I put it...? The way you're always worrying about other people and stuff.
+0/19 Really?
+0/20 @Yeah, you do. I think it was a pal of mine...
+0/21 Feels like it'd all come right back to me if something jogged my memory...
+1/2 ...@Hey, @Cress@!
+1/3 Hm? @Spada@? Are you here to go over those exercises and breathing techniques?
+1/4 @N-No! I've got a little favor to ask.
+1/5 @What is it? If it's something I can do...
+1/6 You... @@@@Let me mess with you a little!
+1/7 @Huh? Mess with me? ...What do you mean?
+1/8 That guy I told you about, the one who's like you... I used to tease him all the time. ...I think.
+1/9 ...So it might help me remember. @Let me mess with you!
+1/10 @Well, uh, um...
+1/11 I'll come up with some material. Don't run off!
+1/13 ...@Whaaat?
+2/1 @@Cress@! I saw you wipe out in that last battle. Flat on your face!
+2/2 Ha ha ha... You saw that? How embarrassing.
+2/3 But I'll train and train until I'm strong enough to cut down enemies even as I fall!
+2/4 @Uh, yeah@... @Good luck...
+2/5 ...@Oh! And that soup was too hot for you at dinner! @You should've seen your face, @Cress@!
+2/6 The fish was especially hot. Holy mackerel, you might say! ...@Just kidding.
+2/7 @A fish pun?!
+2/8 ...Sorry. Guess I had you wrong. My pal's a little more fun to tease, you know?
+2/9 I just couldn't leave him alone. I think he was always with a girl, too@... @Was he a ladies' man?
+2/10 @What?! N-No, I'm not!! @I-I'd never... I-I-I...!
+2/11 @I wasn't talking about you! ...Hm, hang on.
+2/12 @Hey, @Cress@, what's your type? What kind of girls do you like?
+2/13 M-My type@...? @Well...
+2/14 @Everybody's got one. Lively, quiet, kind, that sort of thing.
+2/15 Uh, um, no, I... Well...
+2/16 ...Hahaha! @Oh, yeah! @That's the reaction I'm talking about!!
+2/17 I'm pretty sure he was just like that.
+2/18 @I-I see. ...I'm glad. Did you remember anything else?
+2/19 Nah, @not a thing.
+2/20 @Whaaaat?!
+2/21 But that talk was fun! Or your reaction was, anyway. Let's talk girls again sometime!
+2/22 @Hahahahaha!!
+2/24 Ah, ahaha@...@ @Still, my type of girl... Didn't I almost remember something, too@...?@
+2/25 Maybe it'll come back to me if I keep talking to him.

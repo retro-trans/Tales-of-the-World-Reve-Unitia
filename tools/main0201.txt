@@ -1,0 +1,95 @@
+0/5 @@@This is the way the Dream Keepers were headed when someone last saw them, right?
+0/6 Y-yes...
+0/7 @@Flynn@, what's up? You keep looking around@...@
+0/10 I was just wondering if there might be more Awakened Dreamers out here.
+0/11 There's something oppressive about this place.
+0/12 @Yeah. The air feels so heavy, even though it looks so peaceful...
+0/15 It's the opposite of where we woke up. It was dark there, @but it didn't feel this strange.
+0/16 We're close to V-@Vule@ territory. Everyone, s-stay close to me.
+0/21 @Hey, how exactly do you purify the @Vules@, anyway?
+0/22 How? Well, if they're weak @Vules@ with no shape, I just breathe them in and cleanse them.
+0/23 @Just like breathing? That's amazing!
+0/24 Hehe! If I really concentrate, I can purify stronger ones too.
+0/25 ...I can't fight the @Vules@ that have a shape, though@...@
+0/26 You do more than enough. @We're counting on you, @Tern@.
+0/29 @Maybe those @Vules@ went after @Tern@ because the Rufres are the natural enemies of @Vules@.
+0/34 @Besides, @Tern@ seems a bit different from the other Rufres. He has a will of his own@...@
+0/35 Th-that's not true! I'm the youngest in town. I'm not strong at all@...@
+0/36 B-but thank you. Maybe @Nacht@ would be pleased to hear that too@...@
+0/37 @@Nacht@?
+0/38 Oh, he's my @caretaker@. You see, just like @Vules@, we Rufres come into being all on our own.
+0/39 When a Rufres is born, one of the older ones looks after them. That's their @caretaker@.
+0/40 @Nacht@ is our wisest Dream Keeper. He's strong and scary when mad, but he taught me a lot.
+0/41 @Someday I want to be a Dream Keeper just like @Nacht@!
+0/48 You must admire him very much. @How lovely.
+0/49 Oh! I-I'm sorry. I just kept going on and on...
+0/50 @Hey, it's fine. I bet not many people can say they want to be just like their dad.
+0/51 @What a lovely, curious bond. He's a father, a brother and a teacher, yet none of those quite fits@...@
+0/52 @What matters is that he's special to you, right?
+0/55 @Yeah. I can't remember, but I think I had someone like that. Someone who made me stronger@...@
+0/58 @Me too. It's so frustrating not being able to remember.
+0/60 Oh... I-I'm sorry!
+0/61 @Huh? What's wrong?
+0/62 You must all want to wake up back home, and here I am going on about myself@...@
+0/63 Oh, no, that's not what I meant. It's just@...@
+0/65 @Aaaaaaah!@@
+0/73 @Wh-what was that? A human voice?!
+0/74 Another Dreamer might be under attack. @It came from across the bridge. Let's go!
+0/77 @@Um, wait!
+0/79 @What is it, @Tern@?
+0/80 F-from here on, it's all @Vule@ territory. Who knows what's waiting for us@...@
+0/81 @Got it. @Tern@, stay close!
+0/83 Oh, w-wait@...!@@
+0/87 S-stop... Hands off! You... @Stop it!
+0/92 Oh my! It is another Awakened Dreamer, just like us!
+0/93 He's all alone, screaming and swinging his sword... I-isn't he acting kind of strange?
+0/99 Oh, no... Th-this is bad! I think the @Vules@ have taken him over!
+0/100 Taken him over...? @So that's what it looks like? Damn, the other @Vules@ have him surrounded!
+0/101 @Wait, they don't seem to be attacking him. What's going on?
+0/102 Do they think he's one of them?
+0/107 Even so, we can't abandon him. @Let's help him!
+1/1 @Aaaagh... You're the ones who... My@...!@
+1/7 @Calm down! We're not your enemies!
+1/8 No good. He can't hear us!
+1/9 @@Tern@! How do we get the @Vules@ out of him?!
+1/10 I-if they're shapeless @Vules@, I think I can p-purify them.
+1/11 B-but to do that, I-I have to touch him@...!@
+1/14 ...So we have to subdue him first.
+1/17 @Subdue him?! In that state? Won't we end up fighting him?!
+1/18 But... we can't leave him like this.
+1/19 But... I mean@...@
+1/20 @We'll just have to do our best not to hurt him.
+1/23 @Watch out! He may be out of his mind, but he sure can fight!
+1/24 @...@
+1/29 Raaaaagh!!
+1/32 @Here he comes!
+2/3 @We managed it somehow... I don't think we hurt him too badly@...@
+2/4 @@Tern@, please purify him.
+2/9 @Y-yes! It's s-safe now, right@...?@
+2/10 @@...@
+2/18 Ugh... @Huh?!
+2/20 @Eek!
+2/21 Wh-where am I...? @Who are you?
+2/22 @Thank goodness. Looks like it worked.
+2/23 ...@Whew.
+3/6 @@...I'm @Guy@. You all saved me. @Thanks.
+3/8 @Guy@, @nice to meet you!
+3/9 @Yeah.@...?!@
+3/11 @Aaaaaah!
+3/15 @Eek!@
+3/18 Wh-what is it? Are there still @Vules@ inside you?!
+3/19 @Ah, n-no, I'm fine. Sorry I lost my head there.
+3/20 @Hey, are you sure you're okay? Maybe you need another round of purification.
+3/23 Um, @Guy@ seems clear of @Vules@ now@...@
+3/24 @Really, I'm fine. Nothing's wrong now.
+3/25 What a fuss! @You wouldn't happen to be afraid of women, would you?
+3/26 N-no, it's nothing like that... I think. @Anyway, @Vules@, was it? It's hard to believe.
+3/29 @It's true, though. We're trying to find the cause and put a stop to it.
+3/32 @What about you, @Guy@? If you go back the way we came, you can rest in the Rufres town@...@
+3/33 Well, I don't know my way around. Like you, I can't remember a thing@...@
+3/34 @Would you mind if I came along? I think I could be of some use.
+3/37 @Sure, but take it easy. The @Vules@ had you in their grip until a minute ago.
+3/38 @Yeah, I will. Glad to be with you.
+4/0 Aaaaaagh! Stay away! Don't come any closer! Stop! Please, stop...!
+4/3 So this is what the @Vules@ do... Something troubles me. Why? Have I seen you somewhere...?
+

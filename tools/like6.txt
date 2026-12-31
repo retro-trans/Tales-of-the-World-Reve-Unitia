@@ -1,0 +1,43 @@
+0/1 Ugh, I let my guard down... I should've been able to dodge a blow like that@...@
+0/3 @Indeed! Dressed as a knight, and bested by such a foe? You should be ashamed!
+0/4 @M-My sincerest apologies!
+0/5 @You're right. If I struggle against such a weak @Vule@, I won't survive the battles to come@...@
+0/6 ...My skills fell short. @Please forgive me.
+0/7 @N-No! There's no need to bow! Please, be at ease.
+0/8 ...@I'm sorry. Those awful things I said to you@...@
+0/9 @N-No! I'm the one who should apologize! Please don't give it another thought.
+0/10 @(I bowed without thinking. Why did she have that effect on me? Something about her poise...?)
+0/11 @(How could I be so heartless to someone I've only just met...?)
+0/12 @(Yet I feel as though this has happened before... What a curious feeling.)
+1/2 @...@@Flynn@? May I have a word@...?@
+1/3 @Yes, how may I help you?
+1/4 @About the other day... Those dreadful things I said... I'm truly sorry@...@
+1/5 @Please, there's no need. I'm the one who startled you@...@
+1/6 @My name@...@
+1/7 @...Pardon?
+1/8 @If you don't mind, would you please call me @Natalia@?
+1/9 @And... There's no need to be so formal with me. @Understood?
+1/10 @You are most... No.
+1/11 @Um, you're really kind, @Natalia@.
+1/12 @How can you say that? After the way I spoke to you, I hardly deserve to be called kind@...@
+1/13 @You only said that because you were worried about me, right? I could tell. @Thanks, @Natalia@.
+1/14 @@Flynn@@...!@
+1/15 @Come on, let's go. I'm counting on you to watch my back.
+1/17 ...Of course! Rest assured, I'll support you with all my heart and soul!
+2/2 @Yes! I felt that connect!
+2/3 @My, @Flynn@! A splendid display worthy of a knight!
+2/4 @I thank you for such generous praise! I shall train tirelessly and strive each day to@...@
+2/6 ...Oh.
+2/7 ...Oh.
+2/8 @Ah, sorry! I did it again without thinking@...@
+2/9 ...@Hehe. We really do sound like a knight and his princess.
+2/10 @Hahaha. Funny, I was just thinking the same thing.
+2/11 @Your drive to improve will surely guide many down the right path. @Please never change.
+2/12 @That's more praise than I deserve. But I'm really glad to hear it.
+2/13 ...@@Natalia@, I think your words have the power to give people courage.
+2/14 @With you to lead them, people could feel safe and have hope for the future. @That's how I see it.
+2/15 ...@Thank you. Whatever my station may be back in my own world,
+2/16 @I want to live for others.
+2/17 Bringing happiness to as many people as I can... @That's what makes me happy!
+2/18 @Yeah. No matter who I am in my own world, I want to be someone who can help people, too.
+2/19 ...Like a knight who stands up for justice!@

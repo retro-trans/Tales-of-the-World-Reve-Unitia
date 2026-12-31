@@ -1,0 +1,47 @@
+0/3 @Everyone! Call me right away if you need healing or have a status ailment!
+0/5 Oh, yes! I'll be right there!
+0/7 ...Understood! You're next! Please, hold on until then!
+0/10 ...That's actually kind of cool.
+0/11 @Marta@, take care of this area. @Marta@, your first priority is healing anyone hurt near you.
+0/13 @Oh, sure. Got it.
+0/14 ...Is something wrong, @Marta@?
+0/16 N-no, nothing. Hurry and get to the people calling you, @Annie@.
+0/18 Everyone's waiting for you.
+0/19 @Right. I'll leave this area to you, then. Off I go.
+0/21 ...Okay.
+0/22 @Annie@'s the kind of person who really looks out for others. I wish I could be like that... Maybe.
+1/3 I'll be back after I heal the people over there. Can I leave this area to you until then, @Marta@?
+1/4 @Oh... Okay.
+1/5 I'll be off, then.
+1/7 Actually, wait!
+1/8 @Yes?
+1/10 @Listen, @Annie@, I'm... well, a little jealous of you.
+1/11 You keep track of everyone, and you're so kind. How can I be as thoughtful as you, @Annie@?
+1/12 Me? Thoughtful...?
+1/13 D-don't tell me you don't know! There's got to be a reason, right?
+1/14 Let's see... I think it's just that I don't want anyone getting hurt.
+1/15 It might look like thoughtfulness, but I don't think that's what it is.
+1/16 I'm happy as long as everyone can make it through the battle without serious injuries.
+1/17 And I leave this area to you, @Marta@, because I know I can count on @Marta@.
+1/19 @Well, please take care of things here. I'll be off.
+1/21 ...That's exactly what being thoughtful means, though.
+2/3 @Marta@, I'm sorry to keep asking, but could you look after--
+2/4 No.
+2/5 Huh?
+2/6 I said no! You're always the one running around doing all the work, @Annie@. It's not fair!
+2/7 @Not fair?! Wh-what did I do that wasn't fair...?
+2/8 I'm coming too. Why should you be the only one doing the hard part, @Annie@?
+2/9 Sure, it's important to stay here and protect people,
+2/10 but if we both go, we can get back here twice as fast, right?
+2/11 @Y-yes. That's true.
+2/12 Hey, @Annie@, remember when I said you were thoughtful? I've changed my mind a little.
+2/13 @Annie@, you're TOO thoughtful! You run around on your own. Did you forget you can delegate?
+2/14 @Oh...
+2/15 I knew it. You thought it'd be hard on me, right? No more of that!
+2/16 Let me help. Then we can both be back here in no time!
+2/17 @Yes... You're right. Please do, @Marta@.
+2/18 That's more like it! @Annie@, you start on the left. I'll go around from the right.
+2/19 @Right!
+2/21 ...Maybe if I follow your example, I can learn to be a little thoughtful too.
+2/22 Did you say something, @Marta@?
+2/23 @N-no, nothing! Okay, let's go, @Annie@!

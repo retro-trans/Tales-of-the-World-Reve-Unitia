@@ -1,0 +1,194 @@
+0/6 What is this place? I knew the building was big, but...
+0/7 So huge... Like whole town in here!
+0/8 These used to be the Dream Keepers' quarters. The barrier sealing @Rahu@ is farther in.
+0/11 But there's nobody here...
+0/12 @Rahu@'s grown stronger. Every Dream Keeper is busy maintaining the barrier now.
+0/15 So that's why it's deserted. ...You're really up against it.
+0/18 @Rahu@ was sealed away long ago, yes? Do you know why it's stirring now?
+0/19 Rufres lore describes @Revalia@ as a mirror reflecting the state of countless worlds.
+0/20 I think it's mainly because negative emotions are on the rise in the Waking Worlds.
+0/21 You mean because life hard in @Meredy@'s world and all the others?
+0/22 Their hearts must be heavy, at least. Our duty is to restore balance through purification.
+0/26 Noble sentiments, but what's the point if you screw it up?
+0/27 True... @Rahu@ and the other @Vules@ are growing too strong for the Dream Keepers alone.
+0/28 It takes every Dream Keeper just to keep @Rahu@ sealed away. We have no one left to stop the @Vules@ outside.
+0/29 So with the adults gone, the frightened Rufres children summoned us. They're in town, yes?
+0/32 There's a town?! Sounds a hell of a lot safer than this place. Let's get going!
+0/33 Someday, if we get the chance. For now, please wait.
+0/34 Huh? Why the hell should I?!
+0/35 If you go out alone, you'll fall prey to the @Vules@. And I can't be away from here for long.
+0/36 You gotta be kidding! You dragged me into this! Why should I have to put up with it?!
+0/37 He never said he wouldn't take you. We've just got other problems to deal with first. Be patient.
+0/38 ...Aw, damn it!
+0/39 I'm sorry. But why is the @Vules@' presence so strong? Here, inside the @Melancholium@, of all places...
+0/40 Come to think of it, there's no sign of the Awakened Dreamers who landed here either.
+0/43 So they're farther in?
+0/44 ...@Rahu@'s barrier is up ahead. Could they have... No, let's hurry.
+0/45 H-hey, you're saying it's dangerous up ahead, right? Maybe we shouldn't go.
+0/46 Then stay here alone. Can't promise the @Vules@ won't come for you, though.
+0/47 When @Rahu@ stirs, it draws in @Vules@ from outside to grow stronger. Right now, anything could happen.
+0/50 Then let's get it over with.
+0/63 @Baiba! Everybody asleep! All these Rufres?
+0/64 The Dream Keepers. They maintain the barrier in their sleep.
+0/65 All the Dream Keepers sustain the barrier, and to do so, they sleep...
+0/66 @Nacht@, could it be you're the only one awake here?
+0/67 ...Sleep brings out their full power, but it also leaves them defenseless. Someone has to keep watch.
+0/72 All by yourself... It must be lonely.
+0/73 Someone has to do it. Especially since it started drawing @Vules@ from within and without.
+0/74 ...The barrier is stable again. @Rahu@'s pulse seems to have settled too.
+0/78 But something definitely happened while we were on the bridge, right?
+0/79 Yes, but...!
+0/88 @H-hey, are you sure you can change again?! Don't push it!
+0/89 I'm... fine, @Luke@. Look out. They're coming...!
+0/90 @What?!
+0/100 @@...@
+0/101 @@...@
+0/102 @@...@
+0/112 Awakened Dreamers... But the @Vules@' aura is so strong. Is this more than mere possession...?
+0/113 Something's wrong with them...
+0/114 So that's what's become of our shooting stars. They hardly look open to discussion.
+0/118 Then there's only one thing to do, right?
+0/119 Yes, we must purify them. But the aura of the @Vules@ surrounding them is dangerously strong.
+0/123 Seriously? A strong @Vule@ aura means we're gonna get swarmed again, right?!
+0/124 Worse. In my present state, I'm not even sure I can protect you from their influence...
+0/125 @N-no way! I'm not fighting!
+0/126 Oh? Suit yourself. Better than having you in our way.
+0/131 @@Meredy@ will fight!
+0/132 ...I'm ready.
+0/137 @Zelos@, what about you?
+0/138 Am I fighting? Well, with lovely @Meredy@ and sweet @Presea@ watching, I ought to show off a little.
+0/143 @H-hey, you guys serious?!
+0/144 You stay here. As long as those three keep their distance, you should be safe.
+0/151 @Nacht@, here they come!
+0/152 @@Meredy@, your way!
+0/153 @Got it! Lightning!
+0/161 @Wh-what the hell...? Why are they fighting...?
+0/170 @Eek!
+0/174 First Aid! Now, now, @Meredy@, sweetie, that won't do. Just leave this to yours truly!
+0/175 @Stand around like that and you'll get bitten!
+0/182 I... I... Argh, fine! I'll fight too!
+0/190 My, what brought that on? Don't blame me if you regret it.
+0/191 @Shut up! I said I'd fight, so what does it matter?!
+0/192 Oh, you're in? Watch out they don't bite your head off!
+1/5 The @Vules@' aura... It's too strong for me to cancel out completely!
+1/6 @Ooh, head all dizzy...
+1/7 @Yours truly's feeling a little sick too...
+1/12 I see. So this is what @Nacht@ meant by the influence of the @Vules@.
+1/13 It'll probably affect our bodies as well as our minds. Keep up with healing and treating ailments.
+1/14 So we can't take our sweet time. We just gotta take those three down, right?
+1/17 Hey, are those three on the same side?!
+1/18 Odd. They've lost all reason, yet they don't fight each other. Much like your typical @Vules@.
+1/19 @Vules@ are pure emotion and impulse. They have no reason. Yet somehow, @Vules@ never attack each other.
+1/22 Just because they're not enemies doesn't mean they're friends, huh? Pretty cold.
+1/23 At least we can restore Awakened Dreamers by purifying them. Let's hurry.
+2/4 @Aaaagh! I... I won't ever... Never again... Aaaaaagh!
+2/5 Something he kept buried has surfaced, and it's tormenting him... I must purify him quickly!
+3/3 @Stay out of my waaaay! I... I didn't do anything wrong!
+3/5 The @Vules@ have taken her over completely. But this much power... Could it be...?
+4/3 @Destroy! Destroy! Destroy! Raaaaaaaagh!
+4/4 Such terrible rage... But once free of the @Vules@, his reason should let him control it...!
+5/3 @You... You're...?!
+5/4 @Hang on! @Meredy@ will listen to you!
+5/5 @Me... Mer...edy?
+5/6 Huh?! You know @Meredy@?!
+5/7 @Aaaaaaaaagh!
+5/8 No good... @Meredy@ will save you! Promise, promise!
+6/3 Damn it, I knew there'd be more!
+6/4 @Rahu@'s stirring and drawing in @Vules@... Unless we purify them soon, there'll be no end to it!
+7/3 Now... I can purify them.
+7/4 Still got a little cleaning up to do before we can catch our breath, though.
+7/10 A nuisance, to be sure, but we'd best leave nothing to trouble us later.
+7/11 @Little more! Keep going!
+8/4 @Ugh... My head...
+8/5 @What the hell...? I feel sick...
+8/6 @...Feels like I just woke up from a really nasty dream...
+8/13 I'm no expert, but are you sure you got it all out of them?
+8/14 Yes, they're fully purified. It's probably the aftereffects of such powerful @Vules@ possessing them.
+8/22 Judging by the situation, did we cause you trouble? Sorry, I can't remember a thing...
+8/23 Yeah, you did. Then again, we're all in the same boat with our memories.
+8/31 Anyway, you guys saved us, huh?
+8/32 So glad you're all safe!
+8/36 Thanks. I'm @Marta@. ...I'm so confused I can't remember anything else.
+8/39 I'm @Reid@.
+8/42 I'm @Julius@... @Julius Will Kresnik@.
+8/50 So what was it that got into @Julius@ and the others? Seemed a little different this time.
+8/51 ...@Julius@ and the others may have fallen inside the barrier.
+8/52 You mean they struck the barrier?
+8/57 Struck? @Marta@ and friends hit barrier?
+8/58 The barrier keeps @Vules@ from getting in or out. It doesn't stop Awakened Dreamers.
+8/59 Landing near @Rahu@ may have driven them mad. The breach the stars made may have drawn @Vules@.
+8/60 Wait, so that crazy strong @Vule@ aura came from @Rahu@ itself? That's no joke...
+8/61 Had you hit @Rahu@ itself, you might have lost more than your minds. It might have absorbed you.
+8/66 So we were lucky.
+8/67 The breach has healed. The @Melancholium@ is clear of the @Vules@' aura. But...
+8/71 Only a temporary fix?
+8/72 Yes. As @Rahu@ grows stronger, the barrier grows less stable. It's getting harder to go far afield.
+8/73 Seriously...? So now we can't even get to that safe Rufres town?!
+8/80 ...I don't get all the details, but we're in a real fix, huh...
+8/81 Yeah, but if we wanna get back to our own worlds, looks like we'll have to do something about it.
+8/82 I'd really prefer to leave such exertions to the younger generation.
+8/90 But with this many of us, couldn't we beat this @Rahu@ thing?
+8/91 @Ooh, @Marta@, I love that optimism! I might even put some effort in!
+8/92 @Waiil! Then no need for barrier!
+8/99 We Rufres have long dreamed of defeating @Rahu@. If only we could. As it is, we can barely keep it sealed.
+8/100 ...We can't go to town, but now that the barrier's stable, it's safe inside the @Melancholium@.
+8/101 @R-really?
+8/102 Yes. With so many Dream Keepers here, you can stay sane and rest even without my power.
+8/103 That's a relief.
+8/104 Well, I'll get right to it, then. Huh? @Nacht@, what are you doing?
+8/105 @I... I have to go.
+8/110 @Baiba! @Nacht@ needs proper rest too!
+8/111 You should... rest.
+8/116 Going after more Awakened Dreamers? You won't get far on your own.
+8/117 @I'm worried about the other Dreamers too, but... there's something I want to look into.
+8/118 Oh? What might that be?
+8/119 ...The possibility of defeating @Rahu@. No, of destroying it.
+8/124 What, there's a way to do that?!
+8/125 I can't be sure. I just seem to recall a passage in an old legend about an attempt to do so.
+8/126 A way to destroy @Rahu@? Well, @Rahu@'s alive and kicking, so even if they tried, they failed, right?
+8/127 Perhaps. Or it may refer to the seal we have now. Either way, I need more information.
+8/132 Do you have a lead? I don't think it would be wise to go searching blindly.
+8/133 Some ruins led me to the legend of the Dream Weavers. I might find something there.
+8/134 But we just got out of a fight... You need to rest too!
+8/135 Thank you, but it's my duty. I'll avoid fighting as much as I can. I'll be fine. You all rest here--
+8/139 Duty, mission... Pretty grand stuff.
+8/140 ...I'm sorry.
+8/141 And that's the other thing you keep saying. How about letting your guard down a little?
+8/142 What... do you mean...?
+8/143 For a sharp guy, you can be pretty dense. I'm saying I'll help.
+8/148 @Meredy@ help too! No making @Nacht@ do everything alone!
+8/149 Well... can't just let you go on your own.
+8/154 Right! You saved us, so let us return the favor!
+8/155 Even if you tell us to rest, we can't while you're working...
+8/160 Well, if my darlings @Meredy@, @Marta@ and @Presea@ are going, how can I say no?
+8/161 If this world is connected to ours, I can't ignore what's happening. Please let me help.
+8/167 You heard them, @Luke@?
+8/168 Why single me out?! It'd creep me out to stay here alone anyway. I'm coming too!
+8/169 All of you... Thank you.
+8/175 Still, @Luke@'s right. It's a little bare in here.
+8/176 True. If we're going to use this place as a base, we should make it more functional.
+8/182 Yeah. A mountain or a field'd be nice. Doesn't look like we can eat @Vules@, and we need food somehow.
+8/183 @Baiba! @Reid@ wants to eat @Vules@?!
+8/184 @Are you crazy?! Who'd eat one of those things?!
+8/192 A shop or two would come in handy, but I guess that's asking a bit much.
+8/193 Come to think of it, only a few of us can heal, too.
+8/194 A shop, you say...
+8/195 Got something in mind?
+8/196 As dwellers in dreams, we Rufres can give form to our will.
+8/197 If I sift through the countless minds that shape @Revalia@ and gather images that fit, then...
+8/210 Is this... a shop? Well, color me impressed!
+8/212 A shop... Wait, what about money? You need money to shop, right?
+8/213 Oh, right. Money, huh...
+8/220 In that case, there's something we picked up when we defeated the @Vules@.
+8/221 These shiny, jingly things?
+8/228 I see. So even the idea of earning rewards for defeating foes comes from our own minds.
+8/229 Nothing wasted. How very convenient.
+8/230 ...Hah... Hah... Will it... be of use?
+8/231 A great help, @Nacht@. Let's get ready here first. You should rest at least until we're done.
+8/232 Thank you. I think I will. Let me know when you're ready.
+8/240 ...You know, @Julius@ really seems like a grown-up you can count on!
+8/241 Grown-up? @Jade@ is grown-up too!
+8/242 Hmm, well, sure, but it's just not the same.
+8/243 Hey, you hear that?
+8/246 Ha ha ha! We all grow old in our own way.
+8/248 Whoa!

@@ -1,0 +1,45 @@
+0/3 @Hey, @Ludger@, we're pouch buddies!
+0/4 You're right. What's that stuffed toy on your hip pouch, @Marta@?
+0/5 @Oh, come on! You know we've all lost our memories. How would I know?
+0/6 Oh, right. But it's not a creature we've seen in @Revalia@.
+0/7 Maybe it's your pet back home, @Marta@.
+0/8 @Huh? You think I've got one of these at home?
+0/9 But would I really make a plushie of my pet and put it on my pouch?
+0/10 True. If it's your pet, you'll see it when you get home.
+0/11 Exactly. You'd have to get lonely pretty easily to take it everywhere you go.
+0/12 I don't think I'd do that. So this plushie can't be my pet.
+0/13 ...
+0/14 @Huh? Something wrong?
+0/15 No... Nothing. But that kind of felt like a stab in the heart...
+0/16 Oh, maybe it's to do with your memories. You get lonely easily, @Ludger@.
+0/17 @N-no, I don't!
+1/3 We talked about my pouch, but we never talked about yours, @Ludger@.
+1/4 @Oh, right.
+1/5 You've got one on your leg and one on your hip. Oh, there's a feather on the hip one! Such a vivid blue!
+1/6 You've got a classy sense of style, @Ludger@.
+1/7 You think so?
+1/8 Look, even the metal fittings on your pouch and tie match! Oh... Is it custom-made?
+1/9 ...@Ludger@, you're rich!
+1/10 @Gaaah!
+1/11 ...Huh? First the pet thing, now this. Is money a sore subject too?
+1/12 Yeah... I don't know why, but that felt like another stab in the heart...
+1/13 ...@Ludger@, you're more sensitive than I thought.
+1/14 @Ugh... Is this 'cause of my memories back home too...?
+2/3 @Aaaaaaaaah!
+2/4 @Ludger@! So much blood...! You're bleeding from your leg!
+2/5 @Agh...!
+2/6 Hold on, I'll heal you! Let me see the wound...!
+2/8 I was hit... right here...
+2/9 @Eek...!
+2/10 Wait, why's the pouch on your leg bleeding?
+2/11 @Ludger@, is your pouch fused to your leg or something?
+2/13 @What a waste...!
+2/14 @Geez! I don't get it! Explain!
+2/15 Last time I was on cooking duty, we had so much... I took some...
+2/16 Tomato ketchup... Lots of it...
+2/17 You stuffed tomato ketchup in your leg pouch and crushed it? Why?
+2/18 @I don't know... But carrying this around... I felt like I'd get to see someone...
+2/19 @Don't scare me like that! Idiot! @Ludger@, you idiot! I worried for nothing!
+2/21 @S-sorry...
+2/22 That's it, @Ludger@! No more tomato ketchup in your pouch!
+2/23 @...Okay, I promise, @Marta@.

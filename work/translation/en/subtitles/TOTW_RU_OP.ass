@@ -1,0 +1,13 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 400
+PlayResY: 240
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Banner,Lato,14,&H00FFFFFF,&H00FFFFFF,&H00394200,&H00000000,-1,0,0,0,100,100,1.1,0,1,0.5,0,5,0,0,0,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:41.34,0:01:51.00,Banner,,0,0,0,,{\an7\move(196,168,196,162,0,1600)\org(196,162)\fscx100\fscy100\1c&H455900&\bord0\p1}m -154 0 l -139 -9 l 139 -9 l 154 0 l 139 9 l -139 9 l -154 0
+Dialogue: 1,0:01:41.34,0:01:51.00,Banner,,0,0,0,,{\move(196,168,196,162,0,1600)}TALES OF THE WORLD  •  REVE UNITIA

@@ -1,0 +1,32 @@
+0/3 @@Caius@, there's something I want to ask you...
+0/4 @You wanna ask me something, @Senel@? Sure, go ahead.
+0/5 Sometimes you turn into a beast during battle, right? How does that work?
+0/6 I don't know either. Maybe it's because I lost my memories...
+0/7 @Oh, right. Sorry. I shouldn't have asked.
+0/8 It's fine, but what made you curious?
+0/9 I can't say for sure with my memories gone, but... I feel like I know someone like you...
+0/10 @Seriously?!
+0/11 @Sorry, I'm not sure. But something rings a bell...
+0/12 @Please, if you think of anything, let me know!
+1/3 Hey, @Senel@. Remember anything since we talked?
+1/4 @No... I have a feeling the one I'm thinking of fought in beast form too.
+1/5 @Transformed like me?!
+1/6 Transformed...? I don't think so... Oh, right. Something about going back to the wild someday...
+1/7 @B-back to the wild?!
+1/8 ! Wait, does that mean you'll go back to the wild someday too, @Caius@?
+1/9 @Me, back to the wild...? As in, I'll lose my human form for good...? No...
+2/3 @I... What am I...?
+2/4 @Caius@, sorry, but...
+2/5 @@Senel@! ...Think you're about to remember something else?
+2/6 No, um, I want to apologize today.
+2/7 Apologize? Why?
+2/8 I'm sorry I worried you, saying things I wasn't sure about. I think I had it all wrong.
+2/9 @A-all wrong?
+2/10 The one I know is probably nothing like you.
+2/11 @Huh? But...
+2/12 I don't remember home, but I know the guy right in front of me. I think you're human, just like me.
+2/13 @Human... But you don't turn into a beast like me, do you, @Senel@?
+2/14 Even if you turn into a beast sometimes, @Caius@, you're just like me. I don't see a difference.
+2/15 @Senel@... I'm glad to hear you say that.
+2/16 Besides, the one I know... I don't think they spoke human language. Barked a lot, though...
+2/17 Wait... Wasn't that just a regular animal...?

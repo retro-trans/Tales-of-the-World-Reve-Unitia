@@ -1,0 +1,100 @@
+0/3 @@So this is the Desert of Hatred@... @It looks like any other desert. What's this crushing weight I feel...?
+0/4 @Yes... It feels as if my skin's prickling.
+0/5 I feel sick... If I let my guard down, I think I might lose my mind.
+0/9 @W-We have to search a place like this? Oh, great...
+0/14 This isn't ordinary heat. It's as if someone's directing all their hostility at us.
+0/28 Pure malice, out to hurt anything... Wow. I've never seen such undiluted @Vule@ influence.
+0/29 ...@Everyone, whatever you do, stay close to me.
+0/30 @Right. We're counting on you.
+0/32 ...It really feels like @Tern@'s gotten stronger.
+0/33 @Yeah, I think he has. Our friend's getting stronger right before our eyes. ...@Feels good, huh?
+0/37 @But how the hell do we search a desert this huge? What's our first move?
+0/40 ...@Dig?
+0/43 That's impossible... Hey, @@Norma@, any ideas? You're good at hunting for treasure, right?
+0/46 Even I can't do much in the middle of all this nothing with zero clues. @Y'know?
+0/49 We can't split up if we have to stay near @Tern@... @@Tern@?
+0/50 @......@I feel... something. ...Over there?
+0/59 @Around here?
+0/60 @Yes. There's something... I don't know what it is, but it feels warm.
+0/61 @All right, let's start digging!
+0/62 @@Well, this is a surprise.
+0/69 @Jade@?! And @Nacht@, too!
+0/70 @Presea@ did tell me, but @Tern@ really is growing up fast. @What shall we do, @Nacht@?
+0/71 @......@
+0/75 @What's this?! He's not even trying to hide his hostility@...@
+0/78 @Nacht@! Why are you doing this?! Why do I have to be sacrificed?!
+0/79 @Answer me, @Nacht@!
+0/82 You@...@
+0/86 @You're dangerous!
+0/89 @Nacht@?!
+0/92 @Let the hatred of this land consume you!
+1/2 @They're huge! What ARE those monsters?!
+1/3 How sinister... It's as if the very hatred in this desert has taken form.
+1/7 @Correct. @Nacht@ made these @Vules@ especially for you. His hostility made manifest, one might say.
+1/11 @U-Ugh, I feel sick... We have to fight those things?!
+1/12 This could take some doing.
+1/18 The Awakened Dreamers and @Tern@... @You're all dangerous! Dangerous!! DANGEROUS!!!
+1/19 Vanish from every dimension, every world!!
+1/22 @Do you mean it, @Nacht@?! Would you really do that to me and the Awakened Dreamers...?
+1/25 Must I repeat myself? I stand above all other Rufres. If I say I'll do it, it's as good as done.
+1/28 If that's how you really feel, @Nacht@... @I-I'll... I'll fight you, @Nacht@!
+1/31 @Ha! A lonely little fledgling, barely out of the nest, who never even made Dream Keeper!
+1/32 And the minute you become a Dream Weaver, you think you're all grown up? What a joke!
+1/35 He's not alone. We're right here with @Tern@.
+1/38 ...Then I'll scatter your remains across the desert together!
+2/0 Damn that @Nacht@...! @He just called in more lackeys!
+3/1 @Heyyy! That @Vule@ called its minions and then went into hiding!
+3/2 If the boss wants to hide, @we'll deal with its minions or its young or whatever they are first@...!@
+4/1 The big bug's back@...!@
+4/2 @Let's take it down before it calls for more help!
+5/1 @Whew, that was the last one... right?
+5/2 @@Nacht@... I don't see him anywhere. Or @Jade@. Did they run away?
+5/5 I don't sense @Nacht@, his friends or any other @Vules@. ...I don't think they're nearby anymore.
+5/6 We had so much to ask him, but we ended up fighting before we could. Are you okay, @Tern@?
+5/7 Oh, yes. I'm... fine.
+5/10 Maybe it's because we beat that @Vule@, but the pressure's eased a little. @Let's look while we can.
+5/15 @Nacht@...
+6/2 @......@
+6/3 @......@
+6/4 @I can't find it.
+6/5 @Me neither@...@
+6/15 @I've got sand all through my shoes and clothes@...@
+6/18 Tell me about it. It's even inside my gloves. ...@Hey, can we hurry up and find this thing?
+6/22 @@Tern@, can you narrow it down a little more?
+6/29 @I know it's around here. But the influence of the @Vules@ is so strong@...@
+6/34 @Guess we'll just have to keep at it.
+6/36 Yeah. I'll go check over there again.
+6/37 @Okay. Thanks, @Cress@.
+6/44 @Hmm, hmm, hmm...
+6/45 @Hm? Ooooh?
+6/47 @Wh-What is it, @Norma@?
+6/48 @Something small, hard and round in the sand... @Ta-da! Found it!
+6/49 An orb...? Is that the Orb of Love depicted on the tablet?
+6/54 Probably... I feel something besides hatred. It's gentle and warm@...@
+6/57 Who could find this little thing in a whole mountain of sand? @Why, yours truly, of course!
+6/63 The Orb of Love, huh? So there are two more like it?
+6/64 If the tablet's right, yes.
+6/65 If we get all three together, we might be able to beat @Rahu@, right?
+6/66 Now, about how to use that orb... @Tern@, do you have any idea?
+6/69 Sorry... I've been concentrating on it for a while now, but it's not responding.
+6/72 Then we'll have to find out how to use it, too. @And why @Nacht@'s getting in our way.
+6/79 ...Hey, guys? A little praise wouldn't hurt, you know!
+6/85 @Oh! Sorry. You're right. You really helped us out, @Norma@.
+6/86 @Yeah! You sure can't resist a treasure.
+6/87 @Truly extraordinary persistence.
+6/88 @Indeed. Anyone less obsessed would have missed it.
+6/94 @Argh! What kind of praise is that?! You can do better! Like, "All hail @Norma@!" Or "@Norma@'s a genius!"
+6/101 @Um, excuse me, @Lloyd@!
+6/102 @Hm? What's up, @Tern@?
+6/103 @Thank you! When you said you were right there with me, it made me so happy!
+6/104 @Aw, come on, you don't have to thank me for that.
+6/105 @Yeah. When you're friends, some things just go without saying.
+6/106 @All right, let's keep it up and find the other two!
+6/107 ...@Right!
+7/2 Heh. You're pretty good.
+7/5 Damn right! You think that's enough to get us down?!
+7/8 Then let's make it a little more challenging.
+7/12 What the... Whoa, a sandstorm?!
+7/13 Watch out! If it catches you, you won't be able to fight properly!
+8/0 @Tern@... My successor... Do you think you can beat me just because you're a Dream Weaver, too?
+8/3 ...I... As a Rufres, I'll protect the Awakened Dreamers... So I'll... I'll fight you, @Nacht@!

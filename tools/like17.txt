@@ -1,0 +1,47 @@
+0/2 @Oh, @Guy@! Listen, @Meredy@ looking for something. Will you help look?
+0/3 Hm? @Sure, if you think I can help. What are you looking for?
+0/4 @Thank you! Okay, excuse me!
+0/8 @Waaaah?!
+0/10 Anya, @Guy@! Baaeti usu badii mugubautia yaio?
+0/11 @Anya... Wh-What was that?
+0/12 @Ah, sorry. @Meredy@ asked @Guy@, "What's wrong?"
+0/13 @Oh, I see... The truth is, I can't really explain it myself. Sorry.
+0/14 ...? @Oh. Okay.
+0/15 ...By the way, @why'd you run right into me?
+0/16 Hmm. See, @Meredy@ looking for something important. @Think this how I used to look for it.
+0/17 ...@Haha, were you hoping I'd drop something if you crashed into me?
+0/18 @Meredy@ doesn't know either. @But @Guy@ doesn't have it. I think.
+0/19 @I-I see. Well, that's too bad. Hahaha@...@
+1/2 @@Guy@... @Meredy@ wants to say sorry to @Guy@@...@
+1/3 @Hm? What's this all of a sudden?
+1/4 @Well, before, I did something @Guy@ really didn't like... @Right?
+1/5 @Oh, when you ran into me. You didn't do anything wrong. @Don't worry about it.
+1/6 Doesn't look like you found what you were after, @but let me know if I can help again.
+1/7 @Waiil! @Guy@ such a nice guy!
+1/8 @Hahaha! Why, I'm honored.
+1/9 @Then @Meredy@ wants to thank @Guy@! Anything you want?
+1/10 @You don't have to go to all that trouble. I don't need anything.
+1/11 @Really@...?@
+1/12 Hmm@...@
+1/13 @Then @Meredy@ sleeps next to @Guy@ tonight!
+1/14 @What?!
+1/18 ...? Why so surprised? @Meredy@ lost memories. But pretty sure... @@Meredy@ does this all the time!
+1/19 @G-Give me a break! I mean, sorry! No offense!
+1/20 But that's really not necessary--!@
+1/21 ...Baaya muiti?
+2/2 ...@@Meredy@. This time I'm the one who owes you an apology@...@
+2/3 @Hm? Why?
+2/4 @Twice now, I've acted scared of you while we were talking. @I'm really sorry@...@
+2/5 ...@@Guy@ acts strange when @Meredy@ here. @...@@You don't like @Meredy@?
+2/6 @Of course I like you. You're so bright and cheerful.
+2/7 @Baiba! Tiaemuku yaio! But why @act strange?
+2/8 Sorry I didn't tell you sooner... @I seem to be scared of being touched by women@...@
+2/9 @Oh, don't get me wrong. I don't dislike women. @Quite the opposite, actually@...@
+2/10 Tiaeti usu tii buedo... @@Meredy@ understands. I try not to touch @Guy@.
+2/11 @Haha, I'd really appreciate that.
+2/12 ...Hey, @Guy@... @We still friends?
+2/13 @Of course. Here's to being friends, @@Meredy@.
+2/14 @U etu waiomutiumugu imu yaio! @Thank you!
+2/17 @Eek! Whoa, whoa, whoa, whoa!!
+2/18 I said, please don't touch me...@
+2/19 @Oh, @Guy@, sorry!

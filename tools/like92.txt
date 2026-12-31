@@ -1,0 +1,44 @@
+0/0 @Ugh... This @Vule@'s pretty strong@...!@
+0/2 Leave it to me@...! ...@Frigid Blade!
+0/4 @Yeeow! That's cold!!@
+0/5 @Whatcha gonna do if I catch me a cold?!
+0/6 @...?!@ @Wh-Who was that?
+0/7 Honestly@... @I'm glad you beat the @Vule@, but a sudden blast of ice like that is a real shock!
+0/8 @...?@ O-Oh... Sorry.
+0/9 A little farther away next time, okay?
+0/11 @(That woman's voice... I've never heard anyone speak like that...)@
+0/12 @(There's nobody else here but us...)@
+0/13 @(...Was I hearing things?)@
+1/0 Ugh... This @Vule@'s really strong, too@...!@
+1/2 @...@Frigid Blade!
+1/4 @Yeeow! That's cold!!@
+1/5 @I'm gonna catch me a cold for sure!
+1/6 @...!@
+1/7 ...@Veigue@! The @Vule@'s still alive! I'll finish it with a kick...
+1/8 @...@
+1/9 Frigid Blade!
+1/11 @Yeeow?!
+1/12 ...@Veigue@! @I told ya that arte's freezin'! Get farther away when ya use it!
+1/13 @I'll catch me a cold if ya spring it on me up close like that!
+1/14 @...@
+1/15 @Kohaku@. Your accent changes when you get cold...
+1/16 @...!@ @Huh? It does? Hmm, come to think of it...
+1/17 I guess I start talking like that when I get cold.
+1/18 ...@I wonder why.
+1/19 ...Who knows?
+2/1 Frigid Blade!
+2/3 Whoa! @V-@Veigue@! That arte again! Are ya tryin' to kill me?!
+2/4 @...@
+2/5 @...!@
+2/6 ...@Veigue@? What's wrong? You're just standing there where you used your arte...
+2/7 The cold air feels good...
+2/8 For some reason, I feel at peace in cool... no, cold places.
+2/9 Perhaps you do, too...
+2/10 @...@
+2/12 @...!!@ @Yeah. This kind of biting cold feels a little familiar to me, too.
+2/14 @Hey, @Veigue@. Maybe we lived somewhere cold like this.
+2/15 ...Maybe so.
+2/16 ...Frigid Blade!
+2/18 @Yeeow!!@
+2/19 ...I told ya, no matter how much it reminds ya of home, don't spring that arte on me!
+2/20 Uh... S-Sorry...

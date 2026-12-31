@@ -1,0 +1,122 @@
+0/3 The star fell near here. I sense many @Vules@... and something else. I must hurry...
+0/11 ...
+0/12 @...Ngh. ...Where am I...?
+0/15 Oh, you're awake.
+0/16 ...Who the hell are you?
+0/17 I could ask you the very same question.
+0/18 You get your kicks watching people sleep? I'm @Yuri@. @Yuri Lowell@. You?
+0/19 I'm @Jade Curtiss@. Now, @Yuri@, I have a question for you. What else do you know?
+0/20 @What do you mean, what... Huh? ...
+0/21 ...I get it. You too, huh?
+0/22 Very perceptive. I did have some small hope, but no luck, I see.
+0/23 Yeah. My head's all foggy. I'm drawing a blank. All I know is something's seriously wrong.
+0/24 That makes two of us. I woke up just a little while ago myself, and I can't remember a thing.
+0/25 Huh. Didn't figure you for the type to come right out and admit it.
+0/26 I thought it might improve our odds of survival. Two men, no memories, no idea where we are...
+0/27 Fair enough. So, what's your next move?
+0/28 Well... I'd been counting on you, so at the moment I'm quite overcome with despair.
+0/29 Yeah, right. You don't look the least bit-- Whoa!
+0/36 ...A monster, is it? Hmm. Well, I think we can rule out this being a safe place.
+0/37 Hey, you knew that thing was there, didn't you?
+0/38 Whatever do you mean? More to the point, did you see how it vanished the instant it fell?
+0/39 ...You're a real piece of work. Yeah, I saw. And even with no memory, I think it's weird. Happy now?
+0/40 Quite. One more thing. It looks like an ordinary forest, yet I've felt a strange presence all around us.
+0/41 And it's getting stronger by the second. Lucky us.
+0/43 Here comes another one. Pull your weight this time!
+0/49 ...Everything you say rubs me the wrong way. Anyone ever tell you you talk in circles?
+0/50 And you seem quite incapable of speaking without picking a fight.
+0/56 Usually I'd just ignore an ass like you, but I guess you caught me on a bad day.
+0/57 Yes, I'd just as soon avoid getting acquainted with your sort myself.
+0/59 @Bring it on, you smug bastard!
+0/61 @That's rich, coming from a boor like you. You're insufferable!
+0/68 ...Definitely different from the @Vules@. Close... Just ahead... There!
+1/2 @What's happening?! Could they be @Vules@ in disguise too?!
+1/3 ...No, they feel different. So these are Awakened Dreamers. Has the aura of the @Vules@ infected them?
+1/4 Purifying the @Vules@' aura should bring them to their senses. But do I have the strength left?
+1/5 ...If they're Awakened Dreamers, then as a Rufres... it's my duty.
+1/7 I can't purify them until I subdue them. I'd rather not hurt them, but...
+1/14 @Ugh... That last battle took more out of me than I thought...
+1/15 I'll purify one of them first. With any luck, he'll help me with the other.
+2/2 @Raaaaagh!
+2/5 Such rage! His heart is pure and fierce, but the @Vules@ have twisted it. I must set him right...!
+3/2 @...Ghh... Ugh...!
+3/5 Fierce anger... Frustration, anguish... Despair laid bare against his will... I must set this right.
+4/5 I've purified the @Vules@' aura clinging to him. He should come to his senses now...
+4/6 @...Ow... Huh? Who are you...?
+4/7 I'm @Nacht@ of the Rufres. The aura of the @Vules@ drove you mad. I'm glad you're back to normal.
+4/8 I'm @Yuri@. ...Back to normal? Wait, are you the one who did this to me?
+4/10 I'm sorry. I had to immobilize you to bring you back to your senses.
+4/11 I see. Well, if I lost it, I guess I can't complain.
+4/12 I'll explain later. Would you help me cure the other man over there?
+4/13 ...So I just gotta knock some sense into @Jade@ and stop his rampage? Sure, leave it to me.
+5/2 @Gaaah...!
+5/8 @Oh no! Are the @Vules@ getting a stronger hold on him?!
+5/9 Hey, now we've got company too!
+5/10 The @Vules@' auras attract one another. Unless we purify him soon, they'll keep coming.
+5/11 So we'd better ignore the small fry and go straight for @Jade@.
+6/3 Oh, come on. More of 'em?
+6/4 No matter how many we defeat, they'll keep coming. If we can just bring him to his senses...!
+6/5 Got it. Let's go!
+7/2 @Ngh...!
+7/6 @Whoa, there... Really can't get through to him, can you?
+7/7 It's the @Vules@. He's lost all reason. Only his strongest emotions drive him now. ...He's dangerous.
+7/8 Sheesh. I'm starting to wonder if I really lucked out getting cured first.
+8/3 I've purified the @Vules@' aura clinging to him. He should come to his senses now...
+8/4 @...I... Oh, and who might you be? I don't believe we've met.
+8/5 I'm @Nacht@ of the Rufres. The aura of the @Vules@ drove you mad. I'm glad you're back to normal.
+8/6 Mad? Me? I'd rather not entertain the thought, but given the circumstances, I must believe you.
+8/7 I'm sorry. I had to immobilize you to bring you back to your senses.
+8/9 I see. A slightly gentler touch might have been nice, but no matter.
+8/10 I'll explain later. Would you help me cure the other man over there?
+8/11 Is that @Yuri@? I'd hate to think I looked anything like that.
+8/12 I could use an ally or two... Hmm, very well. I'll help. You just need me to immobilize him?
+8/13 Thank you. Once you stop him, I can purify him.
+8/14 Just to be clear, you want him alive?
+8/15 ...Alive, please.
+9/2 Gaaaaah!
+9/8 @Oh no! Are the @Vules@ getting a stronger hold on him?!
+9/9 How tiresome. Reinforcements too.
+9/10 The @Vules@' auras attract one another. Unless we purify him soon, they'll keep coming.
+9/11 So we need to defeat @Yuri@ quickly? That does seem faster than dealing with the small fry.
+10/3 One after another. Is there no end to them?
+10/4 No matter how many we defeat, they'll keep coming. If we can just bring him to his senses...!
+10/5 So that's our only option. Very well.
+11/2 @Gaaaaaah!
+11/6 I see what you mean. He hardly looks open to reason.
+11/7 It's the @Vules@. He's lost all reason. Only his strongest emotions drive him now. ...He's dangerous.
+11/8 Fascinating. Still, at the thought of anyone seeing me like this, I'm relieved you cured me first.
+12/2 @Good! Now I can purify him!
+13/7 ...Hah... Hah... Urgh...!
+13/14 @What the--?! ...Hey, is that you, @Nacht@? You sure shrank a lot.
+13/15 ...I'm fine. I seem to have pushed myself a bit too hard.
+13/16 That other form seems to take quite a toll on you.
+13/17 Now that the enemy's gone, why don't you rest a bit? You can answer our questions while you do.
+13/21 ...@Vules@ and Rufres at war in @Revalia@, a world of dreams, huh?
+13/22 And since you Rufres can't fight, you tried to summon us to fight for you and botched it.
+13/23 I know it's hard to believe, but it's...
+13/24 It is indeed. Then again, we have no evidence to refute it. Please, go on.
+13/25 ...Thank you. Our immediate concern is that you two weren't the only ones summoned.
+13/26 Scattered far and wide without Rufres protection, they'll fall prey to the @Vules@ just as we did.
+13/27 You lose control of your emotions, go nuts... I knew something was off, but I couldn't stop. That's bad.
+13/28 Yes. As one of the Rufres Dream Keepers, I must help them too.
+13/29 I can't leave the @Melancholium@ unguarded for long, but I want to save all I can. Will you help?
+13/30 I know how odd it is to rely on the very people I'm trying to save. But I'm far from my best...
+13/31 I'm sorry, but I can't give you an answer just yet.
+13/33 Oh...
+13/34 We've lost our memories. We don't even know if the ritual caused it. What's true and what isn't?
+13/35 You did save us. But to trust you completely on that basis alone would be premature.
+13/36 Sorry, I'm with @Jade@. Too much we don't know.
+13/37 Well, I'm a bit surprised you agree with me. I expected you to side with @Nacht@ without question.
+13/38 Still got a @Vule@ in that mouth of yours, or were you born that way?
+13/39 Anyway, I'm gonna wait and see how things shake out. Sorry, @Nacht@.
+13/40 ...I see. If that's how you feel... No, I can hardly blame you.
+13/41 Well, time seems to be short. Shall we set off? Which way, @Nacht@?
+13/42 Huh?
+13/43 If what you said's true, once we leave you, they'll get us again, right?
+13/44 Y...yes.
+13/45 So either way, we gotta stick with you.
+13/46 Precisely. Now, lead the way.
+13/48 ...
+14/1 @Gaaaaaaaah!
+15/1 @Ghh... U...ugh...
+

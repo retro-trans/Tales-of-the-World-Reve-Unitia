@@ -1,0 +1,38 @@
+0/2 @All right, next...! Damn, behind me too@...?!@@
+0/3 @Tch! Hup...!
+0/5 @Hah! ...That does it!@
+0/10 @@?!@
+0/11 ...@Oh, it's you. It's rare to see the enemy put you on the defensive.
+0/12 @Yeah, just a little. @Sorry. Borrowed your back there.
+0/13 @No, I was just thinking my back was exposed, too.
+0/14 @Guess we're even, then.
+0/15 @No, I slipped up. I should have been able to get through this on my own, without your help.
+0/16 I'll be sure to repay you someday.
+0/18 ...What a stickler, @that guy.
+1/0 @Hah!
+1/2 @All right, who's next?!
+1/4 @...Hm?@
+1/6 Oh... Sorry! I was dodging their attacks and somehow ended up here...
+1/7 @Oh, it's you.
+1/8 ...Hey, it's @Flynn@, right? @I don't mind watching your back. It goes both ways. ...And there's one down.
+1/10 @Haha, impressive as ever. Can't let you get ahead of me. @Hah!
+1/12 @Not bad yourself. Your sword work's got "rigid daily drills" written all over it.
+1/13 @Ahaha, is that supposed to be a compliment?
+1/14 @I don't think I could ever mix hand-to-hand combat into my swordplay the way you do.
+1/15 @Well, thanks. Guess we've all got our own style.
+1/16 Still... @Back to back, huh@...@
+1/17 @...? @@Is something wrong?
+1/18 @Nah. Forget it.
+2/1 @Ah! @Yuri@! Watch out!
+2/4 Are you all right?
+2/5 @Hey, you! That's my line!
+2/7 @Take that!
+2/9 @Ngh! ...Sorry. You saved me, @Yuri@.
+2/10 @Jeez. What good's worrying about everyone else @if you leave your own back wide open@...?@
+2/11 @Here, take my back.
+2/12 @Thanks. That helps.
+2/13 @Somehow it feels more natural for us to fight like this, back to back.
+2/14 @Yeah, it does.
+2/15 @Maybe in our own world you and I were comrades in arms... No, maybe we were friends.
+2/16 @Ha! Me, friends with a proper, uptight guy like you? Doubt it. Oh well. @Let's go, @Flynn@! Stay sharp.
+2/17 @Right! Let's finish this in one go!

@@ -1,0 +1,27 @@
+0/1 @All right. ...That should do it.
+0/3 Impressive as always, @Guy@. I'll have to work hard to keep up.
+0/4 @Hey, you weren't half bad with that sword yourself, @Flynn@.
+0/5 @Thanks. I'm glad to hear you say that.
+0/6 @@Flynn@, every swing of your blade is a thing of beauty.
+0/7 Really? @It's hard to tell, myself@...@
+0/8 No, it's impressive. You stick to the forms... @It's like watching a textbook example.
+0/9 @In that case, I'd say your swordplay has a rhythm to it, too. Beautiful form.
+0/10 @Huh. That's how it looks? I wasn't trying for that. What a surprise.
+0/11 ...@But how in the world did we learn to use our swords like this?
+0/12 Hmm, who knows...? @As long as we can't remember, there's no point worrying about it, is there?
+0/13 @You're right about that. Shall we put it behind us and move on?
+1/2 @Guy@. Got a minute?
+1/3 @Oh, @Flynn@. What's up?
+1/4 About our talk the other day. @Maybe we each had a master who taught us the sword.
+1/5 @I see. It wouldn't be surprising if we did.
+1/6 In that case, @we have our masters to thank for still being alive here today@...@
+1/7 @When our memories come back and we remember who taught us, I'd like to go thank them.
+1/8 @Haha, you never forget a debt, @Flynn@. But yeah, I feel the same.
+2/0 That's the last one!
+2/3 Hey, you're sharp as ever today! I always learn something watching you fight, @Flynn@.
+2/4 @@Guy@, I learn from watching you, too.
+2/5 @Haha, that's nice to hear.
+2/6 @@Guy@. Let's keep pushing each other to train hard so our swords can be of even greater help to others!
+2/7 Hahaha, @you really are serious about everything.
+2/8 ...Well, you're right. @Okay! Let's give it all we've got so we can make it home alive!
+2/9 @Right! I won't let you outdo me!

@@ -1,0 +1,38 @@
+0/3 Um, @Caius@.
+0/4 What's up, @Suzu@?
+0/5 @There's something rather important I'd like to ask you, @Caius@.
+0/6 @Wh-why so formal...?
+0/7 Sorry. I was afraid it might be rude of me to ask...
+0/8 It's okay. Go ahead.
+0/9 @Caius@, are you a human or a beast?
+0/10 @...Huh?
+0/11 You use an arte in battle that turns you into a beast, don't you, @Caius@?
+0/12 Oh, that. Yeah, I do.
+0/13 I wonder how it works. Does it change your shape temporarily, or is the beast your true form, @Caius@?
+0/14 @Um... My true form...? Never thought about it...
+0/15 @I see...
+0/16 H-hey, I'll give it some thought. Can I get back to you on that?
+0/17 @Yes!
+1/3 Hey, @Suzu@, about your question the other day...
+1/4 Yes? Have you found an answer?
+1/5 Sorry, I still don't know. I gave it a lot of thought, but they're both me. Both real, I guess...
+1/6 I don't get how the transformation works, but I don't think one form's more real than the other.
+1/7 @I see...
+1/8 @Suzu@, why are you so curious about that?
+1/9 It was such a fascinating arte... I thought I might learn it too if I trained hard enough.
+1/10 @T-trained...?
+1/11 I think it may have something in common with the way I fight.
+1/12 True, your artes can do all kinds of things, @Suzu@. Is that like my transformation?
+1/13 I wonder...
+1/14 @Hmm...
+2/3 Awaken, wild soul within me! Raaaaaah!
+2/7 ...Well? Figure anything out?
+2/8 No. I still can't tell how it works...
+2/9 @I see...
+2/10 I'm sorry. I simply haven't trained enough...
+2/11 No, I'm the one who's frustrated. It's my own power and I don't even know how it works.
+2/12 I'm sorry to have taken up your time.
+2/13 It's fine. Working on this with you is good training for me too, @Suzu@.
+2/14 I'm glad to hear you say that.
+2/15 If we keep at it, maybe we'll figure it out someday. Let's keep working together.
+2/16 @Yes, @Caius@!

@@ -1,0 +1,41 @@
+0/1 @Milla@. For some reason I sense a strange power in you.
+0/2 Hm? Do you?
+0/3 Have we met somewhere before?
+0/4 ...No. My lost memories may be part of it, but I don't know you.
+0/5 I... guess not.
+0/6 @Cress@, what made you think that?
+0/7 Well, I've lost my memories, too, but I feel like I met someone as powerful as you somewhere.
+0/8 Maybe I was searching for something with great power like yours. Together with someone else...
+0/9 You were searching for me? What an interesting thing to say.
+0/10 Still, I see. Power... Speaking of power, @Cress@, I find your swordsmanship remarkable.
+0/11 @Huh? You do?
+0/12 Hearing someone like you say that makes me feel like I have to try even harder.
+0/13 @...@"I have to try harder"@... @Hmm...
+0/14 You said you felt as though we'd met before.
+0/15 @Yeah.
+0/16 I feel it, too. You're no stranger to me. Those words, "I have to try harder," stirred a memory.
+0/17 Really@...? @I wonder who I remind you of.
+0/18 Who knows...? I couldn't say.
+1/1 Hey, @Milla@. I've been thinking since we met... I think I remembered something else.
+1/2 @I think there was something I had to accomplish back in my own world.
+1/3 Something you had to accomplish...
+1/4 ...I had something, too. I think I did. A mission to fulfill.
+1/5 Something I had to do, no matter the cost@...!@
+1/6 You, too? We're alike. As I said, I think I was seeking someone back home with power like yours, @Milla@.
+1/7 @With the aid of a being like you, I had something to accomplish at any cost, just like you...
+1/8 @...@
+1/9 Oh... I'm not making much sense, am I? Sorry.
+1/10 No, it's fine.
+1/11 Talking to you makes me feel I could remember something important, too.
+1/12 ...@I'm glad to hear that.
+2/1 @Cress@. Do you need my power?
+2/2 ...@Why do you ask all of a sudden?
+2/3 Didn't you say you needed the power of someone like me to do what you must?
+2/4 I did. ...But I think you're already helping me plenty.
+2/5 Hm?
+2/6 Just listening to me the other day helped. It wasn't a sword or an arte... but it gave me strength.
+2/7 @Thank you, @Milla@.
+2/8 "Thank you, @Milla@." @Hehe... I really do feel you remind me of someone I know.
+2/9 You may have forgotten for now, but do what you must here, @Cress@.
+2/10 @I too shall do what I must, here and now!
+2/11 @Yeah! Let's go, @Milla@!

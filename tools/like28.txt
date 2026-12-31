@@ -1,0 +1,45 @@
+0/2 @Are you hurt, @Asbel@?!
+0/3 @I'm fine. What about you?
+0/4 @Yeah, I'm okay, too.
+0/5 ...@@Lloyd@, we absolutely can't lose here.
+0/6 @Of course not! ...But what do you mean?
+0/7 Just like @Tern@, @the Rufres in this town don't look like they can fight.
+0/8 We're the only ones who can. ...@That's why we can't let them take us down here.
+0/9 @Yeah, you're right. If we go down, this town's done for, too. We can't lose!
+0/10 @Let's clear out these @Vules@ quickly and put @Tern@'s mind at ease.
+0/11 @Yeah! All right, let's go!
+1/1 @Hey, we've talked about this a lot, but it really is scary having no memories.
+1/2 @You think so?
+1/3 @Yeah. Even if we just forgot, we could meet a friend from back home @and not recognize each other, right?
+1/4 @Oh, yeah. I'd feel bad for them.
+1/5 ...@Hey, you and I met first, right? What if we know each other?
+1/6 @What makes you think that?
+1/7 @Well, we woke up at the same time in the same place, right?
+1/8 If we were together in the same place in the same world, @wouldn't we get sent to the same spot?
+1/9 ...@Now that you put it that way, @Lloyd@, there's a good chance we were friends back home.
+1/10 @Right? You think so too, huh? Wonder if there's a way to check.
+1/11 Let's see... @How about our belongings?
+1/12 @Oh! Great idea! Maybe we'll remember something!
+1/13 ...Okay, what have I had since I woke up...? @This!
+1/14 Uh, let's see... Okay, @I've got this!
+1/15 ...It's a sword.
+1/16 ...Yeah, a sword. @Anything else?
+1/17 @How about our clothes?
+1/18 Clothes, huh... @@Lloyd@, your clothes and mine have nothing in common.
+1/19 @Well, it'd be kinda creepy if we dressed alike. ...Maybe there's nothing.
+1/20 @Doesn't look like it... W-Well, we can take our time looking!
+2/1 I wonder @if we're really doing our duty@...@
+2/2 @Come on, @Asbel@. There's no point dwelling on that, is there?
+2/3 That's true, but@...@
+2/4 @You and I are giving it everything we've got. So is everyone else, of course.
+2/5 I've known you since we got here, after all. @I've spent more time with you than anyone.
+2/6 So I can say this for sure. @You're doing your best!
+2/7 @Thanks, @Lloyd@. ...You're right. We were able to save @Tern@ because you and I were there.
+2/8 And that's how this journey began. @Remember how we said we might've been friends back home?
+2/9 We never even needed to ask. Whatever we were back home, @you and I are friends.
+2/10 Hehe, now I'm embarrassed! @But I feel the same.
+2/11 I don't know how it was back home, @but I'm glad I got to be your friend.
+2/12 @Hahaha! I feel silly for worrying now. All right... @No matter how hard it gets, we'll find a way!
+2/13 Yeah! @We were the first two Awakened Dreamers to meet on this journey, right? @We'll figure it out!
+2/14 @I'm counting on you, @Lloyd@.
+2/15 @Yeah, leave it to me!

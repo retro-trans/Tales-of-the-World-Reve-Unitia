@@ -1,0 +1,46 @@
+0/4 @Next enemy...
+0/5 Look out, @Kohaku@!
+0/9 @! Thanks, um, @Hisui@...?
+0/10 ...Yeah.
+0/11 @Thanks for saving me. So, um...
+0/12 ...Of course.
+0/13 @Um, @Hisui@? Is something on my face?
+0/14 ...Nah. You, uh... You've got good color in your cheeks, @Kohaku@.
+0/15 @Th-thanks... But, um, when you stare at me like that...
+0/16 @Oh, right! @Sorry, my bad... I just can't stop worrying about you.
+0/17 @We both have the last name @Hearts@. I'm sure we're connected somehow. ...I don't remember, though.
+0/18 @Yeah, gotta be. So listen, @Kohaku@, stay out of danger. Leave the @Vules@ to me.
+0/19 @No, I can fight too!
+0/20 @Idiot! What if you get hurt?! I don't want you getting so much as a scratch!
+0/21 @I think you might worry a little too much...
+1/2 @Hey, @Kohaku@. Hold up.
+1/3 @Huh? What is it?
+1/4 There's something I've been meaning to say...
+1/5 @What's with the serious face?
+1/6 @Can't you do something about that outfit?!
+1/7 @M-my outfit? I don't see anything wrong with it...
+1/8 @Are you kidding me?! Look at your legs! They're totally exposed!
+1/9 @My legs?!
+1/10 Leaving 'em out in the open like that... You could get badly hurt in battle! You know that?!
+1/11 @I'll be fine. Besides, it's easier to move like this.
+1/12 @Easier to move? You...
+1/13 @@Hisui@, I'm glad you care, but... isn't that a bit much? Why does it bother you so much?
+1/14 @...Dunno. But if there's one person I can't help worrying about, it's you!
+2/4 @Hmm, I wonder why...
+2/5 @Your kicks were sharp as ever today, @Kohaku@!
+2/6 @Your bow was amazing too, @Hisui@! ...Still, I feel like I didn't get enough.
+2/7 @N-not enough?! Did my moves bore you?!
+2/8 @Oh, sorry! No, that's not it... I feel like I didn't get enough exercise.
+2/9 @What, you wanna fight some more?
+2/10 @Not that... I just wanna move my body as much as I can for the fun of it!
+2/11 @Move as much as you can, huh? Then... Hm? Infinite Annihilation Tag...?
+2/12 !! @That's it!
+2/13 @Huh?
+2/14 @Infinite Annihilation Tag! You know it, @Hisui@?!
+2/15 @Nah, I was thinking about getting some exercise and it just popped into my head...
+2/16 @Let's play! Right now! Come on!
+2/17 @P-play it?! I don't even know how it works!
+2/18 @It's okay! I must know it too. If we play together I'm sure we'll remember!
+2/19 @Y-you think? Well, if you wanna play, @Kohaku@, I'm game...
+2/20 @Yay! Here goes, @Hisui@! I'll smash you to itty-bitty pieces!
+2/21 @I-itty-bitty pieces...?!

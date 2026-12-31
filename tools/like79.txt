@@ -1,0 +1,60 @@
+0/2 Hmm? @Hmmmm?
+0/3 @...?@
+0/5 @Well, well! I smell something decidedly unusual about you!
+0/6 ...Who are you?
+0/7 @Hey, can I study you a little? Just a little!
+0/8 I don't mind. What will you do?
+0/9 @Oh, I'll just feel around a little for today.
+0/11 @...@
+0/13 @Uh-huh, I see...
+0/14 @Heh heh... I bet I'll get some great data!
+0/15 I see. That's good.
+0/17 @Okay, that'll do for today! I'll make a list of what I want to study for next time...
+0/18 Don't run away, okay?
+0/19 Hm? I have no intention of running. @Very well, I'll wait.
+0/20 Heh heh... @I can't wait!
+0/22 ...What an interesting human.
+0/23 @(Hm? I'm human, too... What am I saying?)@
+1/1 @Milla@! @Time to let me study you, just like you promised!
+1/2 @Hmm, I don't recall making a promise, but very well. What do I need to do?
+1/3 @Oh, don't worry! You don't need to do a thing.
+1/4 I see. Understood.
+1/6 Just hold still a moment...
+1/7 @Wait! @Harold@, is that a blade in your hand?
+1/8 @Yeah, a knife. A scalpel, to be precise. Why?
+1/9 ...What are you planning?
+1/10 @Oh, you know. @Open up your belly and have a look, @open up your head and poke around...
+1/11 I see. You want to make incisions and examine the inside of my body.
+1/12 I refuse.
+1/13 @Aww, don't worry! @I'll put you back together!
+1/14 That's beside the point. I object to being opened up.
+1/15 @Really? Then I'll think of a way to do it without opening you up.
+1/17 ...Don't run away, okay?
+1/19 ...I told you I have no intention of running. What a strange human.
+2/1 @Milla@! I thought of a way to collect data without opening you up!
+2/2 @...@
+2/3 @Help me out, just like you promised!
+2/4 Again, I don't recall promising anything. I'll hear you out, at least.
+2/5 @Now you're talking! @Okay, your hair... @That bit sticking up!
+2/6 Hm? What about it?
+2/7 It intrigues me. @Especially the green part. @I can feel some sort of power in it.
+2/8 Hmm, I see. ...@Harold@, I refused any incisions. Why do I see a blade in your hand again?
+2/9 @Oh, you spotted it? @It's not a knife! @Scissors! Scis-sors!
+2/10 It's a cut, sure, but it's no incision! @Hold still! @Let me snip off a nice big sample of that hair!
+2/11 @I refuse!
+2/12 @Aww, come on! It's just hair! @Stingy!
+2/13 Not this lock. It's my best feature, and Syl...
+2/14 My best feature...? ...Syl...?
+2/15 @(What was I about to say? I feel as though I almost remembered something.)@
+2/16 Huh? Silicone? @Wait, is it liquid? @Heh heh heh! Now I'm REALLY interested!
+2/17 @Time to collect data!
+2/18 @I refuse!!
+2/20 Hey, wait!@
+2/25 You're persistent, @Harold@!
+2/26 @Of course I am! There's something fascinating about you. I'm curious! @Please? Let me get some data!
+2/27 You're incorrigible. Am I really that interesting to you?
+2/28 @Of course!
+2/29 ...Then if you find another method, one I can approve, I might cooperate.
+2/30 Really? You'll do it?
+2/31 @Yes. This time, I'll even promise.
+2/32 ...@Heh heh heh! I can't wait!

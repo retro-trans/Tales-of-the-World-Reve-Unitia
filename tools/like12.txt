@@ -1,0 +1,39 @@
+0/0 @Hmm... Not here, either@...@
+0/2 @Rubia@, what's wrong?
+0/3 @Oh, @Flynn@@...@
+0/4 @Is something troubling you?
+0/5 @...Yes. There's someone I really, really want to see.
+0/6 But without my memories, I can't quite remember who it is I want to see@...@
+0/7 I see. A missing person. @All right! I'll help if you'd like.
+0/8 @Huh? You would?
+0/9 @Of course. They might've come to this world just like you and me.
+0/10 Besides, I get the feeling I used to look for people quite often@...@
+0/11 Hm? @You did?
+0/12 @Yes. I think I can be of some help. Let me know if you run into trouble.
+0/13 @Flynn@... @Thank you!
+1/2 @Did you find the person you were looking for?
+1/3 No, not yet...
+1/4 @All right. I'll help you search starting today. First, @Rubia@, can you describe this person?
+1/5 @Hmm, I don't remember much@...@
+1/6 I think they wore something reddish.
+1/7 @Red clothes, then.
+1/8 And really childish...@
+1/9 @Childish... Do you mean young in years or young in mind?
+1/10 Which one...? Maybe both!
+1/11 Hmm. It's not much to go on, @but I'll see what I can find.
+1/12 @Please do! Thanks!
+2/2 @Flynn@! Um, how did it go?
+2/3 ...@Sorry. No luck. If only we had a little more to go on...
+2/4 @I see@...@
+2/5 @I'm really sorry I couldn't be of any help.
+2/6 @No, it's okay! I feel a little better just having you help me, @Flynn@.
+2/7 @@Rubia@@...@
+2/8 @Please don't look so sad. Maybe it's someone back home,
+2/9 or maybe they're actually here in this world and I just don't remember.
+2/10 @You're right. It's too soon to give up hope. I'll do all I can to help you see them soon, @Rubia@.
+2/11 @Yes, thank you!
+2/12 ...Sigh. Where could he be, though? My prince@...@
+2/13 @What? @Rubia@, you've been looking for the prince of some country?!
+2/14 @Huh? Did I say that?! Uh, um, it's not like that@...@
+2/15 Great, another lead! A childish prince in red. @Let's keep up the search, @Rubia@!
+2/17 @Uh, um, @Flynn@? I think you've got the wrong idea... @Flynn@!!

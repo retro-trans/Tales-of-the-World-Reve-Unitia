@@ -1,0 +1,38 @@
+0/0 Hmm...
+0/2 Oh? What's wrong? Hungry?
+0/3 @N-No, I'm not hungry...
+0/4 A stomachache, then? Dear me, you really must take better care of your health.
+0/5 ...Like I said, my stomach's fine... Um, someone gave me something like homework.
+0/6 I see. So that's what's troubling you. For some people, studying is nothing short of torture.
+0/7 But I think I actually like studying.
+0/8 It's just that I'm not very good at this particular subject...
+0/9 @I see. I'm sure you'll manage somehow. Now, if you'll excuse me.
+0/11 @@@Oh, okay! Wait, no... I know. Maybe I could ask @Jade@ about it.
+0/12 ...A-All right. @He's a little scary, but I'll give it a try!
+1/2 @Jade@! U-Um... Could you take a look at this...?
+1/3 Oh, is that the homework you mentioned the other day?
+1/4 @Dear me, homework only serves a purpose if you do it yourself. @@@Is this... some sort of battle plan?
+1/5 @Y-Yes. I more or less got roped into coming up with tactics for fighting with a greatsword...
+1/6 I think I had a friend long, long ago who was good at this sort of thing, but I'm really not...
+1/7 A "friend from long, long ago," at your tender age...?
+1/8 @Yes... My memories are hazy, so I don't remember very well.
+1/9 ...Well, no matter. Let's see... A greatsword hits hard, but it also leaves you wide open.
+1/10 So avoid advancing alone. Position ranged support behind you, such as a mage or an archer.
+1/11 You must also keep attacks from reaching the rear line you shield. That calls for quick judgment.
+1/12 @@Jade@, you're amazing...! Did you do this for a living? Were you, say, a military strategist...?
+1/13 Oh, I can't remember a thing. My memories are just as hazy as yours, after all.
+1/14 Right, of course... Still, I learned a lot. @Thank you.
+2/1 Now, when splitting up your forces, take extra care to balance the front and rear lines.
+2/2 For a further advantage, learn all you can about enemy positions and troop strength in advance.
+2/3 And of course, always consider how to assemble a small, elite force.
+2/4 ...@Jade@, you're incredible! @You're like a professor!
+2/5 Professor...? @Pro@fessor, you say...
+2/6 ...@Jade@? What's wrong?
+2/7 Oh, I believe that's the first time anyone has called me a professor.
+2/8 How shall I put it...? I felt a certain resistance to the word. Revulsion, even.
+2/9 @@What?! I-I'm so sorry...
+2/11 Oh, don't worry. In honor of your having troubled me even for a moment, @Luca@, I shall punish you!
+2/12 @Whaaaat?! W-Waaah! S-Stop it--!
+2/14 @...<LIPPLAY>Professor, hm? I feel it's a word I must never forget, even if I lose my memories...
+2/15 @...In any case, it had a most unpleasant ring to it. ...Do I have a story of my own, then?
+2/16 I suppose I should at least thank @Luca@ for bringing it to my attention.

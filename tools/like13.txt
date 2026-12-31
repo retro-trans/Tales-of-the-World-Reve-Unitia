@@ -1,0 +1,47 @@
+0/1 @@Guy@, you're amazing with a sword! You're so fast, and so strong!
+0/2 @Haha, thanks. I'm glad you think so.
+0/3 And you have this... "Enter @@Guy@, the Amazing!" kind of feel about you.
+0/4 @Hm? I feel like I've heard that line somewhere before@...?@
+0/5 @...Oh, @Guy@! There's something in your hair. Hold still a second--
+0/7 @Aaaaaaah!!
+0/8 G-@Guy@?!
+0/9 @@(D-Did I do something wrong...?)@
+0/10 @S-Sorry, @Rubia@. You caught me by surprise, and I just@...@
+0/11 @Um, are you okay? You look a little pale@...@
+0/13 N-No! Don't worry about me! @So, uh, c-could you step back a little?
+0/14 @But there's still something in your--
+0/16 I-I'll get it myself later! I'm really sorry! See ya!@
+0/17 I wonder what's wrong... It was kinda strange how he panicked like that@...@
+1/2 @Guy@! Hey!
+1/3 @@Rubia@. What's up?
+1/4 @There's a leaf on your clothes. Want me to get it?
+1/5 @N-No, I'm fine! I'll get it myself. Thanks for telling me.
+1/7 Okay. @Oh, then can I see your sword for a sec? It's so cool!
+1/9 Whoa! Uh, today's not a great day. I haven't even cleaned it...
+1/10 @M-Maybe next time!
+1/11 @Hey, wait! @Guy@!
+1/12 @...@
+1/13 ...@Aha! I get it now. It's a game where I win if I can touch him!
+1/14 @All right, next time I'm gonna get him for sure!
+2/0 @......
+2/3 @(@Guy@ hasn't noticed me... Okay, I think I can pull this off!)
+2/4 @(Just sneak up behind him...)
+2/6 @(--Now!)@
+2/8 @@Guy@! Gotcha!
+2/9 @Aaaaaah!!!!
+2/11 @Eek?!
+2/12 @Huh? Oh, @Rubia@?!
+2/13 @Ow, ow... Th-That scared me@...@
+2/15 @S-Sorry! Are you okay?
+2/16 @Yeah, more or less. I just got startled and tripped over my own feet.
+2/18 @Sorry. If I'd known this would happen, I'd have told you from the start@...@
+2/19 @Hm? Told me what?
+2/20 I don't know why, but @it seems I can't handle being touched by women.
+2/21 @What? Really?!
+2/22 @Yeah. Without my memories, I couldn't tell you what caused it.
+2/23 ...@I-I'm sorry!
+2/24 @And here I was, trying to touch you just for fun... I'm so sorry!
+2/25 @Hey, it's okay. It's my fault, too, for not telling you. Don't beat yourself up about it.
+2/26 ...@@Guy@, you're so kind. I'm really sorry. @And thank you.
+2/27 Haha, you're welcome. Even with this problem of mine, @I hope I can count on you, @Rubia@.
+2/28 @Of course! I'll do my best to help you, @Guy@!

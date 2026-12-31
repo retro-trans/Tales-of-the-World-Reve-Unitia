@@ -1,0 +1,56 @@
+0/2 @Hey, @Tear@, how'd you do that the other day?
+0/3 Hm? The other day...? When? What do you mean?
+0/4 @You know, the other day!
+0/5 A little while ago, when I couldn't sleep, you sang for me, right, @Tear@? It put me right to sleep.
+0/6 Y-Yes, I did...
+0/7 @(I asked her to keep that a secret... I'd rather nobody else heard about it...)@
+0/8 So I thought if someone else had trouble sleeping, I'd like to do what you did, @Tear@.
+0/9 It hurts... when you can't sleep.
+0/10 ...I see. That's very sweet of you, @Colette@.
+0/11 @Hehe! You think so?
+0/12 All right. Next time.
+0/13 @Really?! Thanks!!
+0/14 U-Um... @Colette@?
+0/15 Hm?
+0/16 Just... p-please don't go telling everyone about it.
+0/17 About what?
+0/18 Th-That I sang you a lullaby.
+0/19 @Okay! Got it!
+1/2 @Hey, @Tear@! Am I getting better at singing?
+1/3 Yes, I think you've improved a lot.
+1/4 You've worked very hard, after all.
+1/5 @Hehe, thanks!
+1/6 But I still don't sound like you, @Tear@.
+1/7 Huh? Like me? In what way?
+1/8 When you sing, @Tear@, it's more... um...
+1/9 @Soft and fluffy! It's like a really gentle song.
+1/10 @(F-Fluffy? Wh-What does that sound like?)@
+1/11 I... I see. Th-Thank you.
+1/12 @You're welcome! I'll keep practicing!
+2/2 @Hey, Miss @Tear@! Let's practice singing together again today!
+2/3 @Colette@, about your singing... I think you've practiced enough.
+2/4 Huh?
+2/5 You were good to begin with. And you've practiced so hard...
+2/6 I don't think there's anything more I can do for you.
+2/7 You're a fine singer now, @Colette@.
+2/8 You think so...? Okay, I understand.
+2/9 @Then, Miss @Tear@, can I sing you a song to thank you?
+2/10 ...N-Now? Right here in the middle of a battle?!
+2/11 ...Can't I?
+2/12 ...! @N-No! I mean, of course you can! @I-It's fine! Oh, but keep your voice down a little... @Okay?
+2/13 @Okay! Listen, then... Here goes my thank-you song!
+2/18 ...And @that's it! How was it, Miss @Tear@?
+2/19 @Zzz...@
+2/20 ...Huh? @Tear@, are you asleep?
+2/21 ...@Oh! I sang the lullaby you taught me instead of my thank-you song!
+2/22 What do I do?! @@Tear@! Wake up, @Tear@!
+2/23 @Zzz...@
+2/24 @@Tear@! Wake up!!
+2/25 ...@Ah!
+2/30 D-Did I... fall asleep?
+2/31 @Tear@! Oh, thank goodness!
+2/32 I'm sorry! I sang the wrong song!
+2/33 Oh... I-It's all right. Don't worry.
+2/34 Though I only got to hear the beginning...
+2/35 Then should I sing it again?
+2/36 Let's save it for another time.

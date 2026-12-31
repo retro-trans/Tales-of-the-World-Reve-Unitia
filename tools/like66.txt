@@ -1,0 +1,44 @@
+0/0 @(I'd love to make friends with @Jude@...)@
+0/1 @(He seems so nice. I'm sure he'd be my friend... I hope.)@
+0/3 @(Oh! There's @Jude@! F-First I have to talk to him...!)@
+0/4 ...@Um, @Jude@... Can we talk?
+0/5 ...Huh? You're...
+0/6 I-I'm Emi...
+0/7 Hm? Did you hear a strange cry just now?
+0/8 @(...A @Vule@! Is it after @Jude@?!)@
+0/9 ...Tch! I don't like making it look like I'm protecting this guy, but I'll take you down!!
+0/10 Huh?
+0/11 Whoa!!
+0/13 @(H-He looks kind of scary...)@
+0/14 @Oh! ...Hey, you! Did you run into that scary guy just now?
+0/15 ...Huh? He's gone?
+0/16 Where did that nice-looking kid who came up to me just now go...?
+1/1 @Hah! That was less of a fight than I expected.
+1/6 @...@
+1/7 @(Whoa! It's that scary guy from the other day...)@
+1/8 ...Oh, @Jude@.
+1/9 @(Huh? He turned into that nice kid from before?!)@
+1/10 @...@
+1/11 ...I see. So it was you who came up to me the other day.
+1/12 !! @Th-That's...
+1/13 You wanted to talk to me, right? What's up?
+1/14 U-Um... My name's @Emil@ and, well, I thought... I'd like to be your friend...
+1/15 Oh, I see. I'm @Jude@. Nice to meet you, @Emil@!
+1/16 ...Y-You too.
+1/17 Sorry, there's something I need to do. See you later!
+1/19 @(@Jude@ saw the other me. He must think I'm so weird... What do I do...?)@
+2/1 Hey, @Emil@!
+2/2 !! ...@Jude@!
+2/3 @...?@ What's wrong? You're acting a little strange...
+2/4 !! @I-I knew it...!
+2/5 @?@
+2/6 You saw the other me the other day... You think I'm strange, don't you?
+2/7 @...@
+2/8 ...Well, I was a little surprised. But the you back then and the you right now are both you, right?
+2/9 ...! Both... me...
+2/10 Yeah. So I don't think you're strange at all. Even if you look like different people, they're both you.
+2/11 ...@Hehe. I don't think anyone's ever said that to me. I'm so happy...
+2/12 I don't think you have to worry about it.
+2/13 ...I-I know I'm like this, but can I ask you again? Will you be my friend?
+2/14 @Yeah, of course! We're already teammates. I think we're friends, too.
+2/15 ...@Hehe. Thank you!

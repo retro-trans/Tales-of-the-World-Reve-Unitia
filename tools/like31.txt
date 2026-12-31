@@ -1,0 +1,43 @@
+0/0 --That's odd. The last calculation doesn't add up.
+0/1 Everything up to here checks out. I used the right formula... @So why's only the last one wrong?!
+0/3 Huff, huff... Whew. Isn't this battle over yet...?
+0/4 Huh...? Is that @Rita@?
+0/5 ...What's she writing in the middle of a battle?
+0/6 @That's it! I guess I'll just have to go back to the middle and do the math again.
+0/8 U-Um, Miss @Rita@...?
+0/9 @What? I'm busy. Can it wait?@
+0/10 @Oh... S-Sor--<LIPSTOP>@Ugh@... I made her mad...
+1/0 ...No good. No matter how many times I try, it still doesn't add up...
+1/2 @Huh? Paper. It's scattered everywhere. Is this Miss @Rita@'s handwriting? Let's see...
+1/3 @Oh, right here...!
+1/5 ...U-Um, excuse me.
+1/6 This formula should give me the right answer, so why do I keep getting a different solution?
+1/7 Um... Miss @Rita@...?
+1/8 My math can't be wrong. Look for another factor. Another...
+1/10 @...R-@Rita@! Um, I...
+1/11 @You again?! @Shut up! If you're gonna get in my way... get lost!
+1/12 W-Waaaaah!
+1/15 @Ugh, this is so frustrating! One more time...! @I'll start over from here again!@
+1/16 @Ow... Th-That was mean, @Rita@...
+2/0 @Here again?! Why is it only the last one that won't add up?! @Ugh, I'm so mad!
+2/2 @Rita@'s been doing that same calculation for days... I hope she's okay...
+2/3 At times like this, sometimes it's a mistake you'd never expect. One you can't spot on your own.
+2/4 @And those mistakes are always so simple. I bet that's it with @Rita@, too. She's really smart.
+2/5 @Oh, right. I need to tell her about this paper... But if I do, she might blast me with magic again...
+2/7 @I wish I could just say, "Hey, @Rita@, I think you just copied this formula down wrong..."
+2/8 @...! What did you just say?!
+2/9 @Huh...? N-Nothing...! @Um, I saw the paper you dropped. I think you copied just this formula wrong--
+2/10 @Whoa! What?! That was it?!
+2/11 Let's see, this goes here... like so. ...He's right! It finally adds up! @You're better than you look!
+2/12 @Th-Thank you, Miss @Rita@...
+2/13 @If you noticed, you should've said something sooner!
+2/15 @Y-You're the one who blew me away...
+2/16 @...Oh, well. At least I could help. I'll be going, then. Sorry for bothering you, Miss @Rita@.
+2/17 @Oh, wait! Um... Your name's @Luca@, right?
+2/18 @...Th... Thanks. Y-You really helped me out.
+2/19 About the other day... S-Sorry. I was frustrated, and I just...
+2/20 @@N-No, it's okay! I'm glad I could help you, Miss @Rita@.
+2/21 Just @Rita@ is fine. Well, I'm heading off now--
+2/22 @Okay, @Rita@. Um... Could I help you again sometime? I'll try my best to be useful.
+2/23 @You? Then you can do the math here. Think you can keep up with me?
+2/24 @Ahaha, I don't think I can beat you, but I'll try my best!

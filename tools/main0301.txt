@@ -1,0 +1,114 @@
+0/3 @@@So we ended up coming all the way back here.
+0/4 Plenty of Rufres around. That should mean we're safe.
+0/5 I hope @Tern@ is all right. He seemed quite exhausted@...@
+0/6 Yeah. We only made it back in one piece thanks to @Tern@. He must've pushed himself pretty hard.
+0/7 The @Vules@... Terrifying creatures. To think they come from our own hearts@...@
+0/10 B-but all the good things in @Revalia@ come from your hearts too!
+0/11 @@Tern@! Are you all right now?
+0/12 @Yes! I can't feel any @Vules@ here, so I'm good as new.
+0/15 Still, what happened back there? That strange sound, that feeling@...@
+0/17 @And right after that, the moment @Nacht@ flew to the @Melancholium@, the @Vules@ grew stronger.
+0/18 ...@I don't know. I hope @Nacht@ is all right@...@
+0/19 @Isn't your @caretaker@ the strongest of all the Rufres Dream Keepers? I'm sure he's fine.
+0/20 @Yes... Y-you're right. @Nacht@'s so much stronger than I am. He'll be fine, won't he?
+0/25 @Hey, @Ternie@! Feeling better?
+0/26 @Oh, yes. I'm sorry. We got all the way to the @Melancholium@, but I wasn't strong enough@...@
+0/27 @Don't be silly! Without you, @Tern@, the @Vules@ would've swallowed us all up by now.
+0/31 @Right. Give yourself a little more credit.
+0/39 @Hey, thanks for taking patrol. Anything unusual?
+0/40 @All clear so far. We didn't see any @Vules@.
+0/41 @Rubia@ and @Lloyd@ are on watch now.
+0/48 ...@Where do we go from here? We still haven't actually solved anything.
+0/49 @We gotta find out why the @Vules@ keep multiplying, right?
+0/50 ...Wait. @Why is the heart of @Vule@ territory where @Nacht@ and the other Dream Keepers live?
+0/53 @That is odd. They should be better equipped to fight @Vules@ than anyone.
+0/54 @...@
+0/61 @All we have are more questions.
+0/62 ...@I think we should go back to the @Melancholium@.
+0/63 We need to talk to @Nacht@. The bridge is down, but it's the only lead we've got.
+0/68 @And he said there were other Dreamers there too.
+0/69 @The question is whether the @Vules@' presence there is still that strong@...@
+0/73 ...Back to square one. Still, we can't just sit here doing nothing.
+0/74 Right. But this time we have to go easy on @Tern@...
+0/75 @What...?! Then we can't even leave town!
+0/78 Hey, everybody! Come quick!
+0/87 Some weirdo's at the town gates!
+0/94 @Hey! Is that any way to ask for a favor?!
+0/96 @Shut up already! Just bring me this @Tern@ guy!
+0/99 @@Luke@! Fighting no good!
+0/100 Explain things properly and they'll understand. @Right?
+0/101 @Argh, you're throwing me off! @Meredy@, I don't need you nagging me too!
+0/108 What's going on, @Lloyd@?! ...@Is that the guy, @Rubia@?
+0/109 @Yeah. He just showed up and won't stop demanding we bring him @Tern@.
+0/110 @M-me?!
+0/115 He doesn't look possessed by @Vules@. His manners might suggest otherwise.
+0/119 Wh-what do I do? I'm terrible with his type...
+0/124 More of you crawling out of the woodwork... What a pain.
+0/129 @That's enough out of you!
+0/134 @Huh? Got a problem? Listen up! I, the great @Luke@, am here on @Nacht@'s orders!
+0/139 The great errand boy, huh?
+0/140 ...Wait, @Nacht@? @Did you just say @Nacht@?!
+0/145 @That's right. Now you get it, bring me that @Tern@ guy.
+0/146 @@Luke@! No fighting!
+0/147 Shut up! @Come on, bring him out!
+0/154 Um, uh, what should I do@...?@
+0/156 No, @Tern@. Don't let him fool you.
+0/159 @You're @Tern@? Quit dragging your feet and get over here!
+0/166 @I don't care if @Nacht@ sent you! We're not taking orders from a guy like you!
+0/168 @Lloyd@, calm down!
+0/169 @Heh. You wanna fight? Fine by me. Bring it on!
+0/174 @Baiba! Fighting is wrong... But losing even worse! @Luke@, @@Meredy@ fights with you!
+1/1 @You guys just won't quit!
+1/5 @Look who's talking!
+1/6 ...@Why do we humans have to fight each other?
+2/1 @Get out of my way, you bastard!
+2/4 @Like hell I will!
+3/2 Huh?! @@Vules@?! Where did they come from?!
+3/3 @Did you call them?! What's the big idea?!
+3/7 Wh-what?! @I don't know! I had nothing to do with this!
+3/10 @They're coming our way!
+3/14 You've gotta be kidding me. @I-I've got nothing to do with this!
+3/16 @@Luke@! We haven't talked to everyone yet! Dangerous to go alone!
+3/19 Hey, are you running away?!
+4/0 @Wait up! ...Damn it, what's going on?!
+4/2 @@Lloyd@, protecting the town from the @Vules@ comes first!
+4/3 @Argh! What the heck is all this?!
+5/2 @@...Where did all those @Vules@ come from?
+5/3 @We did quite a thorough job clearing the area around town, didn't we?
+5/4 I didn't see a single one on watch@...@
+5/9 @That guy really got on my nerves.
+5/10 @The woman spoke a little oddly, but she seemed sensible enough.
+5/11 @Manners aside, they were both in their right minds, weren't they? Even without a Rufres nearby.
+5/16 @But the @Vules@ didn't try to attack them. Were they illusions, like the ones with @Judith@?
+5/17 Um, I... Those @Vules@ really did feel like @Vules@.
+5/18 And... if @Nacht@ made them, they wouldn't attack our town...
+5/25 @But those two said @Nacht@ sent them. Ugh, now I'm confused.
+5/26 @Hey, maybe if we go after that @Luke@ guy and press him for answers, we'll learn something.
+5/27 @Like why he wanted us to hand over @Tern@.
+5/34 @But are you all right with that, @Tern@? You'd have to leave town again.
+5/35 Oh... I-if I don't go, none of you can go... right?
+5/36 @It's risky. We shouldn't push him. @Tern@ should decide for himself what he wants to do.
+5/37 ...@Flynn@ is right. @Please give it some thought before you answer.
+5/38 @...
+5/39 ...@@I'll go.
+5/41 @Are you sure?
+5/42 @I-I'm scared, but I want to see @Nacht@ too. I want to ask him what's happening.
+5/45 Maybe @Nacht@ is somewhere nearby because of those two.
+5/48 @Great! Now that's settled, let's get moving. We're going after @Luke@ and his friend!
+5/57 @What about you, @Judith@? And you, @Veigue@?
+5/58 @Well, it seems @Nacht@ stood me up, and sitting around here would be boring.
+5/59 @I'll go with you.
+5/60 ...@So will I. Let me make up for the trouble I've caused.
+5/61 When the @Vules@ had me, I was looking for something precious... Someone, I think.
+5/62 If that's back in my own world, I want to help so I can get home sooner@...@
+5/66 You needn't feel so guilty... @All right. We're counting on both of you.
+5/67 @Nacht@ was scary when mad, but kind and fair. He always led the Keepers in purifying @Vules@.
+5/68 @Nacht@ would n-never make anyone do that@...@
+5/75 @Heh...@
+6/0 Hey, @Luke@... right? Why don't we stop this and talk? These are good people.
+6/3 Shut up! I've got nothing to say to you!
+6/4 Who the hell are you, anyway?! Quit acting like we're buddies!
+7/0 ...Stop this foolishness. Do you even know what you're doing?
+7/3 O-of course I do! I'm here to grab some guy named @Tern@!
+7/4 Who do you think you are, talking down to me?! I can't stand women like you!
+

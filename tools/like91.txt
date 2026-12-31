@@ -1,0 +1,48 @@
+0/1 @Aw, damn it! Why do I have to do this...?
+0/3 Huh? @Lloyd@ reading? That's unusual.
+0/4 @Get this! They told me to read this whole book...
+0/5 A book@...?@ At a time like this?
+0/6 They say now's exactly when I need brains as well as brawn. I'm no good at studying.
+0/7 @Argh, I can't take this! @I wanna get out there and really move!
+0/8 @Oh... Then how about a match with me when you're done studying?
+0/9 A match? @In studying?! @Give me a break...
+0/10 @Oh, but I know my times tables up to two!
+0/11 I do think you should learn all your times tables...
+0/12 @But I meant exercising together. Some exercise after studying should clear your head.
+0/13 @Hey, sounds good! @All right! In that case, I'll knock this out in no time!
+0/14 @That's the spirit, @Lloyd@! Good luck!
+0/15 @Yeah! Wait for me!
+1/0 @Okay, all done studying! Easy when I put my mind to it!
+1/2 @Nice work, @Lloyd@. You finished pretty fast!
+1/3 @Hehe, thanks to you, @Kohaku@! @So what kind of exercise are we doing?
+1/4 It's more of a game, really. @Let's play Infinite Annihilation Tag!
+1/5 @Whoa, sounds intense! @What kind of tag is that?
+1/6 @You'll find out when we play. Dead End Soccer might be fun, too.
+1/7 @That sounds good, too! @How's it different from regular soccer?
+1/8 @You'll find that out when we play, too. @Lloyd@... You won't faint or start foaming at the mouth, right?
+1/9 ...Faint? Foam?
+1/10 @I can go all out and smash you to itty-bitty pieces, right?
+1/11 @H-Hey, aren't these games dangerous?! @That "itty-bitty pieces" thing sounds pretty bad...
+1/12 @Not at all! And I didn't say it was a game. @I said it was a match, right?
+1/13 ...@Kohaku@? You're scaring me with that look...
+1/14 If you think we're just playing... @I'll smash you to itty-bitty pieces, okay?
+1/15 @I-I'm asking you @what the hell that MEANS!!
+2/1 ...@Ready, @Lloyd@?
+2/2 @Yeah, anytime...!
+2/3 @Here I go! Hyaaaaah!
+2/4 Not a chance! @Raaaagh!
+2/11 @Whew! A draw, huh? That's it, I'm not moving again today...
+2/12 @I'm tired, too. ...Still, you're really strong, @Lloyd@!
+2/13 @You too, @Kohaku@! You're amazing for a girl!
+2/14 Really? @I'm glad you think so!
+2/15 You'd never know it to look at you... @What's that saying? Every rose has its horns!
+2/16 ...@Thorns, not horns. @I think you'd better keep studying, @Lloyd@.
+2/17 @Sh-Shut up... @Play hard, play hard! That's what I say!
+2/18 @You gotta play while you can, right? @So play with me again sometime, @Kohaku@!
+2/19 Play...? It was a match. @Were you just playing, @Lloyd@?
+2/20 ...Come again?
+2/21 @You weren't serious yet? Did you go easy on me because I'm a girl?
+2/22 N-No, @I was totally serious...
+2/23 No need to hold back. @Come on, let's go again! This time I'll smash you to itty-bitty pieces!
+2/24 @I-I have to study! @See ya, @Kohaku@!
+2/25 @Hey, wait, @Lloyd@! We have to settle this!@

@@ -1,0 +1,46 @@
+0/1 @Emil@! Watch out! Behind you!
+0/2 @Huh...? @W-Waaaah?!
+0/4 ...There. You okay?
+0/5 @Th-Thank you...
+0/6 The @Vules@ keep getting tougher... Watch yourself.
+0/7 @Y-Yes... I'm sorry...
+0/8 Nothing to apologize for. Just keep your guard up next time.
+0/9 Uh... Y-Yes... I'm sor... @Oh!
+0/10 @...Hey, am I really that scary?
+0/11 @N-No! I-It's nothing like that!
+0/12 Really... @Thank you so much!
+0/13 @@...?@
+0/18 Ugh... I ran away without thinking... I'll have to apologize later...
+0/19 ...If only I were as strong as @Yuri@...
+1/0 I wasn't much help today, either... Am I really just... a burden?
+1/1 I guess I'm not good enough... Only the other me can be any help to everyone...
+1/3 @...@
+1/4 @Wait, @Yuri@?! H-How long have you been there...?!
+1/5 Jeez, you'd think you'd seen a ghost...
+1/6 @I-I'm sorry...! Um... I-I...
+1/7 @...U-Um, @Yuri@, you know about the other me... right?
+1/8 That thing that happens in battle, right? Yeah, more or less.
+1/9 Well, I... I'm always relying on the other me... I can't do anything useful myself...
+1/10 If only I were as strong as you, @Yuri@... If I could just... get stronger...
+1/11 @Then why don't you?
+1/12 Huh...?
+1/13 It's simple. If you wanna get stronger, get stronger.
+1/14 B-But... No matter how I look at it, I can't...
+1/15 Anyone can sit around thinking.
+1/16 You can let it end with a thought, or you can go out there and make it happen. Isn't that up to you?
+1/17 ...You really are strong, @Yuri@.
+1/18 You give me too much credit. I just do what I decide to do.
+1/19 I think that's exactly what makes you strong. ...Thanks, @Yuri@. @I'll give it a try!
+1/21 ..."I'll give it a try," huh? Feels like I've had this talk with someone before...
+2/0 @Haaaaah!
+2/2 Huff, puff... I-I did it... Even I could do it...!
+2/4 Nice work. Looks like you're over that hurdle.
+2/5 Oh, @Yuri@!
+2/6 No need to explain. I can pretty much tell from the look on your face.
+2/7 Um... @Thank you so much!
+2/8 I didn't do anything. You thought it through and gave it a shot yourself, right?
+2/9 Maybe so... But without that talk with you, @Yuri@, I might still be... unable to do anything.
+2/10 Huh... Well, whatever. Either way, good for you.
+2/11 @Yeah! Though I don't think I'm any match for the other me yet.
+2/12 @Hahaha. Whichever you it is, I'm counting on you.
+2/13 @Yes! You can count on me from now on!

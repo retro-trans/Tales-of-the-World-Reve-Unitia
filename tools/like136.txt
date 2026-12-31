@@ -1,0 +1,29 @@
+0/3 @@Jade@, superb fighting as always. You're equally skilled with spells and spear.
+0/4 My, what an honor to receive such praise.
+0/5 Your spear is especially intriguing. Is it part of your arm until you summon it at will?
+0/6 @Who can say? I have no memories, after all. I couldn't tell you how it works at present.
+0/7 That's a shame. I'd hoped you could teach me so I could put it to use in combat.
+0/8 I've thought this for some time, but you're a very earnest person, aren't you?
+0/9 @Am I?
+0/10 Earnestness is all very well, but take it too far and you may find yourself in a bind, you know.
+0/11 @Ha ha! I'm much obliged for the advice.
+0/12 That response is precisely what I mean by earnest...
+1/3 ...What should I do...?
+1/4 @Oh? Something troubling you?
+1/5 Oh, @Jade@. Actually... I've been worried about my world.
+1/6 Your world? But you have no memories either, do you?
+1/7 No, of course not. But... I feel this inexplicable urgency.
+1/8 @I see. If it's that pressing even without your memories, your circumstances may have been dire.
+1/9 Maybe. I can't help thinking the longer I stay here, the worse things might get back home.
+1/10 This is a dream. Who knows if time even flows as it does in reality? My, you really are earnest.
+1/11 Earnest, huh... I don't mean to be, but maybe you're right.
+1/12 Think what you like. But if you don't focus on the battle before you, you may be caught off guard.
+1/13 You're right. But it seems I'm the worrying type. I can't help that.
+2/3 @@Jade@, I want to thank you personally.
+2/4 @Thank me? I don't recall doing anything to merit thanks.
+2/5 The other day. Talking to you really helped me sort out my feelings.
+2/6 Glad to hear it. But knowing you, deep down you're still worrying, aren't you?
+2/7 I can't get anything past you. But I promise I won't let it distract me in battle.
+2/8 I doubt that'll be a problem for you. Even as you fret so earnestly, you seem resolved to move forward.
+2/9 @It's nothing so noble.
+2/10 @You're too modest. ...Well, I'm hardly one to talk myself.

@@ -1,0 +1,115 @@
+0/4 @Tern@ was right. That town's huge! @What's that towering over it?
+0/5 What an enormous... building. Is that part of the town too?
+0/6 @Oh, yes, that's...
+0/8 @Everyone, wait. I hear something.
+0/10 @What's wrong, @Asbel@?
+0/12 @@...You're right. I hear@...~...@It's the sound of fighting!
+0/14 @@!!@
+0/15 N-no... They've come this far...
+0/16 @@Tern@, stay calm.
+0/17 Our town... Our town...
+0/18 @Hey, look over there! In among @Tern@'s friends...
+0/19 @A human! Is he protecting @Tern@'s friends?
+0/20 All by himself?! @That's crazy!
+0/21 Let's help him! @Tern@, go hide!
+0/22 ...@Y-yes!
+1/1 @Everyone, get further into town! Damn it! At this rate@...!@
+1/6 Are you all right? We'll help!
+1/11 @Who are you@?!~...@Thank you! I could use a hand!
+1/17 That's a big one...
+1/18 Just the one. The rest are normal. @Let's go!
+1/23 @That big @Vule@ hits hard. Be careful!
+1/28 Then perhaps we should thin their ranks first.
+1/29 @Got it!
+1/30 @Right!
+2/0 @Ngh@...!@
+2/3 @Are you all right?!
+2/6 @Yes, I'm fine. Thanks. I just managed to block it.
+2/9 You blocked that?! Man, what are you made of?
+2/12 @I'll take the blows! While it's after me, everyone attack!
+2/16 @A-are you sure you can handle it?!
+2/17 @Let's do as he says. None of us could stop a blow from that @Vule@!
+2/18 ...@All right. Hang in there! We'll finish this in no time!
+3/0 @Whoa! I can't believe they cut this sequence!
+3/1 That one hits hard. Don't just rush in!
+3/2 I can hit pretty hard myself...!
+3/3 Why don't we fight together? We've got allies now. Let's get into formation.
+3/4 Formation...?
+3/5 In battle, you need a formation that lets you work with your allies.
+3/6 Oh... Got it! Thanks.
+4/1 ...@Any more of them?
+4/2 @No, I think that was the last one.
+4/3 @You saved me. Honestly, there were so many, I was losing ground.
+4/4 @We just did what anyone would do. There's no need to thank us.
+4/5 I'd still like to say it. @Thank you.
+5/4 You're Awakened Dreamers too, aren't you?
+5/5 Too? @You mean you're one of us?
+5/6 @The Rufres here told me humans aren't native to this world. Only Awakened Dreamers come here.
+5/8 Allow me... @Well, I'm @Flynn Scifo@. @And you are?
+5/9 @Lloyd@. @Lloyd Irving@. @Nice to meet you.
+5/10 @I'm @Natalia L.K. Lanvaldear@.
+5/11 @Asbel Lhant@.~...@@Flynn@, do you know what's going on?
+5/12 That's all I know. I'd just made it to town and started asking around @when the fighting broke out.
+5/13 ...@Hey.
+5/14 What is it, @@Lloyd@?
+5/15 @That big building over there... I feel like I've seen it before.
+5/16 Now that you mention it, I find it rather familiar myself.
+5/17 Could it have something to do with our memories@...?@
+5/18 ...Um, I think it's because there's probably something like it in your worlds too.
+5/19 @@Tern@!
+5/25 Um, I... Everyone, thank you so, @so much for saving our town!
+5/27 Hey, no need to make a big deal of it. Think you could tell us what's going on now?
+5/28 @Y-yes, I'll explain.
+5/29 I told you this is a dream world called @Revalia@, right?
+5/30 @Well, basically, this is the dream you're all having.
+5/31 The dreams of everyone in all the Waking Worlds... @That's @Revalia@! It is!
+5/33 @Revalia@... @The Waking Worlds...
+5/34 So why are those monsters... I mean, @those @Vules@ in our dreams?
+5/35 ...They taught us that @Vules@ are born from the pain and sadness of @dreamers@.
+5/36 When there are too many @Vules@, @Revalia@ gets sick. And that's bad for the dreamers too.
+5/37 @Revalia@ and all the Waking Worlds are connected.
+5/38 @So we Rufres eat the @Vules@ to purify them! That keeps this world and the Waking Worlds healthy!
+5/40 You sure looked like you were all running for your lives back there...
+5/41 W-well, @Vules@ used to have no shape at all. Only lately have they taken scary forms and started roaming...
+5/42 The Dream Keepers used to fight the @Vules@ that took shape.
+5/43 Dream Keepers?
+5/44 @Oh, um... They're Rufres who study really hard from birth and grow strong, and, um@...@
+5/47 ...Do you mean grown-ups, by any chance?
+5/48 @Y-yes! Just like human grown-ups! But then they all vanished...
+5/49 Only little ones like me were left. Then the @Vules@ started getting close to town, so--
+5/50 We decided to perform a ritual to wake up some @dreamers@ here and ask for help.
+5/52 @I see. That's why you call us Awakened Dreamers.
+5/53 ...I woke up inside my own dream? Man, my head's spinning.
+5/54 @Um, it's not just your dream, @Lloyd@. It's made of lots of people's dreams from lots of worlds.
+5/63 Take that building over there. It's called an arena, I think. We didn't build it.
+5/64 @Same with this town. We just found it and moved in.
+5/65 A Keeper said many dreams made a "monument to the collective mind." I don't get it.
+5/75 @It's complicated, but I see. You summoned us to help you and your people, @Tern@.
+5/76 @Then why can't we remember anything? I get the feeling I used to be a lot stronger, too...
+5/77 That's... I don't know. Maybe the @Vules@ did something when you passed through the Wall of Sleep...
+5/78 You were all supposed to wake up right here in town.
+5/79 @But we didn't know how many woke up or where. So someone had to go looking, and...
+5/80 @Thank you.
+5/81 Huh?
+5/82 You knew it was dangerous, @but you went out looking for us anyway, right?
+5/85 @Yes. I think that was very brave of you.
+5/86 @...@
+5/87 You all woke up because you have strong hearts.
+5/88 We needed your help. But @Vules@ grow stronger, and your memories and powers are gone...
+5/89 @I'm sorry we brought you here without asking...
+5/90 @It's all right. Now that we know you're in trouble, we can't just go home.
+5/91 @Indeed. I quite agree.
+5/92 @Yes. I'll do everything I can to help.
+5/93 @Everyone@...!@
+5/96 @Yeah! It's a dream, right? No need to worry so much!
+5/97 @N-no, that's not how it works!
+5/98 @Revalia@ is a dream world, but you're really here!
+5/99 What exactly do you mean?
+5/100 @If Awakened Dreamers die in @Revalia@, they'll @never wake up again in the Waking World!
+5/101 @Yikes! Seriously...?
+5/102 ...That's what I've heard...
+5/103 ...W-well, we have to be careful in the Waking World too, right? Let's just watch our step.
+6/1 @All right, let's get in there too!
+6/2 @Yeah! If we work together, we can beat this thing!
+7/0 You're not getting past me!
+

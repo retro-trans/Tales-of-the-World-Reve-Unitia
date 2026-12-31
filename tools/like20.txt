@@ -1,0 +1,54 @@
+0/1 Take that! @...@All right, that about does it.
+0/2 @Whoa! Kicks and punches mid-swing... Even tossing your sword and catching it! @So cool!
+0/3 @Hey! Teach me how to do that!
+0/4 ...@Yeah, yeah, when I get a chance.
+0/5 @Huh? What do you mean, a chance? When's that gonna be?
+0/6 @Who knows?
+0/7 @What's with that attitude?! You've got no intention of teaching me!
+0/8 @Hahaha! That obvious, huh?
+0/9 @Y-You... You're making fun of me!
+0/10 @Nope.
+0/11 @That's exactly what I mean by making fun of me!
+0/12 @Told you I'm not.
+0/13 @Tch, forget it! Like I'd want to learn from a jerk like you! You couldn't pay me!
+0/14 @Well, thanks. See ya.
+0/16 @That bastard...! Just you wait!
+1/0 @Hah!
+1/2 ...Huh?
+1/3 @Hyah!!
+1/5 ...No, that's not it... He makes it look so easy...
+1/7 Tuck your elbows in.
+1/8 Whoa?! @Y-You...! Were you watching the whole time?!
+1/9 @Just caught the last part. Heard someone shouting up a storm and thought I'd see who it was.
+1/10 I figured you were all talk, @but you do put in the work when it counts.
+1/11 @Sh-Shut up! It's your fault for not teaching me!
+1/12 Yeah, yeah. @Now try swinging your sword with your elbows tucked in a bit.
+1/13 @Like this?
+1/14 @...Hah!
+1/16 @Hey, not bad.
+1/17 @Ha! Of course! I like sword practice!
+1/18 @I'd have gotten good at this way sooner if you hadn't waited so long to teach me!
+1/19 @You owe me for that!
+1/20 @Yeah, yeah. I get it, I get it. My bad.
+1/21 @Hehe, I'm starting to get the hang of this. Hey, @Yuri@! @What's next? Come on!
+1/22 @Yeah, yeah. All right already.
+2/1 @Hyaah!@
+2/2 Hey, @that was pretty good, wasn't it? You nearly nailed it.
+2/3 @You think so too?! It's like I'm leaving fewer openings!
+2/4 @I still can't throw my sword around like you... But my swordplay itself @feels a lot better!
+2/5 @That's what practice does for you. Keep it up. @Later.
+2/7 @Oh, hey, @Yuri@!
+2/8 Listen... How do I put this? @Um, th-thanks@...@
+2/9 @...
+2/10 @...@
+2/11 ...@Hey! Why'd you go quiet all of a sudden?!
+2/12 @Oh, you just didn't strike me as the type to thank people. Caught me off guard.
+2/13 @Shut up! What kinda guy do you think I am?!
+2/14 @...@
+2/15 ...@What?! Got another problem with me?
+2/16 ...@You're left-handed, huh?
+2/17 Huh? @You just noticed?!
+2/18 Having the same sword hand made it easy to get what you meant. @Not many lefties around, huh?
+2/19 @True. But you're the one who did the work. @Which hand I use has nothing to do with it.
+2/20 @It matters to me! @Hey, @Yuri@! If you see anything else I can fix, tell me right away!
+2/21 @Jeez, can't be helped. Looks like you're getting better, so I might as well see this through with you.

@@ -1,0 +1,53 @@
+0/2 @...@
+0/3 @...@
+0/4 ...Uh, hiya. Name's @Raven@. ...You knew that, right?
+0/5 Yes, of course I did. ...@Raven@, was it?
+0/6 Huh? That sounded an awful lot like you were just checking my name!
+0/7 Ha ha ha. Surely you imagined it.
+0/8 ...Uh-oh. What have we here? @A crafty old geezer?!
+0/9 Calling a man an old geezer to his face. That's rich, coming from you.
+0/10 Even a dog would turn up its nose at the likes of you.
+0/11 @What kind of talk is that?! @You hurt this old man's feelings!
+0/12 By all means. Be as hurt as you like.
+0/13 ...Oh, come on. This old man's got a delicate heart. @Handle it with care!
+0/14 Ah. Ha ha ha. Is that so?
+0/16 @@Hey! Hellooo! Walking off in the middle of a conversation @hurts this old man, too!!
+1/2 *sigh*... There's gotta be something I can do.
+1/3 Oh my. You were certainly hoping someone would hear that.
+1/4 Wasn't my intention, but since ya heard me, I guess it can't be helped.
+1/5 It would be rude to ignore you, so I'll ask. ...What's the matter?
+1/6 Well, I was just thinking how this old man can't keep up with the kids these days.
+1/7 ...Oh?
+1/8 How do I put it? They're young, they're radiant, they're dazzling! @This old man can't take it!
+1/9 ...I see.
+1/10 All that youthful energy! They hop around like it's nothing. Kinda rough on an old guy like me.
+1/11 @...@
+1/12 @...@
+1/13 ...I know exactly what you mean...
+1/14 What was that pause for...?
+1/15 I never dreamed I'd find someone I could discuss this with. You least of all.
+1/16 How rude! You and me, we're about the same age, right?
+1/17 Much as I hate to admit it, so it seems.
+1/18 @Well then, @us old guys oughta stick together!
+1/19 Ha ha ha. No, thank you.
+1/20 @Whaaaat?! What's that about?!
+1/21 ...Is what I'd like to say, but I'll give it some thought.
+2/2 Hey, @Jade@, buddy! Wanna grab a drink together sometime?
+2/3 Pardon? We're in battle. What on earth are you talking about?
+2/4 @Aw, come on! There's something I wanna talk to you about.
+2/5 If you just want to talk, we can do that sober... Well, what is it?
+2/6 Selfish, reckless kids who keep flying off the handle.
+2/7 @...?@
+2/8 I can't remember, but I get the feeling I spent a lot of time worrying back home.
+2/9 @Some of these kids here kinda remind me of 'em, too. It's been eating at me.
+2/10 @......@
+2/11 I thought maybe you'd understand what's bothering me. ...No dice?
+2/12 Selfish, reckless young people who fly off the handle...?
+2/13 @...@
+2/14 @...@
+2/15 ...Well, all right. I must admit that strikes a chord with me, too.
+2/16 @Now you're talking, pal! This old man's touched!
+2/17 ...Before that, shall we get this @Vule@ out of the way?
+2/18 @You bet! Time to put our backs into it!
+2/19 Yes, yes. Don't get carried away.
+2/20 @Right! That goes for both of us!

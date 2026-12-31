@@ -1,0 +1,113 @@
+0/6 @Hey, @Nacht@! Tell me more about this world! What kind of place is @Melancholium@?
+0/7 Long ago, we sealed in @Vules@ we couldn't purify. @Rahu Necria@. The @Melancholium@ is its prison.
+0/8 The Dream Keepers, Rufres who've grown strong enough, maintain a barrier there to keep it sealed in.
+0/9 @Baiba! That's dangerous! @Nacht@ needs proper rest. Can't go somewhere you can't rest!
+0/10 We ward off @Vules@ to a degree. With so many Dream Keepers, it's safer there than elsewhere.
+0/11 You said the Rufres exist to purify @Vules@.
+0/12 Yes. We believe we're the embodiment of @Revalia@'s ability to cleanse itself.
+0/17 And yet things have gotten so bad you had to summon Awakened Dreamers?
+0/18 Sadly, yes. The thoughts that give rise to @Vules@, like those that create us, pour in everywhere, all the time.
+0/19 @Revalia@ and the Waking Worlds affect each other, yes? And now the @Vules@ are gaining ground.
+0/20 Long ago, @Vule@ drew @Vule@. They merged, settled like silt and hardened into @Rahu Necria@.
+0/21 Once the balance tips too far, it's hard to restore. Now we may see a second @Rahu@, even a third.
+0/25 So that's why you couldn't purify the first @Rahu@. Sealing it away was the best you could do.
+0/26 What are the other Rufres doing? You made it sound as though there were many more.
+0/27 The little ones, too young to stand up to @Vules@, all stay in town. The adults serve as Dream Keepers.
+0/28 As @Rahu@ grew stronger, all Dream Keepers left town to form the barrier at the @Melancholium@.
+0/29 And the Dream Weavers? Judging by how you fight, they'd make powerful allies.
+0/30 ...Only I can become one for now. Dream Keepers are strong for Rufres, but they can't fight.
+0/31 Just as @Vules@ are made of dark thoughts, Rufres come from the brighter side of the human heart.
+0/33 While seeking a way to fight @Rahu@, I came across a legend of Dream Weavers and learned to become one.
+0/34 But fighting, and all the emotions it entails, go against the very nature of a Rufres.
+0/37 Only @Nacht@ can be Dream Weaver? Amazing, @Nacht@!
+0/39 A Dream Weaver who fights in spite of his nature as a Rufres... Hmm. Fascinating.
+0/43 @Jade@?
+0/44 ...There it is. The @Melancholium@.
+0/56 @Hey, that island's floating in midair!
+0/59 The ground just... ends...
+0/62 @Waiil! Amazing!
+0/65 A world of dreams indeed. One might call it imaginative. It's certainly spectacular nonsense.
+0/68 Everything in @Revalia@ is an illusion. It all springs from the images in your minds.
+0/74 So we just cross this bridge, right? Wait... What's that?!
+0/75 @Baiba! Shooting stars?! Going round and round in sky like they're lost!
+0/76 So many...
+0/82 Those are... Awakened Dreamers! They were summoned, but they're wandering the sky, unable to land!
+0/91 @Nacht@?!
+0/92 I can't leave them like that. ...I'll bring them down here.
+0/93 @Baiba! Wow, @Nacht@! You can do that too?!
+0/94 @...Ngh...
+0/98 Some of the stars are falling toward the building.
+0/100 Too far away to control...! But if they land at the @Melancholium@, there's still-- What?!
+0/101 That presence... @Nacht@?!
+0/103 From the @Melancholium@... Is that @Rahu@?! Has something happened inside?!
+0/105 @The rest of the stars are falling toward the building too!
+0/106 No... Come on, this way...!
+0/111 @You did it! Two landed on bridge!
+0/123 @Ow, ow, ow... What the...?
+0/124 @That hurt... Wait, where the hell am I?
+0/135 My, my. Quite a flamboyant pair making their entrance.
+0/136 @...Hah... Hah... It's not over... That pulse from @Rahu@ drew the aura of the @Vules@ together...
+0/137 ...@Vules@ have appeared on the bridge.
+0/140 This is bad. They've got nowhere to run.
+0/141 Let's help them. Then we must hurry and check inside the @Melancholium@.
+0/142 Certainly, but are you all right? That form seems to be taking a heavy toll.
+0/143 ...Their safety comes first. We'll worry about the rest later.
+1/4 @Hey, what the hell's going on?! What are these things?!
+1/5 Do you have to yell about everything? It's obvious, isn't it? They're the enemy.
+1/6 @W-we're surrounded! What do we do?!
+1/7 You're asking me? Sheesh... Beats me what's going on, but we'll have to fight our way out.
+1/8 @Y-you've gotta be kidding! What am I supposed to do...?
+1/15 @Awakened Dreamers, listen to me!
+1/19 Who's that guy? Is he on our side? Is he talking to us?
+1/23 We're coming to help! Just hold on until we get there!
+1/27 Well, you heard him... Hey! What are you doing?!
+1/30 @Shut up! Anybody can see we'd be safer inside that building!
+1/33 ...That idiot! Splitting up's even more dangerous!
+1/34 Anyway, if you're gonna help, make it quick!
+2/2 @I'm going over there! Get out of my way!
+2/7 Oh dear. Understandable, perhaps, but we've got another troublesome guest.
+2/8 @Wait! Listen to me! You'll never get through alone! Stay there until we--
+2/12 @D-don't tell me what to do!
+2/17 He seems disinclined to listen. Shall we just abandon him?
+2/18 ...We can't do that. Let's hurry.
+3/4 Easy to say "hold on." There are way too many... Come to think of it, how'd I even get here?
+3/6 Stay calm. You should have the skills to fight ingrained in you. Listen to your body.
+3/7 That's a lot to spring on a guy.
+3/8 You carry a sword. You must know how to use it. What else? Can you cast spells, for instance?
+3/9 Spells...? Hmm, now that you mention it... Like this? First Aid!
+3/11 @Hey, my wound's gone! Could yours truly be a healer? Oh, yeah. I can do this!
+3/14 Healing spells should keep you going a while. Stay alive till we get there.
+3/15 You make it sound so easy...
+3/18 Please use that power to help the other man too. We can't reach him.
+3/19 You're kidding. You want me to babysit that idiot?
+3/20 Please. In return, I promise we'll save you.
+3/21 ...You promise? How passionate. Well, if that idiot runs ahead and draws fire, I get a break. Deal.
+3/26 You're one twisted guy.
+3/27 I doubt he's a match for you. Look sharp, here they come.
+4/3 @W-whoa, what are these things?! Where the hell did they come from?!
+4/4 Oh, come on. Reinforcements now? Sneaky bastards...
+4/11 Almost there! Just a little farther through the @Vules@ and we'll reach the @Melancholium@!
+4/12 Okay! I do my best!
+4/13 ...We won't lose anyone.
+5/2 I-I'm safe here, right? That was close.
+6/4 Safe for now, huh? Man, that was a close one.
+6/5 I'm glad you're safe. I wasn't strong enough, and you landed in a swarm of @Vules@... I'm sorry.
+6/8 @So it's your fault?! What the hell are you gonna do about it?!
+6/9 What do you mean? We just saved your ass.
+6/12 In fact, it was your recklessness that forced everyone here into a headlong rush.
+6/15 @@Nacht@ did nothing wrong!
+6/16 W-what, so it's my fault?!
+6/19 ...
+6/20 @I-it's not my fault! I got dragged into some stupid fight out of nowhere, and I...!
+6/21 ...You're right. It's all the fault of us Rufres... Ngh!
+6/28 @...Ngh... Hah... Hah...
+6/29 @Wha-- Hey! A-are you okay? You got so small all of a sudden...
+6/30 @...I'm fine. This is my true form. ...Hah... Hah...
+6/32 @Y-you idiot! A little guy like you shouldn't push himself so hard!
+6/41 Hey, whose fault do you think it is he had to push himself?
+6/42 @Ghh! I-I was just...
+6/45 Let's leave it at that. I believe we were in a hurry.
+6/46 I'd like a few things explained, but hey, given the circumstances...
+6/47 @W-we're going inside, right? Let's go. And you... uh, don't overdo it, okay?
+6/49 I won't. Thank you.
+6/57 Huh. Guess he's not a bad guy deep down. Way deep down.

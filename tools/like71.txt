@@ -1,0 +1,49 @@
+0/2 @Oh...! My weapon...
+0/4 Watch out!!
+0/10 Quit spacing out, milady! @Here, you dropped this. Keep your guard up.
+0/11 Th-Thank you... Um... @Excuse me...
+0/12 @Huh? If you've got something to say, spit it out.
+0/13 @Y-Yes! ...@Um! Am I a noble lady?
+0/14 @Huh?!
+0/15 Just look at you! @You're dressed like one from head to toe! You sure talk like one, too.
+0/16 D-Do you think so...?
+0/17 Don't ask me why, but I can just tell. You're a lady, all right. A real thoroughbred.
+0/18 Me, a lady... Um, @Spada@, does that mean I'm different from everyone else?
+0/19 That's not what I said. @Hey, are you listening?
+0/20 @...@
+0/21 Guess not.
+0/22 @Hey, quit daydreaming! You never know when another @Vule@ might turn up. @Stay sharp, okay?
+0/23 Oh... Yes...
+1/2 @Y-Yo, @Spada@! Please don't daydr... @I mean, quit... @Q-Quit spacing out, will ya?!
+1/3 ...Huh?
+1/4 Ya never know when a @Vule@ might show up, so please be care... @I mean, @stay sharp, okay?
+1/5 @...@
+1/6 @Oh, @Spada@, there's a hair on your shoulder... @I mean... @Quit having one, will ya?
+1/7 ...@Pfft! ...@Ahahahahaha! @What's with the way you're talking?!
+1/8 @@!! ...@@H-How mean of you to laugh!
+1/9 I admit I don't usually speak like that, so it may have sounded a little strange...
+1/10 @But I want to be just like everyone else!
+1/11 @Okay, okay. You're a weird one. @Well, suit yourself, milady.
+1/12 @...@Weird...? But that's just what I don't want to be called...
+2/1 ...I'm doing very well, thank you! @I mean, I'm doin' great!
+2/3 @(Hm? What's she doing all by herself?)@
+2/4 Three Apple Gels... @Gimme!
+2/5 ...Hmm. Would "Hand 'em over!" be more normal than "Gimme"?
+2/7 ...@Hey! What are you muttering to yourself about?
+2/8 @Eek! @Spada@?! How long have you been watching?! @I mean, how long ya been watchin', pal?!
+2/9 ...Jeez, what are you doing all alone? Now THAT'S not normal.
+2/10 ...I know it's strange. But I want to be an ordinary person like everyone else, not a lady...
+2/11 @...@
+2/12 ...I'm really sorry I called you "milady" and said you weren't normal.
+2/13 The way you usually are, @Estelle@, that's what's normal for you.
+2/14 So you're fine just the way you are.
+2/15 @...!!@ @Spada@...!
+2/16 Force yourself to change and all you get is a fake you. That's not who you are, right?
+2/17 @...Yes. It was awful.
+2/18 ...@See? Just let your feelings out like that.
+2/19 @You're you. @I'm me. ...Doesn't matter where we are. That won't change.
+2/20 Relax. Don't force it. Just be the same old @Estelle@. @You get it now, right?
+2/21 Yes... You've taught me something very important, @Spada@! @Thank you!
+2/22 Um, will you still be friends with me?
+2/23 @Yeah! We're pals, aren't we? Of course I will! @Here's to us!
+2/24 @Yes!

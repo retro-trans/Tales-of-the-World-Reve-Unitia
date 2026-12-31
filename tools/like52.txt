@@ -1,0 +1,44 @@
+0/1 @Oh, hey there, pretty young lady!
+0/2 @Huh? M-Me?
+0/3 That's right! Who else? @Rubia@, wasn't it?
+0/4 Yes, that's right...
+0/5 @Ah, I do love a sweet young beauty.
+0/6 Come see this old man again in five years or so! @I'll take good care of ya!
+0/7 Uh, okay...
+0/8 @See ya in five years, @Rubia@, honey!@
+0/9 @What was that about...? That man practically oozes sleaze...
+0/10 Maybe I'd better be on my guard around people like him.
+1/2 Oh, we meet again, @Rubia@!
+1/3 @@(H-Here he comes!)@
+1/4 H-Hello, sir.
+1/5 Ah, pretty girls are always a sight for sore eyes. @Can't wait to see ya in five years!
+1/6 You're a little short now, but you'll be tall and slim like a model...
+1/7 @Short...?!
+1/8 And that cute, childish face of yours will look all grown up, too!
+1/9 @Ch-Childish...?!
+1/10 Hm? What's up, @Rubia@?
+1/11 @H-Heh heh heh... Sir, I think I'm about to forget a few things, like my manners. I'd better go...!@
+1/12 Oh, yeah? See ya!
+2/0 @@(Honestly! How rude, treating me like a child!)@
+2/2 Well, well, if it isn't @Rubia@!
+2/4 Oh! S-Sir...
+2/5 @@What's up? Got something on your mind? I'm all ears if you wanna talk!
+2/6 @N-Nothing! @It's nothing at all!
+2/7 @Oh, really? You know, there's something about a troubled beauty, too.
+2/8 Especially you, @Rubia@. You've got a feisty streak, so seeing you all quiet and ladylike...
+2/9 @There you go again, sir. ...You're trying to say I'm a child, aren't you...?
+2/10 ...Huh? Uh, @Rubia@, honey?
+2/11 @That's it! I'll never forgive you! @Take this! Fireball!!
+2/13 Hey, wait...! @YOWOWOWOOOOW!!
+2/14 S-Somehow... I get the feeling this used to happen to me a lot... @*thud*
+2/15 Hehe. Have you learned your lesson?
+2/16 @I have! Boy, have I ever! I won't say it again! Now please heal me!
+2/17 Honestly... First Aid!
+2/19 @Whew, I'm saved...
+2/20 I won't be so nice next time, S-I-R.
+2/21 O-Okay, okay! I won't ever do it again! Forgive me!
+2/22 Hmm... Well, sir, I want to practice my spells. Would you help me?
+2/23 @Sure, sure! This old man'll do anything you ask, @Rubia@!
+2/24 @...Wait a minute! Scary! @Rubia@, your eyes aren't smiling!
+2/25 There's a high price to pay for making a girl angry! @Fireball!!
+2/27 AIIIEEEEE!!!!@

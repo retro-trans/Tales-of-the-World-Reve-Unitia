@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.ttf binary
+LICENSE-TOOLS.md -text
+LICENSE-TEXT.txt -text
+tools/fonts/OFL.txt -text
+work/translation/en/subtitles/* -text

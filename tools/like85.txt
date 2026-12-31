@@ -1,0 +1,37 @@
+0/2 We'll need more food soon. @@@@Natalia@, let's go hunting together next time!
+0/3 @Yes! I'd be glad to, if you'll have me...
+0/4 ...Wait, whatever do you mean@...?@
+0/5 Huh? I thought we'd go hunting together... @@@Huh?
+0/6 Do you always go hunting with ladies?
+0/7 @S-Sorry! I... I feel like I used to go hunting in the forest with someone all the time...
+0/8 Um... Wasn't it you@...?@
+0/9 I may have lost my memories, but I assure you it wasn't me! @@What a barbarian you are@...!@
+0/12 @Oh, wait a sec... H-Huh@...?@
+1/0 Piercing Line! @...@Whew. That takes care of that.
+1/2 ...Hmm. @@@Something's still nagging at me.
+1/3 @Cress@? What's the matter? Is my arte that unusual?
+1/4 Oh, sorry. Well, the thing is, I had a companion... No, a friend, I think?
+1/5 Anyway, I feel like there was an archer in my world. Someone very close to me.
+1/6 When I watch you, @Natalia@, I can almost remember... Are you sure it wasn't you@...?@
+1/7 Oh, I see. I'd be delighted to help, but... that's very little information to go on.
+1/8 What makes you so sure I'm your friend? Can you name something besides the bow?
+1/9 Let's see. I think my friend was really honest. Blunt enough to insult people to their faces...
+1/10 @I-I would never @insult anyone to their face!
+1/11 Oh, but deep down, my friend's a really good person. A little malicious, but not really, I guess.
+1/12 Is that a compliment@...?@ Anything else?
+1/13 Hmm... What else@...?@ @A pervert?
+1/14 @A-A per...?! @Cress@! I am most certainly NOT that friend of yours! @Prepare yourself!
+1/15 Huh? Wait, @aaaaah!! @S-Sorry! @I said I'm sorry!
+2/2 Oh, @Natalia@! Thanks for coming hunting with me the other day. You were a big help.
+2/3 ...Um, @Cress@. I owe you an apology for the other day...
+2/4 @...?@ Where's this coming from?
+2/5 ...I forgot a basic truth. Even the meat and vegetables we eat come at the cost of life.
+2/6 And yet... I called you a barbarian for wanting to hunt@... @Please accept my apologies...
+2/7 @Oh, that. @Don't worry about it.
+2/8 Besides... your sincerity reminds me of my friend. I'm glad I met someone like you in this world, too.
+2/9 @Cress@...
+2/10 @So really, don't worry about it. I said some pretty strange things to you, too...
+2/11 ...@Yes, that was quite uncalled for! @You're the first person ever to call me a pervert!
+2/12 @I-I'm really sorry!
+2/13 ...Hehe. Well, I'll forgive you this once. In return, I expect you to guard the front line for me.
+2/14 @Yeah, of course! Leave it to me, @Natalia@!

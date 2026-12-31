@@ -1,0 +1,52 @@
+0/1 @......
+0/2 @......@
+0/3 ...@Haaaaah.
+0/4 @That was quite a sigh.
+0/5 @I'm so jealous of you, @Judith@@...@
+0/6 @Oh? Why's that?
+0/7 @The way you talk, the way you carry yourself... Everything about you is @so grown-up!
+0/8 @You think so? I've never really given it much thought.
+0/9 @There! That's it right there!! How can I be like that?
+0/10 Who knows? I couldn't tell you.
+0/11 ...That's it. I've made up my mind. @I'm gonna be a grown-up lady just like you, @Judith@!
+0/12 Oh? Then perhaps @I'll try being more like you.
+0/13 Huh? @@Judith@, you're gonna act like me?
+0/14 @Yes. This should be fun for both of us.
+1/1 @--Take that! New Moon Blade!
+1/2 ...@I don't think I'd say "Take that!"
+1/3 @Y-You don't? Then--@@Hah! New Moon Blade! ...Like that?
+1/4 More or less. @Now it's my turn.
+1/5 --Here I come! @Fireball!!
+1/6 ...@Of course, I cannot cast spells, so nothing will @happen.
+1/7 @Whoa, hang on, Judith! I'd say "I can't," not "I cannot"!
+1/8 @Hehe, that's right. Being you is harder than I thought.
+1/9 It sure is! @I can't... Oops. "I cannot say I find it easy, either."
+1/10 @Hey, how was that?! Did I sound like you?
+1/11 @Hehe. Well, I wonder.
+1/12 @Hey! You're dodging the question!
+1/13 @No, I'm doing no such thing.
+1/14 @Come on! I'm @Judith@ right now, okay?!
+1/15 @Oh? I don't think I'd say "I'm @Judith@, okay?!"
+1/16 @Awww! This is too hard@!!@
+1/17 @Hehe. We have a long way to go.
+2/2 ...@Tell me, @Judith@. Am I starting to sound like @you@?
+2/3 @Well, you have my manner of speaking down. That's about it.
+2/4 @Hey! Don't be mean! @Judith@, aren't you gonna try being me? I mean... @Are you going to?
+2/5 @I'm sorry. I did try, but I think it was a bit beyond me.
+2/6 @What?! Is it because you don't like me?
+2/7 @No, that's not it.
+2/8 @I honestly envy the way you can say exactly what's on your mind.
+2/9 ...@You mean I'm childish.
+2/10 @No. I wish I had a little of that in me, too. I mean it.
+2/11 @But it seems I can't quite be you. @Of course I can't. We're different people.
+2/12 @Well, sure, but@...@
+2/13 @I can only be me. @And you can only be you.
+2/14 @I can only be me@...?@
+2/15 @You know, @Rubia@, I like how open you are.
+2/16 @So you needn't try so hard to be like me. ...@You know what I'm getting at, don't you?
+2/17 @@...@Yeah. Hey, @Judith@?
+2/18 @Yes?
+2/19 I think you just taught me something really important. @Thanks.
+2/20 @Hehe. You're welcome.
+2/21 @Thanks to you, I feel I've gotten to know myself all over again. ...@Thank you.
+2/22 Hehe! @You're very welcome, too!

@@ -1,0 +1,131 @@
+0/3 @@I hope @Tern@'s okay@...@
+0/4 He's fine.
+0/5 @Huh?
+0/6 If they meant to hurt him, why bother carrying him off? @He's fine.
+0/7 Ohhh! @@Judy@, you're sharp!
+0/8 Still, why do they need @Tern@ without the rest of us?
+0/17 ...I hear voices.
+0/18 @@Presea@'s friends? Let's see.
+0/26 ...@Hey, what the hell?! Nobody said anything about kidnapping him!
+0/27 A peaceful solution would have been ideal. When that failed, we had to act. It's that simple.
+0/28 @@Meredy@ tells me you didn't even manage to start a proper discussion.
+0/29 @W-well, that's because those jerks pissed me off@...@
+0/30 I didn't enjoy it either. @Why does it bother you? Judging by the way you usually act@...@
+0/31 @Shut up! I don't like it, all right?!
+0/32 @By all means have principles, but do pick your moments. ...@Are you ready, @Presea@?
+0/33 @Yes, @Jade@.
+0/34 @Hey! Don't ignore me!
+0/35 We've wasted so much time they've caught up. ...@Do come out of hiding.
+0/41 @...!!@He knew we were coming?! Wait, @@Luke@'s here too?
+0/48 @E-everyone!
+0/55 @@Tern@, are you all right?!
+0/59 @Well, hello. A pleasure to meet you all.
+0/60 @I'm @Jade Curtiss@. One of these Dreamers, just like you. Do remember me.
+0/64 @Are you their leader? What are you planning to do with @Tern@?!
+0/68 My, you flatter me. Our leader is someone you know quite well. @Nacht@.
+0/69 Our aim is to save every world, including @Revalia@. Quite natural for a Rufres, wouldn't you say?
+0/73 @And you need @Tern@'s help to do that?
+0/74 I'd be inclined to accept that, @but it hardly explains why you took him from us by force.
+0/78 @Hmm. I suppose I'll have to tell you after all.
+0/79 @...@
+0/82 @...?@
+0/85 @Rahu Necria@.
+0/89 @Rahu...
+0/90 @Necria?
+0/95 Here in @Revalia@ lies a mass of @Vules@ that generations of Rufres have failed to purify.
+0/96 @That is @Rahu Necria@. The Keepers have held it at bay for years, but the @Vules@ are growing too strong.
+0/97 If freed, it would devour all of @Revalia@. Every Waking World would feel the effects.
+0/98 In the end, every world could perish. The @Vules@ you see roaming about are quite tame by comparison.
+0/103 And @Rahu@ is in the @Melancholium@. That's why the Dream Keepers can't leave... @Am I close?
+0/106 @Very astute. Believe me or not, as you please.
+0/109 @You sure talk in circles. You still haven't mentioned @Tern@.
+0/112 Goodness, you really want to know? Don't blame me if you regret it.
+0/113 @Nacht@ says there's a way to destroy @Rahu@ for good. @However, it requires a sacrifice.
+0/116 @What?! ...@You don't mean...
+0/121 A s-sacrifice...? @Nacht@ wants to sacrifice... m-me?!
+0/122 ...What the hell?! @Hey, @Jade@! Are you serious?!
+0/127 @You've gotta be kidding! No way in hell am I letting that happen!
+0/132 I did warn you that you'd regret it.
+0/133 @What will you do now? Will you still try to take @Tern@ back, knowing the truth?
+0/134 A s-sacrifice... Me@...?@
+0/136 Have you forgotten your duty as a Rufres, @Tern@?
+0/141 @Nacht@!
+0/142 We Rufres purify @Vules@ to protect sleep and the many Waking Worlds. I've told you countless times.
+0/143 Surely my own successor hasn't forgotten the most basic principle of all. @Have you?
+0/147 Ah... I... Um, but@...@
+0/155 @Hey, @Nacht@, are you really... really going to sacrifice @Tern@?
+0/156 @You're like a father to @Tern@, right? How can you say that without batting an eye?!
+0/158 Sacrifice someone to keep the balance? Even if it's the only way, that's... it's wrong!
+0/160 @Exactly! And you even had the Rufres town attacked! That's the opposite of your duty!
+0/165 Even real @Vules@ sided with you, not illusions. @How do you explain that?!
+0/170 ...You're getting on my nerves.
+0/174 What?!
+0/177 Dreamers who do nothing but complain and refuse to help are a nuisance. If you won't obey--
+0/178 @Then die here!!
+0/184 @Nacht@?!
+0/188 No way! He turned into a human?!
+0/189 Rufres can do that?
+0/193 B-but I've never seen @Nacht@ like that before...!
+0/196 Talk later! Here he comes!
+1/0 @More @Vules@! There are so many of them!
+1/5 @Crush them, @Jade@!
+1/8 @Oh dear. Brute force has never been my forte.
+1/11 @Nacht@, why...? @@Nacht@!!
+2/0 @Damn it, I've had it! I'm not going along with this anymore!
+3/6 @W-whoa?!
+3/7 @Uh, @Luke@, what are you@...@
+4/1 ...@@Luke@! Good grief. Always such a handful. Going off on your own at a time like this...
+4/2 You leave me no choice. @@Presea@, @Luke@ is now our enemy too. You know what to do?
+4/3 ...@Yes, @Jade@.
+4/10 What, a falling-out? @@Luke@ took @Tern@ from @Presea@@...@
+4/11 I'm not sure, but @Jade@ seems to see @Luke@ as an enemy now. ...@This could be our chance.
+5/5 More @Vule@ reinforcements? @Everyone, be careful!
+5/7 @Okay! I'll take on as many as you like!
+5/8 @Wow! @Harold@'s all fired up! @All righty, me too!
+5/10 Wait! They'll wear us down at this rate. Let's get @Luke@ and @Tern@ out of here!
+5/11 @Whaaat?! Aw, why'd it have to turn out like this?!
+6/3 @@@@Luke@! Give us back @Tern@!
+6/4 Tch... Here.
+6/8 What?! @Huh? Just like that@...?@
+6/9 @U-ugh... Everyone@...@
+6/12 ...@What changed your mind, @Luke@?
+6/13 @Shut up. You wanted him back, right? So quit complaining.
+6/16 @Now that's more like a Dreamer. I think much better of you now.
+6/22 You've disappointed me, @Tern@.
+6/26 @@Nacht@...! Do you really intend to sacrifice @Tern@?
+6/27 @Sniff... sniff... N-@Nacht@@...@
+6/31 @Crying again? Every little thing sets you off. When are you going to grow up?
+6/32 ...Or would something worse dry those tears?
+6/36 What more are you going to do to him?! @Stop!!
+6/39 @Hmph...
+6/40 @...? @Wh-what's this? What... Why@...?!@
+6/41 Ah...
+6/49 @Huh? What happened? He just shrank and flew off again, like last time.
+6/53 This won't do. Without @Nacht@, even we may fall prey to the @Vules@. @Time to make a swift exit, @Presea@.
+6/54 ...@Understood.
+6/60 Hey, wait! You're not getting away!@
+6/61 @Wait. ...@Tern@'s...
+6/62 Ah... N-@Nacht@... How could @Nacht@ say those awful things...? Waaaah@...@
+6/67 @@Tern@...
+6/68 @It's only natural. Imagine hearing such words from someone you adore.
+6/79 @Shall we deal with this little problem first, then?
+6/80 @Wh-what? I gave @Tern@ back, didn't I?
+6/81 @You think that makes it all okay@...?@
+6/85 @Hold on. Hey, @Luke@, why did you turn on @Jade@ and the others?
+6/86 @Wh-what do you care? I just... got sick of dragging a little kid around for our own ends.
+6/87 I see. @You're a nicer guy than I thought.
+6/88 You... @Cut the crap or I'll knock you flat, you bastard!
+6/93 Your manners and language leave much to be desired. Still, you deserve credit for trying to put things right.
+6/94 @Hah! Get off your high horse! I don't need @your approval!
+6/99 Well, whatever. @What are you gonna do now?
+6/100 It's dangerous to head back to the Rufres town alone. @Why don't you come with us?
+6/101 @Sounds good to me. Hey, @Luke@, you should come along.
+6/102 @D-don't decide for me!
+6/103 Hmm. Oh well! @Glad to have you, @Lukey@!
+6/104 @Hey, listen to me!
+6/111 ...@Is that a good idea?
+6/112 @Well, it's easier to keep an eye on him here than let him get up to mischief elsewhere, isn't it?
+6/116 ...@I can hear you!
+7/0 ...Now, now, @Luke@. Naughty little traitors need a good, stiff punishment.
+7/3 Hah! A little late for that, isn't it?!
+7/4 I'm sick to death of the way you bastards do things!
